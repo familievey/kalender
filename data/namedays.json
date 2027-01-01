@@ -1,0 +1,4959 @@
+{
+  "01-01": [
+    {
+      "name": "Maria",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hochfest_der_Gottesmutter_Maria"
+    },
+    {
+      "name": "Neujahr",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Beschneidung_des_Herrn"
+    },
+    {
+      "name": "Fruzsina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Fruzsina"
+    }
+  ],
+  "01-02": [
+    {
+      "name": "Basilius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Basilius_der_Gro%C3%9Fe"
+    },
+    {
+      "name": "Gregor",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gregor_von_Nazianz"
+    },
+    {
+      "name": "Dietmar",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Thietmar_von_Merseburg"
+    },
+    {
+      "name": "Ábel",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%81bel_(bibliai_szerepl%C5%91)"
+    }
+  ],
+  "01-03": [
+    {
+      "name": "Genoveva",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Genoveva_von_Paris"
+    },
+    {
+      "name": "Irma",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Irmina_von_Oeren"
+    },
+    {
+      "name": "Genovéva",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Genov%C3%A9va"
+    },
+    {
+      "name": "Benjámin",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Benj%C3%A1min_(bibliai_szerepl%C5%91)"
+    },
+    {
+      "name": "Odilo",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Odilo_von_Cluny"
+    }
+  ],
+  "01-04": [
+    {
+      "name": "Angela",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Angela_von_Foligno"
+    },
+    {
+      "name": "Marius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Marius,_Martha,_Audifax_und_Abachum"
+    },
+    {
+      "name": "Roger",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Roger_von_Todi"
+    },
+    {
+      "name": "Titusz",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Titusz"
+    },
+    {
+      "name": "Leona",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/I._Le%C3%B3_p%C3%A1pa"
+    }
+  ],
+  "01-05": [
+    {
+      "name": "Emilia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Emiliana"
+    },
+    {
+      "name": "Johann",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/John_Nepomucene_Neumann"
+    },
+    {
+      "name": "Eduard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Eduard_der_Bekenner"
+    },
+    {
+      "name": "Simon",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Oszlopos_Szent_Simeon"
+    }
+  ],
+  "01-06": [
+    {
+      "name": "Kaspar",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Heilige_Drei_K%C3%B6nige"
+    },
+    {
+      "name": "Melchior",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Heilige_Drei_K%C3%B6nige"
+    },
+    {
+      "name": "Balthasar",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Heilige_Drei_K%C3%B6nige"
+    },
+    {
+      "name": "Boldizsár",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Napkeleti_b%C3%B6lcsek"
+    }
+  ],
+  "01-07": [
+    {
+      "name": "Raimund",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Raimund_von_Pe%C3%B1afort"
+    },
+    {
+      "name": "Valentin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Valentin_von_R%C3%A4tien"
+    },
+    {
+      "name": "Reinhold",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Reinoldus"
+    },
+    {
+      "name": "Attila",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Attila_hun_kir%C3%A1ly"
+    },
+    {
+      "name": "Ramóna",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Penyaforti_Szent_Rajmund"
+    }
+  ],
+  "01-08": [
+    {
+      "name": "Severin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Severin_von_Noricum"
+    },
+    {
+      "name": "Gudula",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gudula"
+    },
+    {
+      "name": "Erhard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Erhard_von_Regensburg"
+    },
+    {
+      "name": "Gyöngyvér",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gy%C3%B6ngyv%C3%A9r"
+    }
+  ],
+  "01-09": [
+    {
+      "name": "Julian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Julian_und_Basilissa"
+    },
+    {
+      "name": "Adrian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hadrian_von_Canterbury"
+    },
+    {
+      "name": "Alice",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Alix_Le_Clerc"
+    },
+    {
+      "name": "Marcell",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Anconai_Szent_Marcellin"
+    }
+  ],
+  "01-10": [
+    {
+      "name": "Paul",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Paulus_von_Theben"
+    },
+    {
+      "name": "Gregor",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gregor_X."
+    },
+    {
+      "name": "Wilhelm",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wilhelm_von_Bourges"
+    },
+    {
+      "name": "Melánia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ifjabb_Szent_Mel%C3%A1nia"
+    }
+  ],
+  "01-11": [
+    {
+      "name": "Thomas",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Thomas_von_Cori"
+    },
+    {
+      "name": "Theodosius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Theodosios_der_K%C3%B6nobiarch"
+    },
+    {
+      "name": "Paulinus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Paulinus_II._von_Aquileia"
+    },
+    {
+      "name": "Ágota",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_%C3%81gota"
+    }
+  ],
+  "01-12": [
+    {
+      "name": "Ernst",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ernst_von_Zwiefalten"
+    },
+    {
+      "name": "Tatiana",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Tatjana_von_Rom"
+    },
+    {
+      "name": "Hilda",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hilda_von_Whitby"
+    },
+    {
+      "name": "Ernő",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Zwiefalteni_Szent_Ern%C5%91"
+    }
+  ],
+  "01-13": [
+    {
+      "name": "Hilarius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hilarius_von_Poitiers"
+    },
+    {
+      "name": "Jutta",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Jutta_von_Huy"
+    },
+    {
+      "name": "Gottfried",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gottfried_von_Cappenberg"
+    },
+    {
+      "name": "Veronika",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Binascoi_Boldog_Veronika"
+    }
+  ],
+  "01-14": [
+    {
+      "name": "Felix",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Felix_von_Nola"
+    },
+    {
+      "name": "Rainer",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Rainer_von_Pisa"
+    },
+    {
+      "name": "Engelmar",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Engelmar_von_Passau"
+    },
+    {
+      "name": "Bódog",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nolai_Szent_F%C3%A9lix"
+    }
+  ],
+  "01-15": [
+    {
+      "name": "Maurus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Maurus_(Heiliger)"
+    },
+    {
+      "name": "Arnold",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Arnold_Janssen"
+    },
+    {
+      "name": "Romedius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Romedius"
+    },
+    {
+      "name": "Lóránt",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Roland-%C3%A9nek"
+    },
+    {
+      "name": "Lóránd",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Roland-%C3%A9nek"
+    }
+  ],
+  "01-16": [
+    {
+      "name": "Marcellus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Marcellus_I."
+    },
+    {
+      "name": "Ulrich",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ulrich_von_Augsburg"
+    },
+    {
+      "name": "Tilman",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Tillo"
+    },
+    {
+      "name": "Gusztáv",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Guszt%C3%A1v"
+    }
+  ],
+  "01-17": [
+    {
+      "name": "Antonius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Antonius_der_Gro%C3%9Fe"
+    },
+    {
+      "name": "Beatrix",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Beatrice_von_Este"
+    },
+    {
+      "name": "Antal",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Remete_Szent_Antal"
+    },
+    {
+      "name": "Antónia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Remete_Szent_Antal"
+    }
+  ],
+  "01-18": [
+    {
+      "name": "Priska",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Prisca_von_Rom"
+    },
+    {
+      "name": "Regina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Regina_(Heilige)"
+    },
+    {
+      "name": "Margarete",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Margareta_von_Ungarn"
+    },
+    {
+      "name": "Piroska",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Piroska"
+    }
+  ],
+  "01-19": [
+    {
+      "name": "Mario",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Marius,_Martha,_Audifax_und_Abachum"
+    },
+    {
+      "name": "Marius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Marius,_Martha,_Audifax_und_Abachum"
+    },
+    {
+      "name": "Pia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Pia"
+    },
+    {
+      "name": "Sára",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/S%C3%A1ra_(bibliai_szerepl%C5%91)"
+    },
+    {
+      "name": "Márió",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Marius,_M%C3%A1rta,_Audifax_%C3%A9s_Abachum"
+    }
+  ],
+  "01-20": [
+    {
+      "name": "Fabian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Fabian_(Papst)"
+    },
+    {
+      "name": "Sebastian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Sebastian_(Heiliger)"
+    },
+    {
+      "name": "Ursula",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ursula_von_K%C3%B6ln"
+    },
+    {
+      "name": "Fábián",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/F%C3%A1bi%C3%A1n_p%C3%A1pa"
+    },
+    {
+      "name": "Sebestyén",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Sebesty%C3%A9n"
+    }
+  ],
+  "01-21": [
+    {
+      "name": "Agnes",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Agnes_von_Rom"
+    },
+    {
+      "name": "Meinrad",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Meinrad_von_Einsiedeln"
+    },
+    {
+      "name": "Ines",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Agnes_von_Rom"
+    },
+    {
+      "name": "Ágnes",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/R%C3%B3mai_Szent_%C3%81gnes"
+    }
+  ],
+  "01-22": [
+    {
+      "name": "Vinzenz",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Vinzenz_von_Valencia"
+    },
+    {
+      "name": "Dietlinde",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Theodelinde"
+    },
+    {
+      "name": "Jana",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_(Apostel)"
+    },
+    {
+      "name": "Vince",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Zaragozai_Szent_Vince"
+    },
+    {
+      "name": "Artúr",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Art%C3%BAr_kir%C3%A1ly"
+    }
+  ],
+  "01-23": [
+    {
+      "name": "Heinrich",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Heinrich_Seuse"
+    },
+    {
+      "name": "Hartmut",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hartmut_von_St._Gallen"
+    },
+    {
+      "name": "Emerentia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Emerentiana"
+    },
+    {
+      "name": "Zelma",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Zelma"
+    },
+    {
+      "name": "Rajmund",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Penyaforti_Szent_Rajmund"
+    }
+  ],
+  "01-24": [
+    {
+      "name": "Franz",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Franz_von_Sales"
+    },
+    {
+      "name": "Vera",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Glaube,_Hoffnung,_Liebe"
+    },
+    {
+      "name": "Arno",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Arn_von_Salzburg"
+    },
+    {
+      "name": "Timót",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Tim%C3%B3teus"
+    }
+  ],
+  "01-25": [
+    {
+      "name": "Pauli Bekehrung",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bekehrung_des_Paulus"
+    },
+    {
+      "name": "Wolfram",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wulfram"
+    },
+    {
+      "name": "Pál",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/P%C3%A1lfordul%C3%A1s"
+    }
+  ],
+  "01-26": [
+    {
+      "name": "Timotheus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Timotheus_(Bischof)"
+    },
+    {
+      "name": "Titus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Titus_(Bischof)"
+    },
+    {
+      "name": "Paula",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Paula_von_Rom"
+    },
+    {
+      "name": "Vanda",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Vanda"
+    },
+    {
+      "name": "Paula",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/R%C3%B3mai_Szent_Paula"
+    }
+  ],
+  "01-27": [
+    {
+      "name": "Angela",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Angela_Merici"
+    },
+    {
+      "name": "Julian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Julian_von_Le_Mans"
+    },
+    {
+      "name": "Gerd",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gerhard_von_Csan%C3%A1d"
+    },
+    {
+      "name": "Angéla",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Merici_Szent_Ang%C3%A9la"
+    }
+  ],
+  "01-28": [
+    {
+      "name": "Thomas",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Thomas_von_Aquin"
+    },
+    {
+      "name": "Karl",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Karl_der_Gro%C3%9Fe"
+    },
+    {
+      "name": "Manfred",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Manfred_von_Riva"
+    },
+    {
+      "name": "Károly",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nagy_K%C3%A1roly"
+    },
+    {
+      "name": "Karola",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nagy_K%C3%A1roly"
+    }
+  ],
+  "01-29": [
+    {
+      "name": "Valerius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Valerius_von_Trier"
+    },
+    {
+      "name": "Gerhard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gerhard_von_Csan%C3%A1d"
+    },
+    {
+      "name": "Josef",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Josef_Freinademetz"
+    },
+    {
+      "name": "Adél",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Adelheid"
+    }
+  ],
+  "01-30": [
+    {
+      "name": "Martina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Martina_von_Rom"
+    },
+    {
+      "name": "Adelgunde",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Aldegundis"
+    },
+    {
+      "name": "Marita",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Martina_von_Rom"
+    },
+    {
+      "name": "Martina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/R%C3%B3mai_Szent_Martina"
+    },
+    {
+      "name": "Gerda",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nivelles-i_Szent_Gertr%C3%BAd"
+    }
+  ],
+  "01-31": [
+    {
+      "name": "Johannes",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_Bosco"
+    },
+    {
+      "name": "Marcel",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Marcellus_I."
+    },
+    {
+      "name": "Marcella",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Marcella_(Heilige)"
+    },
+    {
+      "name": "Marcella",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/R%C3%B3mai_Szent_Marcella"
+    }
+  ],
+  "02-01": [
+    {
+      "name": "Brigitta",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Brigida_von_Kildare"
+    },
+    {
+      "name": "Ignaz",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Anti%C3%B3khiai_Szent_Ign%C3%A1c"
+    },
+    {
+      "name": "Reginbald",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Reginbald_von_Speyer"
+    }
+  ],
+  "02-02": [
+    {
+      "name": "Mariä Lichtmess",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Darstellung_des_Herrn"
+    },
+    {
+      "name": "Karolina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Karolina"
+    }
+  ],
+  "02-03": [
+    {
+      "name": "Blasius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Blasius_von_Sebaste"
+    },
+    {
+      "name": "Balázs",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Bal%C3%A1zs"
+    },
+    {
+      "name": "Ansgar",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ansgar_(Erzbischof)"
+    }
+  ],
+  "02-04": [
+    {
+      "name": "Veronika",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Veronika_(Heilige)"
+    },
+    {
+      "name": "Ráhel",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/R%C3%A1hel"
+    }
+  ],
+  "02-05": [
+    {
+      "name": "Agatha",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Agatha_von_Catania"
+    },
+    {
+      "name": "Ágota",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_%C3%81gota"
+    },
+    {
+      "name": "Adelheid",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Adelheid_von_Vilich"
+    }
+  ],
+  "02-06": [
+    {
+      "name": "Dorothea",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Dorothea_(Heilige)"
+    },
+    {
+      "name": "Dorottya",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Dorottya"
+    }
+  ],
+  "02-07": [
+    {
+      "name": "Richard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Richard_von_Wessex"
+    },
+    {
+      "name": "Tódor",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Tivadar"
+    }
+  ],
+  "02-08": [
+    {
+      "name": "Hieronymus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hieronymus_%C3%84miliani"
+    },
+    {
+      "name": "Aranka",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Aranka"
+    },
+    {
+      "name": "Mengo",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Mengold_von_Huy"
+    }
+  ],
+  "02-09": [
+    {
+      "name": "Apollonia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Apollonia_von_Alexandria"
+    },
+    {
+      "name": "Abigél",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Abig%C3%A9l"
+    }
+  ],
+  "02-10": [
+    {
+      "name": "Scholastika",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Scholastika_von_Nursia"
+    },
+    {
+      "name": "Elvira",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Elvira"
+    }
+  ],
+  "02-11": [
+    {
+      "name": "Theodora",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Theodora"
+    },
+    {
+      "name": "Bertold",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Bertold"
+    }
+  ],
+  "02-12": [
+    {
+      "name": "Eulalia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Eulalia_von_Barcelona"
+    },
+    {
+      "name": "Lívia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/L%C3%ADvia"
+    }
+  ],
+  "02-13": [
+    {
+      "name": "Kastor",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kastor_von_Karden"
+    },
+    {
+      "name": "Ella",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ella"
+    }
+  ],
+  "02-14": [
+    {
+      "name": "Valentin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Valentin_von_Terni"
+    },
+    {
+      "name": "Bálint",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_B%C3%A1lint"
+    }
+  ],
+  "02-15": [
+    {
+      "name": "Siegfried",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Siegfried_von_Schweden"
+    },
+    {
+      "name": "Kolos",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Kolos"
+    },
+    {
+      "name": "Sigfrid",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Siegfried_von_Schweden"
+    }
+  ],
+  "02-16": [
+    {
+      "name": "Juliana",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Juliana_von_Nikomedia"
+    },
+    {
+      "name": "Julianna",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Julianna"
+    }
+  ],
+  "02-17": [
+    {
+      "name": "Alexis",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Sieben_heilige_Gr%C3%BCnder_des_Servitenordens"
+    },
+    {
+      "name": "Donát",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Don%C3%A1t"
+    }
+  ],
+  "02-18": [
+    {
+      "name": "Simeon",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Simeon_von_Jerusalem"
+    },
+    {
+      "name": "Bernadett",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Bernadette_Soubirous"
+    }
+  ],
+  "02-19": [
+    {
+      "name": "Konrad",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Konrad_von_Piacenza"
+    },
+    {
+      "name": "Zsuzsanna",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Zsuzsanna"
+    },
+    {
+      "name": "Bonifatius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bonifatius_von_Lausanne"
+    }
+  ],
+  "02-20": [
+    {
+      "name": "Eleutherius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Eleutherius"
+    },
+    {
+      "name": "Aladár",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Alad%C3%A1r"
+    }
+  ],
+  "02-21": [
+    {
+      "name": "Petrus Damiani",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Petrus_Damiani"
+    },
+    {
+      "name": "Eleonóra",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Eleon%C3%B3ra"
+    }
+  ],
+  "02-22": [
+    {
+      "name": "Petri Stuhlfeier",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kathedra_Petri"
+    },
+    {
+      "name": "Gerzson",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gerzson"
+    }
+  ],
+  "02-23": [
+    {
+      "name": "Polykarp",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Polykarp_von_Smyrna"
+    },
+    {
+      "name": "Alfréd",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Alfr%C3%A9d"
+    }
+  ],
+  "02-24": [
+    {
+      "name": "Matthias",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Matthias_(Apostel)"
+    },
+    {
+      "name": "Mátyás",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_M%C3%A1ty%C3%A1s_apostol"
+    }
+  ],
+  "02-25": [
+    {
+      "name": "Walburga",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Walburga"
+    },
+    {
+      "name": "Géza",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/G%C3%A9za_magyar_fejedelem"
+    }
+  ],
+  "02-26": [
+    {
+      "name": "Alexander",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Alexander_von_Alexandria"
+    },
+    {
+      "name": "Edina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Edina"
+    }
+  ],
+  "02-27": [
+    {
+      "name": "Gabriel",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gabriel_von_der_schmerzhaften_Jungfrau"
+    },
+    {
+      "name": "Ákos",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%81kos"
+    }
+  ],
+  "02-28": [
+    {
+      "name": "Roman",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Romanus_von_Condat"
+    },
+    {
+      "name": "Elemér",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Elem%C3%A9r"
+    }
+  ],
+  "02-29": [
+    {
+      "name": "Oswald",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Oswald_von_York"
+    },
+    {
+      "name": "Szökőnap",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Sz%C3%B6k%C5%91nap"
+    }
+  ],
+  "03-01": [
+    {
+      "name": "Albin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Albin_von_Angers"
+    },
+    {
+      "name": "Albin",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Albin"
+    },
+    {
+      "name": "Swidbert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Suitbert"
+    }
+  ],
+  "03-02": [
+    {
+      "name": "Agnes",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Agnes_von_B%C3%B6hmen"
+    },
+    {
+      "name": "Lujza",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Lujza"
+    }
+  ],
+  "03-03": [
+    {
+      "name": "Kunigunde",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kunigunde_von_Luxemburg"
+    },
+    {
+      "name": "Kornélia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Korn%C3%A9lia"
+    }
+  ],
+  "03-04": [
+    {
+      "name": "Kasimir",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kasimir_(Heiliger)"
+    },
+    {
+      "name": "Kázmér",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_K%C3%A1zm%C3%A9r"
+    }
+  ],
+  "03-05": [
+    {
+      "name": "Gerda",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gerhard_von_Csan%C3%A1d"
+    },
+    {
+      "name": "Adorján",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Adorj%C3%A1n"
+    }
+  ],
+  "03-06": [
+    {
+      "name": "Fridolin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Fridolin_von_S%C3%A4ckingen"
+    },
+    {
+      "name": "Leonóra",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Leon%C3%B3ra"
+    },
+    {
+      "name": "Chrodegang",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Chrodegang"
+    }
+  ],
+  "03-07": [
+    {
+      "name": "Perpetua",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Perpetua_und_Felicitas"
+    },
+    {
+      "name": "Tamás",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Aquin%C3%B3i_Szent_Tam%C3%A1s"
+    }
+  ],
+  "03-08": [
+    {
+      "name": "Johannes von Gott",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_von_Gott"
+    },
+    {
+      "name": "Zoltán",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Zolt%C3%A1n"
+    }
+  ],
+  "03-09": [
+    {
+      "name": "Franziska",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Franziska_von_Rom"
+    },
+    {
+      "name": "Franciska",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/R%C3%B3mai_Szent_Franciska"
+    }
+  ],
+  "03-10": [
+    {
+      "name": "Emil",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Emil"
+    },
+    {
+      "name": "Ildikó",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ildik%C3%B3"
+    },
+    {
+      "name": "Kandidus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kandidus_(Heiliger)"
+    }
+  ],
+  "03-11": [
+    {
+      "name": "Rosina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Rosina"
+    },
+    {
+      "name": "Szilárd",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szil%C3%A1rd"
+    }
+  ],
+  "03-12": [
+    {
+      "name": "Beatrix",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Beatrix"
+    },
+    {
+      "name": "Gergely",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/I._Gergely_p%C3%A1pa"
+    }
+  ],
+  "03-13": [
+    {
+      "name": "Leander",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Leander_von_Sevilla"
+    },
+    {
+      "name": "Krisztián",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Kriszti%C3%A1n"
+    }
+  ],
+  "03-14": [
+    {
+      "name": "Mathilde",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Mathilde_(Heilige)"
+    },
+    {
+      "name": "Matild",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Matild"
+    }
+  ],
+  "03-15": [
+    {
+      "name": "Klemens",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Klemens_Maria_Hofbauer"
+    },
+    {
+      "name": "Kristóf",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Krist%C3%B3f"
+    }
+  ],
+  "03-16": [
+    {
+      "name": "Heribert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Heribert_von_K%C3%B6ln"
+    },
+    {
+      "name": "Henrietta",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Henrietta"
+    }
+  ],
+  "03-17": [
+    {
+      "name": "Patrick",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Patrick_von_Irland"
+    },
+    {
+      "name": "Gertrúd",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nivelles-i_Szent_Gertr%C3%BAd"
+    }
+  ],
+  "03-18": [
+    {
+      "name": "Cyrill",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kyrill_von_Jerusalem"
+    },
+    {
+      "name": "Sándor",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/S%C3%A1ndor"
+    }
+  ],
+  "03-19": [
+    {
+      "name": "Josef",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Josef_von_Nazaret"
+    },
+    {
+      "name": "József",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_J%C3%B3zsef"
+    }
+  ],
+  "03-20": [
+    {
+      "name": "Claudia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Claudia"
+    },
+    {
+      "name": "Klaudia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Klaudia"
+    }
+  ],
+  "03-21": [
+    {
+      "name": "Christian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Christian"
+    },
+    {
+      "name": "Benedek",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nursiai_Szent_Benedek"
+    }
+  ],
+  "03-22": [
+    {
+      "name": "Lea",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Lea_von_Rom"
+    },
+    {
+      "name": "Beáta",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Be%C3%A1ta"
+    }
+  ],
+  "03-23": [
+    {
+      "name": "Turibio",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Toribio_de_Mogrovejo"
+    },
+    {
+      "name": "Emőke",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Em%C5%91ke"
+    }
+  ],
+  "03-24": [
+    {
+      "name": "Katharina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Katharina_von_Schweden"
+    },
+    {
+      "name": "Gábor",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/G%C3%A1briel_arkangyal"
+    }
+  ],
+  "03-25": [
+    {
+      "name": "Mariä Verkündigung",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Verk%C3%BCndigung_des_Herrn"
+    },
+    {
+      "name": "Irén",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Ir%C3%A9n"
+    }
+  ],
+  "03-26": [
+    {
+      "name": "Ludger",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Liudger"
+    },
+    {
+      "name": "Emánuel",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Em%C3%A1nuel"
+    }
+  ],
+  "03-27": [
+    {
+      "name": "Rupert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Rupert_von_Salzburg"
+    },
+    {
+      "name": "Hajnalka",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Hajnalka"
+    }
+  ],
+  "03-28": [
+    {
+      "name": "Guntram",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Guntram_I."
+    },
+    {
+      "name": "Gedeon",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gedeon"
+    }
+  ],
+  "03-29": [
+    {
+      "name": "Helmut",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Helmut"
+    },
+    {
+      "name": "Auguszta",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Auguszta"
+    }
+  ],
+  "03-30": [
+    {
+      "name": "Amadeus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Amadeus_von_Savoyen"
+    },
+    {
+      "name": "Zalán",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Zal%C3%A1n"
+    }
+  ],
+  "03-31": [
+    {
+      "name": "Cornelia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Cornelia"
+    },
+    {
+      "name": "Árpád",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%81rp%C3%A1d_magyar_fejedelem"
+    }
+  ],
+  "04-01": [
+    {
+      "name": "Hugo",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hugo_von_Grenoble"
+    },
+    {
+      "name": "Hugó",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Grenoble-i_Szent_Hug%C3%B3"
+    }
+  ],
+  "04-02": [
+    {
+      "name": "Franz von Paola",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Franz_von_Paola"
+    },
+    {
+      "name": "Áron",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%81ron"
+    }
+  ],
+  "04-03": [
+    {
+      "name": "Richard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Richard_von_Chichester"
+    },
+    {
+      "name": "Buda",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Buda"
+    }
+  ],
+  "04-04": [
+    {
+      "name": "Isidor",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Isidor_von_Sevilla"
+    },
+    {
+      "name": "Izidor",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Sevillai_Szent_Izidor"
+    }
+  ],
+  "04-05": [
+    {
+      "name": "Vinzenz Ferrer",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Vinzenz_Ferrer"
+    },
+    {
+      "name": "Vince",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ferreri_Szent_Vince"
+    }
+  ],
+  "04-06": [
+    {
+      "name": "Sixtus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Sixtus_I."
+    },
+    {
+      "name": "Vilmos",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Vilmos"
+    },
+    {
+      "name": "Notker",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Notker_Balbulus"
+    }
+  ],
+  "04-07": [
+    {
+      "name": "Johannes Baptist",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_Baptist_de_La_Salle"
+    },
+    {
+      "name": "Herman",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Herman"
+    }
+  ],
+  "04-08": [
+    {
+      "name": "Walter",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Walter_von_Pontoise"
+    },
+    {
+      "name": "Dénes",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_D%C3%A9nes"
+    }
+  ],
+  "04-09": [
+    {
+      "name": "Waltraud",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Waltraud_von_Mons"
+    },
+    {
+      "name": "Erhard",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Erhard"
+    }
+  ],
+  "04-10": [
+    {
+      "name": "Ezechiel",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ezechiel"
+    },
+    {
+      "name": "Zsolt",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Zsolt"
+    }
+  ],
+  "04-11": [
+    {
+      "name": "Stanislaus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Stanislaus_von_Krakau"
+    },
+    {
+      "name": "Leó",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/I._Le%C3%B3_p%C3%A1pa"
+    }
+  ],
+  "04-12": [
+    {
+      "name": "Julius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Julius_I."
+    },
+    {
+      "name": "Gyula",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/I._Gyula_p%C3%A1pa"
+    },
+    {
+      "name": "Zeno",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Zeno_von_Verona"
+    }
+  ],
+  "04-13": [
+    {
+      "name": "Martin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Martin_I."
+    },
+    {
+      "name": "Ida",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ida"
+    }
+  ],
+  "04-14": [
+    {
+      "name": "Ernestine",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ernestine"
+    },
+    {
+      "name": "Tibor",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Tibor"
+    }
+  ],
+  "04-15": [
+    {
+      "name": "Anastasia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Anastasia_von_Sirmium"
+    },
+    {
+      "name": "Anasztázia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Anaszt%C3%A1zia"
+    }
+  ],
+  "04-16": [
+    {
+      "name": "Bernadette",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bernadette_Soubirous"
+    },
+    {
+      "name": "Csongor",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Csongor"
+    }
+  ],
+  "04-17": [
+    {
+      "name": "Rudolf",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Rudolf"
+    },
+    {
+      "name": "Rudolf",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Rudolf"
+    }
+  ],
+  "04-18": [
+    {
+      "name": "Wigbert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wigbert"
+    },
+    {
+      "name": "Andrea",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Andrea"
+    }
+  ],
+  "04-19": [
+    {
+      "name": "Leo",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Leo_IX."
+    },
+    {
+      "name": "Emma",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Emma"
+    }
+  ],
+  "04-20": [
+    {
+      "name": "Odette",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Odette"
+    },
+    {
+      "name": "Tivadar",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Tivadar"
+    }
+  ],
+  "04-21": [
+    {
+      "name": "Konrad",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Konrad_von_Parzham"
+    },
+    {
+      "name": "Konrád",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Parzhami_Szent_Konr%C3%A1d"
+    }
+  ],
+  "04-22": [
+    {
+      "name": "Alfred",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Alfred"
+    },
+    {
+      "name": "Csilla",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Csilla"
+    }
+  ],
+  "04-23": [
+    {
+      "name": "Georg",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Georg_(Heiliger)"
+    },
+    {
+      "name": "Béla",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/B%C3%A9la"
+    }
+  ],
+  "04-24": [
+    {
+      "name": "Fidelis",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Fidelis_von_Sigmaringen"
+    },
+    {
+      "name": "György",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Gy%C3%B6rgy"
+    }
+  ],
+  "04-25": [
+    {
+      "name": "Markus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Markus_(Evangelist)"
+    },
+    {
+      "name": "Márk",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_M%C3%A1rk_evang%C3%A9lista"
+    }
+  ],
+  "04-26": [
+    {
+      "name": "Trudpert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Trudpert"
+    },
+    {
+      "name": "Ervin",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ervin"
+    }
+  ],
+  "04-27": [
+    {
+      "name": "Petrus Canisius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Petrus_Canisius"
+    },
+    {
+      "name": "Zita",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Zita"
+    }
+  ],
+  "04-28": [
+    {
+      "name": "Peter Chanel",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Pierre_Chanel"
+    },
+    {
+      "name": "Valéria",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Val%C3%A9ria"
+    }
+  ],
+  "04-29": [
+    {
+      "name": "Katharina von Siena",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Katharina_von_Siena"
+    },
+    {
+      "name": "Péter",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_P%C3%A9ter"
+    }
+  ],
+  "04-30": [
+    {
+      "name": "Pius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Pius_V."
+    },
+    {
+      "name": "Katalin",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szi%C3%A9nai_Szent_Katalin"
+    }
+  ],
+  "05-01": [
+    {
+      "name": "Josef der Arbeiter",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Josef_von_Nazaret"
+    },
+    {
+      "name": "Fülöp",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_F%C3%BCl%C3%B6p_apostol"
+    }
+  ],
+  "05-02": [
+    {
+      "name": "Athanasius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Athanasius_der_Gro%C3%9Fe"
+    },
+    {
+      "name": "Zsigmond",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Zsigmond"
+    },
+    {
+      "name": "Wiborada",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wiborada"
+    }
+  ],
+  "05-03": [
+    {
+      "name": "Philipp",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Philippus_(Apostel)"
+    },
+    {
+      "name": "Tímea",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/T%C3%ADmea"
+    }
+  ],
+  "05-04": [
+    {
+      "name": "Florian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Florian_von_Lorch"
+    },
+    {
+      "name": "Mónika",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_M%C3%B3nika"
+    }
+  ],
+  "05-05": [
+    {
+      "name": "Gotthard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Godehard_von_Hildesheim"
+    },
+    {
+      "name": "Györgyi",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gy%C3%B6rgyi"
+    },
+    {
+      "name": "Godehard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Godehard_von_Hildesheim"
+    }
+  ],
+  "05-06": [
+    {
+      "name": "Gundula",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gundula"
+    },
+    {
+      "name": "Ivett",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ivett"
+    }
+  ],
+  "05-07": [
+    {
+      "name": "Gisela",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gisela_von_Bayern"
+    },
+    {
+      "name": "Gizella",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Boldog_Gizella"
+    }
+  ],
+  "05-08": [
+    {
+      "name": "Ida",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ida"
+    },
+    {
+      "name": "Mihály",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Mih%C3%A1ly_arkangyal"
+    }
+  ],
+  "05-09": [
+    {
+      "name": "Beatus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Beatus"
+    },
+    {
+      "name": "Gergely",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gergely"
+    }
+  ],
+  "05-10": [
+    {
+      "name": "Damian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Damian_de_Veuster"
+    },
+    {
+      "name": "Ármin",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%81rmin"
+    }
+  ],
+  "05-11": [
+    {
+      "name": "Mamertus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Mamertus"
+    },
+    {
+      "name": "Ferenc",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ferenc"
+    }
+  ],
+  "05-12": [
+    {
+      "name": "Pankratius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Pankratius"
+    },
+    {
+      "name": "Pongrác",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Pongr%C3%A1c"
+    }
+  ],
+  "05-13": [
+    {
+      "name": "Servatius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Servatius_von_Tongern"
+    },
+    {
+      "name": "Szervác",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Szerv%C3%A1c"
+    }
+  ],
+  "05-14": [
+    {
+      "name": "Bonifatius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bonifatius_von_Tarsus"
+    },
+    {
+      "name": "Bonifác",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Bonif%C3%A1c"
+    }
+  ],
+  "05-15": [
+    {
+      "name": "Sophie",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Sophia_von_Rom"
+    },
+    {
+      "name": "Zsófia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/R%C3%B3mai_Szent_Zs%C3%B3fia"
+    }
+  ],
+  "05-16": [
+    {
+      "name": "Johannes Nepomuk",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_Nepomuk"
+    },
+    {
+      "name": "Mózes",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/M%C3%B3zes"
+    }
+  ],
+  "05-17": [
+    {
+      "name": "Paschalis",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Paschalis_Baylon"
+    },
+    {
+      "name": "Paszkál",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Baylon_Szent_Paszk%C3%A1l"
+    }
+  ],
+  "05-18": [
+    {
+      "name": "Erich",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Erik_IX._(Schweden)"
+    },
+    {
+      "name": "Alexandra",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Alexandra"
+    }
+  ],
+  "05-19": [
+    {
+      "name": "Ivo",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ivo_H%C3%A9lory"
+    },
+    {
+      "name": "Ivó",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Iv%C3%B3"
+    }
+  ],
+  "05-20": [
+    {
+      "name": "Bernhardin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bernhardin_von_Siena"
+    },
+    {
+      "name": "Bernát",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szi%C3%A9nai_Szent_Bernardin"
+    }
+  ],
+  "05-21": [
+    {
+      "name": "Hermann",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hermann_Joseph_von_Steinfeld"
+    },
+    {
+      "name": "Konstantin",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/I._Constantinus_r%C3%B3mai_cs%C3%A1sz%C3%A1r"
+    }
+  ],
+  "05-22": [
+    {
+      "name": "Rita",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Rita_von_Cascia"
+    },
+    {
+      "name": "Júlia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/J%C3%BAlia"
+    }
+  ],
+  "05-23": [
+    {
+      "name": "Desiderius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Desiderius_von_Vienne"
+    },
+    {
+      "name": "Dezső",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Dezs%C5%91"
+    }
+  ],
+  "05-24": [
+    {
+      "name": "Esther",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ester"
+    },
+    {
+      "name": "Eszter",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Eszter"
+    },
+    {
+      "name": "Dagobert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Dagobert_II."
+    }
+  ],
+  "05-25": [
+    {
+      "name": "Urban",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Urban_I."
+    },
+    {
+      "name": "Orbán",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/I._Orb%C3%A1n_p%C3%A1pa"
+    }
+  ],
+  "05-26": [
+    {
+      "name": "Philipp Neri",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Philipp_Neri"
+    },
+    {
+      "name": "Fülöp",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/N%C3%A9ri_Szent_F%C3%BCl%C3%B6p"
+    }
+  ],
+  "05-27": [
+    {
+      "name": "Augustin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Augustinus_von_Canterbury"
+    },
+    {
+      "name": "Hella",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Hella"
+    },
+    {
+      "name": "Bruno",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bruno_von_W%C3%BCrzburg"
+    }
+  ],
+  "05-28": [
+    {
+      "name": "Wilhelm",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wilhelm_von_Gellone"
+    },
+    {
+      "name": "Emil",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Emil"
+    }
+  ],
+  "05-29": [
+    {
+      "name": "Maximin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Maximin_von_Trier"
+    },
+    {
+      "name": "Magdolna",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Magdolna"
+    }
+  ],
+  "05-30": [
+    {
+      "name": "Ferdinand",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ferdinand_III._(Kastilien)"
+    },
+    {
+      "name": "Janka",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Janka"
+    }
+  ],
+  "05-31": [
+    {
+      "name": "Petronilla",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Petronilla"
+    },
+    {
+      "name": "Angéla",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ang%C3%A9la"
+    }
+  ],
+  "06-01": [
+    {
+      "name": "Justin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Justin_der_M%C3%A4rtyrer"
+    },
+    {
+      "name": "Tünde",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/T%C3%BCnde"
+    }
+  ],
+  "06-02": [
+    {
+      "name": "Marcellinus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Marcellinus_und_Petrus"
+    },
+    {
+      "name": "Kármen",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/K%C3%A1rmen"
+    }
+  ],
+  "06-03": [
+    {
+      "name": "Karl Lwanga",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Karl_Lwanga"
+    },
+    {
+      "name": "Klotild",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Klotild"
+    }
+  ],
+  "06-04": [
+    {
+      "name": "Christa",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Christa"
+    },
+    {
+      "name": "Bulcsú",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Bulcs%C3%BA"
+    }
+  ],
+  "06-05": [
+    {
+      "name": "Bonifatius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bonifatius"
+    },
+    {
+      "name": "Fatime",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Fatime"
+    },
+    {
+      "name": "Winfried",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bonifatius"
+    }
+  ],
+  "06-06": [
+    {
+      "name": "Norbert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Norbert_von_Xanten"
+    },
+    {
+      "name": "Norbert",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Norbert"
+    }
+  ],
+  "06-07": [
+    {
+      "name": "Robert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Robert_von_Newminster"
+    },
+    {
+      "name": "Róbert",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/R%C3%B3bert"
+    }
+  ],
+  "06-08": [
+    {
+      "name": "Medardus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Medardus_von_Noyon"
+    },
+    {
+      "name": "Medárd",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Med%C3%A1rd"
+    }
+  ],
+  "06-09": [
+    {
+      "name": "Ephraim",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ephraem_der_Syrer"
+    },
+    {
+      "name": "Félix",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/F%C3%A9lix"
+    }
+  ],
+  "06-10": [
+    {
+      "name": "Diana",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Diana"
+    },
+    {
+      "name": "Margit",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Margit"
+    }
+  ],
+  "06-11": [
+    {
+      "name": "Barnabas",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Barnabas_(Apostel)"
+    },
+    {
+      "name": "Barnabás",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Barnab%C3%A1s"
+    }
+  ],
+  "06-12": [
+    {
+      "name": "Leo",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Leo_III._(Papst)"
+    },
+    {
+      "name": "Villő",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Vill%C5%91"
+    }
+  ],
+  "06-13": [
+    {
+      "name": "Antonius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Antonius_von_Padua"
+    },
+    {
+      "name": "Antal",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/P%C3%A1duai_Szent_Antal"
+    }
+  ],
+  "06-14": [
+    {
+      "name": "Hartwig",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hartwig"
+    },
+    {
+      "name": "Vazul",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nagy_Szent_Vazul"
+    }
+  ],
+  "06-15": [
+    {
+      "name": "Veit",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Vitus_(Heiliger)"
+    },
+    {
+      "name": "Jolán",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Jol%C3%A1n"
+    }
+  ],
+  "06-16": [
+    {
+      "name": "Benno",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Benno_von_Mei%C3%9Fen"
+    },
+    {
+      "name": "Jusztin",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Jusztin"
+    }
+  ],
+  "06-17": [
+    {
+      "name": "Adolf",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Adolf_von_Osnabr%C3%BCck"
+    },
+    {
+      "name": "Laura",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Laura"
+    }
+  ],
+  "06-18": [
+    {
+      "name": "Elisabeth",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Elisabeth_von_Sch%C3%B6nau"
+    },
+    {
+      "name": "Arnold",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Arnold"
+    }
+  ],
+  "06-19": [
+    {
+      "name": "Romuald",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Romuald"
+    },
+    {
+      "name": "Gyárfás",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gy%C3%A1rf%C3%A1s"
+    }
+  ],
+  "06-20": [
+    {
+      "name": "Adalbert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Adalbert_von_Magdeburg"
+    },
+    {
+      "name": "Rafael",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Rafael_arkangyal"
+    }
+  ],
+  "06-21": [
+    {
+      "name": "Alois",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Aloisius_von_Gonzaga"
+    },
+    {
+      "name": "Alajos",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gonzaga_Szent_Alajos"
+    }
+  ],
+  "06-22": [
+    {
+      "name": "Thomas Morus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Thomas_Morus"
+    },
+    {
+      "name": "Paulina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Paulina"
+    }
+  ],
+  "06-23": [
+    {
+      "name": "Edeltraud",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Etheldreda"
+    },
+    {
+      "name": "Zoltán",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Zolt%C3%A1n"
+    }
+  ],
+  "06-24": [
+    {
+      "name": "Johannes der Täufer",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_der_T%C3%A4ufer"
+    },
+    {
+      "name": "Iván",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Keresztel%C5%91_Szent_J%C3%A1nos"
+    }
+  ],
+  "06-25": [
+    {
+      "name": "Wilhelm",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wilhelm_von_Vercelli"
+    },
+    {
+      "name": "Vilmos",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Vilmos"
+    }
+  ],
+  "06-26": [
+    {
+      "name": "Johannes und Paul",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_und_Paulus"
+    },
+    {
+      "name": "János",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/J%C3%A1nos"
+    }
+  ],
+  "06-27": [
+    {
+      "name": "Hemma",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hemma_von_Gurk"
+    },
+    {
+      "name": "László",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/I._L%C3%A1szl%C3%B3_magyar_kir%C3%A1ly"
+    }
+  ],
+  "06-28": [
+    {
+      "name": "Irenäus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Iren%C3%A4us_von_Lyon"
+    },
+    {
+      "name": "Levente",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Levente"
+    }
+  ],
+  "06-29": [
+    {
+      "name": "Peter und Paul",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Peter_und_Paul"
+    },
+    {
+      "name": "Péter",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_P%C3%A9ter"
+    }
+  ],
+  "06-30": [
+    {
+      "name": "Otto",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Otto_von_Bamberg"
+    },
+    {
+      "name": "Pál",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/P%C3%A1l_apostol"
+    }
+  ],
+  "07-01": [
+    {
+      "name": "Theobald",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Theobald_von_Provins"
+    },
+    {
+      "name": "Tihamér",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Tiham%C3%A9r"
+    }
+  ],
+  "07-02": [
+    {
+      "name": "Mariä Heimsuchung",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Mari%C3%A4_Heimsuchung"
+    },
+    {
+      "name": "Ottó",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Bambergi_Szent_Ott%C3%B3"
+    }
+  ],
+  "07-03": [
+    {
+      "name": "Thomas",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Thomas_(Apostel)"
+    },
+    {
+      "name": "Kornél",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Korn%C3%A9l"
+    }
+  ],
+  "07-04": [
+    {
+      "name": "Ulrich",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ulrich_von_Augsburg"
+    },
+    {
+      "name": "Ulrik",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Augsburgi_Szent_Ulrik"
+    }
+  ],
+  "07-05": [
+    {
+      "name": "Antonius Maria",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Antonio_Maria_Zaccaria"
+    },
+    {
+      "name": "Emese",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Emese"
+    }
+  ],
+  "07-06": [
+    {
+      "name": "Maria Goretti",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Maria_Goretti"
+    },
+    {
+      "name": "Csaba",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Csaba"
+    }
+  ],
+  "07-07": [
+    {
+      "name": "Willibald",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Willibald_von_Eichst%C3%A4tt"
+    },
+    {
+      "name": "Apollónia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Apoll%C3%B3nia"
+    }
+  ],
+  "07-08": [
+    {
+      "name": "Kilian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kilian_(Heiliger)"
+    },
+    {
+      "name": "Ellák",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ell%C3%A1k"
+    }
+  ],
+  "07-09": [
+    {
+      "name": "Veronika",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Veronica_Giuliani"
+    },
+    {
+      "name": "Lukrécia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Lukr%C3%A9cia"
+    }
+  ],
+  "07-10": [
+    {
+      "name": "Erich",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Erich"
+    },
+    {
+      "name": "Amália",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Am%C3%A1lia"
+    },
+    {
+      "name": "Knud",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Knut_IV._(D%C3%A4nemark)"
+    }
+  ],
+  "07-11": [
+    {
+      "name": "Benedikt",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Benedikt_von_Nursia"
+    },
+    {
+      "name": "Nóra",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/N%C3%B3ra"
+    }
+  ],
+  "07-12": [
+    {
+      "name": "Felix",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Felix"
+    },
+    {
+      "name": "Izabella",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Izabella"
+    }
+  ],
+  "07-13": [
+    {
+      "name": "Heinrich",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Heinrich_II._(HRR)"
+    },
+    {
+      "name": "Jenő",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Jen%C5%91"
+    }
+  ],
+  "07-14": [
+    {
+      "name": "Kamillus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kamillus_von_Lellis"
+    },
+    {
+      "name": "Örs",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%96rs"
+    }
+  ],
+  "07-15": [
+    {
+      "name": "Bonaventura",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bonaventura"
+    },
+    {
+      "name": "Henrik",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/II._Henrik_n%C3%A9met-r%C3%B3mai_cs%C3%A1sz%C3%A1r"
+    }
+  ],
+  "07-16": [
+    {
+      "name": "Carmen",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Carmen"
+    },
+    {
+      "name": "Valter",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Valter"
+    }
+  ],
+  "07-17": [
+    {
+      "name": "Alexius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Alexius_von_Edessa"
+    },
+    {
+      "name": "Endre",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Endre"
+    }
+  ],
+  "07-18": [
+    {
+      "name": "Friedrich",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Friedrich_von_Utrecht"
+    },
+    {
+      "name": "Frigyes",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Frigyes"
+    }
+  ],
+  "07-19": [
+    {
+      "name": "Marina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Marina"
+    },
+    {
+      "name": "Emília",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Em%C3%ADlia"
+    }
+  ],
+  "07-20": [
+    {
+      "name": "Margareta",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Margareta_von_Antiochia"
+    },
+    {
+      "name": "Illés",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ill%C3%A9s_pr%C3%B3f%C3%A9ta"
+    }
+  ],
+  "07-21": [
+    {
+      "name": "Laurentius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Laurentius_von_Brindisi"
+    },
+    {
+      "name": "Dániel",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/D%C3%A1niel_pr%C3%B3f%C3%A9ta"
+    }
+  ],
+  "07-22": [
+    {
+      "name": "Maria Magdalena",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Maria_Magdalena"
+    },
+    {
+      "name": "Magdolna",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/M%C3%A1ria_Magdolna"
+    }
+  ],
+  "07-23": [
+    {
+      "name": "Birgitta",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Birgitta_von_Schweden"
+    },
+    {
+      "name": "Lenke",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Lenke"
+    },
+    {
+      "name": "Liborius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Liborius"
+    }
+  ],
+  "07-24": [
+    {
+      "name": "Christina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Christina_von_Bolsena"
+    },
+    {
+      "name": "Kinga",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Kinga"
+    }
+  ],
+  "07-25": [
+    {
+      "name": "Jakobus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Jakobus_der_%C3%84ltere"
+    },
+    {
+      "name": "Kristóf",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Krist%C3%B3f"
+    }
+  ],
+  "07-26": [
+    {
+      "name": "Anna",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Anna_(Heilige)"
+    },
+    {
+      "name": "Anna",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Anna"
+    },
+    {
+      "name": "Tabea",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Tabea"
+    }
+  ],
+  "07-27": [
+    {
+      "name": "Berthold",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Berthold"
+    },
+    {
+      "name": "Olga",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Olga"
+    }
+  ],
+  "07-28": [
+    {
+      "name": "Innozenz",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Innozenz_I."
+    },
+    {
+      "name": "Szabolcs",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szabolcs"
+    }
+  ],
+  "07-29": [
+    {
+      "name": "Martha",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Marta_von_Betanien"
+    },
+    {
+      "name": "Márta",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_M%C3%A1rta"
+    }
+  ],
+  "07-30": [
+    {
+      "name": "Petrus Chrysologus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Petrus_Chrysologus"
+    },
+    {
+      "name": "Judit",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Judit"
+    }
+  ],
+  "07-31": [
+    {
+      "name": "Ignatius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ignatius_von_Loyola"
+    },
+    {
+      "name": "Oszkár",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Oszk%C3%A1r"
+    }
+  ],
+  "08-01": [
+    {
+      "name": "Alfons",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Alfons_Maria_von_Liguori"
+    },
+    {
+      "name": "Boglárka",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Bogl%C3%A1rka"
+    },
+    {
+      "name": "Eusebius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Eusebius_von_Vercelli"
+    }
+  ],
+  "08-02": [
+    {
+      "name": "Eusebius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Eusebius_von_Vercelli"
+    },
+    {
+      "name": "Lehel",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Lehel"
+    }
+  ],
+  "08-03": [
+    {
+      "name": "Lydia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Lydia_(Bibel)"
+    },
+    {
+      "name": "Hermina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Hermina"
+    }
+  ],
+  "08-04": [
+    {
+      "name": "Johannes Vianney",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Jean-Marie_Vianney"
+    },
+    {
+      "name": "Domonkos",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Domonkos"
+    }
+  ],
+  "08-05": [
+    {
+      "name": "Oswald",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Oswald_(Northumbria)"
+    },
+    {
+      "name": "Krisztina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Krisztina"
+    }
+  ],
+  "08-06": [
+    {
+      "name": "Verklärung des Herrn",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Verkl%C3%A4rung_des_Herrn"
+    },
+    {
+      "name": "Berta",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Berta"
+    }
+  ],
+  "08-07": [
+    {
+      "name": "Kajetan",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kajetan_von_Thiene"
+    },
+    {
+      "name": "Ibolya",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Ibolya"
+    },
+    {
+      "name": "Afra",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Afra_von_Augsburg"
+    }
+  ],
+  "08-08": [
+    {
+      "name": "Dominikus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Dominikus"
+    },
+    {
+      "name": "László",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/L%C3%A1szl%C3%B3"
+    }
+  ],
+  "08-09": [
+    {
+      "name": "Edith",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Edith_Stein"
+    },
+    {
+      "name": "Emőd",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Em%C5%91d"
+    }
+  ],
+  "08-10": [
+    {
+      "name": "Laurentius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Laurentius_von_Rom"
+    },
+    {
+      "name": "Lőrinc",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_L%C5%91rinc"
+    }
+  ],
+  "08-11": [
+    {
+      "name": "Klara",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Klara_von_Assisi"
+    },
+    {
+      "name": "Zsuzsanna",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Kl%C3%A1ra"
+    }
+  ],
+  "08-12": [
+    {
+      "name": "Johanna",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johanna_Franziska_von_Chantal"
+    },
+    {
+      "name": "Klára",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Kl%C3%A1ra"
+    }
+  ],
+  "08-13": [
+    {
+      "name": "Hippolyt",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hippolyt_von_Rom"
+    },
+    {
+      "name": "Ipoly",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Ipoly"
+    },
+    {
+      "name": "Radegundis",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Radegundis"
+    }
+  ],
+  "08-14": [
+    {
+      "name": "Maximilian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Maximilian_Kolbe"
+    },
+    {
+      "name": "Marcell",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Maximilian_Kolbe"
+    }
+  ],
+  "08-15": [
+    {
+      "name": "Mariä Himmelfahrt",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Mari%C3%A4_Himmelfahrt"
+    },
+    {
+      "name": "Mária",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nagyboldogasszony"
+    }
+  ],
+  "08-16": [
+    {
+      "name": "Stephan",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Stephan_I._(Ungarn)"
+    },
+    {
+      "name": "Rókus",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_R%C3%B3kus"
+    }
+  ],
+  "08-17": [
+    {
+      "name": "Hyazinth",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hyazinth_von_Polen"
+    },
+    {
+      "name": "Jácint",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_J%C3%A1cint"
+    }
+  ],
+  "08-18": [
+    {
+      "name": "Helena",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Helena_(Mutter_Konstantins_des_Gro%C3%9Fen)"
+    },
+    {
+      "name": "Ilona",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Ilona"
+    }
+  ],
+  "08-19": [
+    {
+      "name": "Johannes Eudes",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_Eudes"
+    },
+    {
+      "name": "Huba",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Huba"
+    }
+  ],
+  "08-20": [
+    {
+      "name": "Bernhard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bernhard_von_Clairvaux"
+    },
+    {
+      "name": "István",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/I._Istv%C3%A1n_magyar_kir%C3%A1ly"
+    }
+  ],
+  "08-21": [
+    {
+      "name": "Pius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Pius_X."
+    },
+    {
+      "name": "Sámuel",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/S%C3%A1muel"
+    }
+  ],
+  "08-22": [
+    {
+      "name": "Maria Königin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Maria_K%C3%B6nigin"
+    },
+    {
+      "name": "Menyhért",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Menyh%C3%A9rt"
+    }
+  ],
+  "08-23": [
+    {
+      "name": "Rosa",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Rosa_von_Lima"
+    },
+    {
+      "name": "Bence",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Bence"
+    }
+  ],
+  "08-24": [
+    {
+      "name": "Bartholomäus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bartholom%C3%A4us_(Apostel)"
+    },
+    {
+      "name": "Bertalan",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Bertalan_apostol"
+    },
+    {
+      "name": "Audoen",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ouen_(Heiliger)"
+    }
+  ],
+  "08-25": [
+    {
+      "name": "Ludwig",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ludwig_IX._(Frankreich)"
+    },
+    {
+      "name": "Lajos",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/IX._Lajos_francia_kir%C3%A1ly"
+    }
+  ],
+  "08-26": [
+    {
+      "name": "Miriam",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Miriam"
+    },
+    {
+      "name": "Izsó",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Izs%C3%B3"
+    }
+  ],
+  "08-27": [
+    {
+      "name": "Monika",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Monika_von_Tagaste"
+    },
+    {
+      "name": "Gáspár",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/G%C3%A1sp%C3%A1r"
+    }
+  ],
+  "08-28": [
+    {
+      "name": "Augustinus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Augustinus_von_Hippo"
+    },
+    {
+      "name": "Ágoston",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_%C3%81goston"
+    }
+  ],
+  "08-29": [
+    {
+      "name": "Sabina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Sabina"
+    },
+    {
+      "name": "Beatrix",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Beatrix"
+    }
+  ],
+  "08-30": [
+    {
+      "name": "Felix",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Felix_und_Adauctus"
+    },
+    {
+      "name": "Rózsa",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Limai_Szent_R%C3%B3za"
+    }
+  ],
+  "08-31": [
+    {
+      "name": "Raimund",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Raimund_Nonnatus"
+    },
+    {
+      "name": "Erika",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Erika"
+    }
+  ],
+  "09-01": [
+    {
+      "name": "Ägidius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/%C3%84gidius_(Heiliger)"
+    },
+    {
+      "name": "Egyed",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Egyed"
+    },
+    {
+      "name": "Verena",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Verena_(Heilige)"
+    }
+  ],
+  "09-02": [
+    {
+      "name": "Ingrid",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ingrid"
+    },
+    {
+      "name": "Rebeka",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Rebeka"
+    }
+  ],
+  "09-03": [
+    {
+      "name": "Gregor",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gregor_der_Gro%C3%9Fe"
+    },
+    {
+      "name": "Hilda",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Hilda"
+    }
+  ],
+  "09-04": [
+    {
+      "name": "Rosalia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Rosalia_(Heilige)"
+    },
+    {
+      "name": "Rozália",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Roz%C3%A1lia"
+    }
+  ],
+  "09-05": [
+    {
+      "name": "Teresa",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Mutter_Teresa"
+    },
+    {
+      "name": "Viktor",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Viktor"
+    }
+  ],
+  "09-06": [
+    {
+      "name": "Magnus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Magnus_von_F%C3%BCssen"
+    },
+    {
+      "name": "Zakariás",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Zakari%C3%A1s"
+    }
+  ],
+  "09-07": [
+    {
+      "name": "Regina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Regina_(Heilige)"
+    },
+    {
+      "name": "Regina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Regina"
+    }
+  ],
+  "09-08": [
+    {
+      "name": "Mariä Geburt",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Mari%C3%A4_Geburt"
+    },
+    {
+      "name": "Mária",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Kisboldogasszony"
+    }
+  ],
+  "09-09": [
+    {
+      "name": "Petrus Claver",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Petrus_Claver"
+    },
+    {
+      "name": "Ádám",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%81d%C3%A1m"
+    }
+  ],
+  "09-10": [
+    {
+      "name": "Nikolaus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Nikolaus_von_Tolentino"
+    },
+    {
+      "name": "Nikolett",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nikolett"
+    }
+  ],
+  "09-11": [
+    {
+      "name": "Helga",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Helga"
+    },
+    {
+      "name": "Teodóra",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Teod%C3%B3ra"
+    }
+  ],
+  "09-12": [
+    {
+      "name": "Mariä Namen",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Mari%C3%A4_Namen"
+    },
+    {
+      "name": "Mária",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/M%C3%A1ria"
+    },
+    {
+      "name": "Guido",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Guido_von_Anderlecht"
+    }
+  ],
+  "09-13": [
+    {
+      "name": "Johannes Chrysostomus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_Chrysostomos"
+    },
+    {
+      "name": "Kornél",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Korn%C3%A9l"
+    }
+  ],
+  "09-14": [
+    {
+      "name": "Kreuzerhöhung",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kreuzerh%C3%B6hung"
+    },
+    {
+      "name": "Szeréna",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szer%C3%A9na"
+    }
+  ],
+  "09-15": [
+    {
+      "name": "Dolores",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ged%C3%A4chtnis_der_Schmerzen_Mariens"
+    },
+    {
+      "name": "Enikő",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Enik%C5%91"
+    }
+  ],
+  "09-16": [
+    {
+      "name": "Kornelius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Cornelius_(Papst)"
+    },
+    {
+      "name": "Edit",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Edit"
+    }
+  ],
+  "09-17": [
+    {
+      "name": "Hildegard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hildegard_von_Bingen"
+    },
+    {
+      "name": "Zsófia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Zs%C3%B3fia"
+    }
+  ],
+  "09-18": [
+    {
+      "name": "Lambert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Lambert_von_L%C3%BCttich"
+    },
+    {
+      "name": "Diána",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Di%C3%A1na"
+    }
+  ],
+  "09-19": [
+    {
+      "name": "Januarius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Januarius"
+    },
+    {
+      "name": "Vilhelmina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Vilhelmina"
+    }
+  ],
+  "09-20": [
+    {
+      "name": "Eustachius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Eustachius"
+    },
+    {
+      "name": "Friderika",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Friderika"
+    }
+  ],
+  "09-21": [
+    {
+      "name": "Matthäus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Matth%C3%A4us_(Evangelist)"
+    },
+    {
+      "name": "Máté",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_M%C3%A1t%C3%A9_evang%C3%A9lista"
+    }
+  ],
+  "09-22": [
+    {
+      "name": "Mauritius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Mauritius_(Heiliger)"
+    },
+    {
+      "name": "Móric",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_M%C3%B3ric"
+    },
+    {
+      "name": "Emmeram",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Emmeram_von_Regensburg"
+    }
+  ],
+  "09-23": [
+    {
+      "name": "Thekla",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Thekla_von_Ikonium"
+    },
+    {
+      "name": "Tekla",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Tekla"
+    }
+  ],
+  "09-24": [
+    {
+      "name": "Rupert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Rupert_von_Salzburg"
+    },
+    {
+      "name": "Gellért",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Gell%C3%A9rt"
+    },
+    {
+      "name": "Gerhard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gerhard_von_Csan%C3%A1d"
+    }
+  ],
+  "09-25": [
+    {
+      "name": "Nikolaus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Niklaus_von_Fl%C3%BCe"
+    },
+    {
+      "name": "Eufrozina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Eufrozina"
+    }
+  ],
+  "09-26": [
+    {
+      "name": "Kosmas",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kosmas_und_Damian"
+    },
+    {
+      "name": "Jusztina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Jusztina"
+    }
+  ],
+  "09-27": [
+    {
+      "name": "Vinzenz",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Vinzenz_von_Paul"
+    },
+    {
+      "name": "Adalbert",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Adalbert"
+    }
+  ],
+  "09-28": [
+    {
+      "name": "Wenzel",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wenzel_von_B%C3%B6hmen"
+    },
+    {
+      "name": "Vencel",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Vencel"
+    },
+    {
+      "name": "Lioba",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Lioba_von_Tauberbischofsheim"
+    }
+  ],
+  "09-29": [
+    {
+      "name": "Michael",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Michael_(Erzengel)"
+    },
+    {
+      "name": "Mihály",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Mih%C3%A1ly_arkangyal"
+    }
+  ],
+  "09-30": [
+    {
+      "name": "Hieronymus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hieronymus_(Kirchenvater)"
+    },
+    {
+      "name": "Jeromos",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Jeromos"
+    }
+  ],
+  "10-01": [
+    {
+      "name": "Therese",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Therese_von_Lisieux"
+    },
+    {
+      "name": "Malvin",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Malvin"
+    }
+  ],
+  "10-02": [
+    {
+      "name": "Schutzengel",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Schutzengel"
+    },
+    {
+      "name": "Petra",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Petra"
+    }
+  ],
+  "10-03": [
+    {
+      "name": "Ewald",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Br%C3%BCder_Ewald"
+    },
+    {
+      "name": "Helga",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Helga"
+    }
+  ],
+  "10-04": [
+    {
+      "name": "Franz von Assisi",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Franz_von_Assisi"
+    },
+    {
+      "name": "Ferenc",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Assisi_Szent_Ferenc"
+    }
+  ],
+  "10-05": [
+    {
+      "name": "Meinolf",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Meinolf"
+    },
+    {
+      "name": "Aurél",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Aur%C3%A9l"
+    }
+  ],
+  "10-06": [
+    {
+      "name": "Bruno",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bruno_von_K%C3%B6ln"
+    },
+    {
+      "name": "Brúnó",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/K%C3%B6lni_Szent_Br%C3%BAn%C3%B3"
+    }
+  ],
+  "10-07": [
+    {
+      "name": "Justina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Justina"
+    },
+    {
+      "name": "Amália",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Am%C3%A1lia"
+    }
+  ],
+  "10-08": [
+    {
+      "name": "Simeon",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Simeon"
+    },
+    {
+      "name": "Koppány",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Kopp%C3%A1ny"
+    }
+  ],
+  "10-09": [
+    {
+      "name": "Dionysius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Dionysius_von_Paris"
+    },
+    {
+      "name": "Dénes",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/P%C3%A1rizsi_Szent_D%C3%A9nes"
+    }
+  ],
+  "10-10": [
+    {
+      "name": "Viktor",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Viktor_von_Xanten"
+    },
+    {
+      "name": "Gedeon",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gedeon"
+    },
+    {
+      "name": "Gereon",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gereon_von_K%C3%B6ln"
+    }
+  ],
+  "10-11": [
+    {
+      "name": "Bruno",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Brun_von_K%C3%B6ln"
+    },
+    {
+      "name": "Brigitta",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Brigitta"
+    }
+  ],
+  "10-12": [
+    {
+      "name": "Maximilian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Maximilian_vom_Pongau"
+    },
+    {
+      "name": "Miksa",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Miksa"
+    }
+  ],
+  "10-13": [
+    {
+      "name": "Eduard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Eduard_der_Bekenner"
+    },
+    {
+      "name": "Kálmán",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/K%C3%A1lm%C3%A1n"
+    },
+    {
+      "name": "Koloman",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Koloman_(Heiliger)"
+    }
+  ],
+  "10-14": [
+    {
+      "name": "Kallistus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Calixt_I."
+    },
+    {
+      "name": "Helén",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Hel%C3%A9n"
+    }
+  ],
+  "10-15": [
+    {
+      "name": "Teresa",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Teresa_von_%C3%81vila"
+    },
+    {
+      "name": "Teréz",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%81vilai_Szent_Ter%C3%A9z"
+    }
+  ],
+  "10-16": [
+    {
+      "name": "Gallus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gallus_(Heiliger)"
+    },
+    {
+      "name": "Gál",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_G%C3%A1l"
+    }
+  ],
+  "10-17": [
+    {
+      "name": "Ignatius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ignatius_von_Antiochien"
+    },
+    {
+      "name": "Hedvig",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Hedvig"
+    }
+  ],
+  "10-18": [
+    {
+      "name": "Lukas",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Lukas_(Evangelist)"
+    },
+    {
+      "name": "Lukács",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Luk%C3%A1cs_evang%C3%A9lista"
+    }
+  ],
+  "10-19": [
+    {
+      "name": "Paul vom Kreuz",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Paul_vom_Kreuz"
+    },
+    {
+      "name": "Nándor",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/N%C3%A1ndor"
+    }
+  ],
+  "10-20": [
+    {
+      "name": "Wendelin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wendelin_(Heiliger)"
+    },
+    {
+      "name": "Vendel",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Vendel"
+    }
+  ],
+  "10-21": [
+    {
+      "name": "Ursula",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ursula_von_K%C3%B6ln"
+    },
+    {
+      "name": "Orsolya",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Orsolya"
+    }
+  ],
+  "10-22": [
+    {
+      "name": "Cordula",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Cordula"
+    },
+    {
+      "name": "Előd",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/El%C5%91d"
+    }
+  ],
+  "10-23": [
+    {
+      "name": "Johannes Capistrano",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_Capistranus"
+    },
+    {
+      "name": "Gyöngyi",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gy%C3%B6ngyi"
+    }
+  ],
+  "10-24": [
+    {
+      "name": "Antonius Maria",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Antonius_Maria_Claret"
+    },
+    {
+      "name": "Salamon",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Salamon"
+    }
+  ],
+  "10-25": [
+    {
+      "name": "Krispin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Crispinus_und_Crispinianus"
+    },
+    {
+      "name": "Blanka",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Blanka"
+    },
+    {
+      "name": "Tabea",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Tabea"
+    },
+    {
+      "name": "Tabita",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Tabea"
+    }
+  ],
+  "10-26": [
+    {
+      "name": "Amandus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Amandus"
+    },
+    {
+      "name": "Dömötör",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Demeter"
+    }
+  ],
+  "10-27": [
+    {
+      "name": "Sabina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Sabina"
+    },
+    {
+      "name": "Szabina",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szabina"
+    }
+  ],
+  "10-28": [
+    {
+      "name": "Simon",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Simon_Zelotes"
+    },
+    {
+      "name": "Simon",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Simon_apostol"
+    }
+  ],
+  "10-29": [
+    {
+      "name": "Ermelinda",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ermelinda"
+    },
+    {
+      "name": "Nárcisz",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/N%C3%A1rcisz"
+    }
+  ],
+  "10-30": [
+    {
+      "name": "Alfons",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Alfons"
+    },
+    {
+      "name": "Alfonz",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Alfonz"
+    }
+  ],
+  "10-31": [
+    {
+      "name": "Wolfgang",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wolfgang_von_Regensburg"
+    },
+    {
+      "name": "Farkas",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Regensburgi_Szent_Farkas"
+    }
+  ],
+  "11-01": [
+    {
+      "name": "Allerheiligen",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Allerheiligen"
+    },
+    {
+      "name": "Marianna",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Mindenszentek"
+    }
+  ],
+  "11-02": [
+    {
+      "name": "Allerseelen",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Allerseelen"
+    },
+    {
+      "name": "Achilles",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Halottak_napja"
+    }
+  ],
+  "11-03": [
+    {
+      "name": "Hubertus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Hubertus_von_L%C3%BCttich"
+    },
+    {
+      "name": "Győző",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gy%C5%91z%C5%91"
+    },
+    {
+      "name": "Pirmin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Pirminius"
+    }
+  ],
+  "11-04": [
+    {
+      "name": "Karl Borromäus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Karl_Borrom%C3%A4us"
+    },
+    {
+      "name": "Károly",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Borromeo_Szent_K%C3%A1roly"
+    }
+  ],
+  "11-05": [
+    {
+      "name": "Emmerich",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Emmerich_(Heiliger)"
+    },
+    {
+      "name": "Imre",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Imre_herceg"
+    }
+  ],
+  "11-06": [
+    {
+      "name": "Leonhard",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Leonhard_von_Limoges"
+    },
+    {
+      "name": "Lénárd",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_L%C3%A9n%C3%A1rd"
+    }
+  ],
+  "11-07": [
+    {
+      "name": "Willibrord",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Willibrord"
+    },
+    {
+      "name": "Rezső",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Rezs%C5%91"
+    }
+  ],
+  "11-08": [
+    {
+      "name": "Gottfried",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gottfried_von_Amiens"
+    },
+    {
+      "name": "Zsombor",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Zsombor"
+    }
+  ],
+  "11-09": [
+    {
+      "name": "Theodor",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Theodor_Tiro"
+    },
+    {
+      "name": "Tivadar",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Tivadar"
+    }
+  ],
+  "11-10": [
+    {
+      "name": "Leo",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Leo_der_Gro%C3%9Fe"
+    },
+    {
+      "name": "Réka",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/R%C3%A9ka"
+    }
+  ],
+  "11-11": [
+    {
+      "name": "Martin",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Martin_von_Tours"
+    },
+    {
+      "name": "Márton",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Tours-i_Szent_M%C3%A1rton"
+    }
+  ],
+  "11-12": [
+    {
+      "name": "Josaphat",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Josaphat_Kunzewitsch"
+    },
+    {
+      "name": "Jónás",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/J%C3%B3n%C3%A1s"
+    },
+    {
+      "name": "Kunibert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Kunibert_von_K%C3%B6ln"
+    }
+  ],
+  "11-13": [
+    {
+      "name": "Eugen",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Eugen_I."
+    },
+    {
+      "name": "Szilvia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szilvia"
+    }
+  ],
+  "11-14": [
+    {
+      "name": "Nikolaus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Nikolaus"
+    },
+    {
+      "name": "Aliz",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Aliz"
+    }
+  ],
+  "11-15": [
+    {
+      "name": "Albert",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Albertus_Magnus"
+    },
+    {
+      "name": "Albert",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nagy_Szent_Albert"
+    },
+    {
+      "name": "Leopold",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Leopold_III._(%C3%96sterreich)"
+    }
+  ],
+  "11-16": [
+    {
+      "name": "Margareta",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Margareta_von_Schottland"
+    },
+    {
+      "name": "Ödön",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%96d%C3%B6n"
+    },
+    {
+      "name": "Otmar",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Otmar_von_St._Gallen"
+    }
+  ],
+  "11-17": [
+    {
+      "name": "Gertrud",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Gertrud_von_Helfta"
+    },
+    {
+      "name": "Hortenzia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Hortenzia"
+    }
+  ],
+  "11-18": [
+    {
+      "name": "Odo",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Odo_von_Cluny"
+    },
+    {
+      "name": "Jenő",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Jen%C5%91"
+    }
+  ],
+  "11-19": [
+    {
+      "name": "Elisabeth",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Elisabeth_von_Th%C3%BCringen"
+    },
+    {
+      "name": "Erzsébet",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%81rp%C3%A1d-h%C3%A1zi_Szent_Erzs%C3%A9bet"
+    }
+  ],
+  "11-20": [
+    {
+      "name": "Korbinian",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Korbinian"
+    },
+    {
+      "name": "Jolán",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Jol%C3%A1n"
+    }
+  ],
+  "11-21": [
+    {
+      "name": "Rufus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Rufus"
+    },
+    {
+      "name": "Olivér",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Oliv%C3%A9r"
+    }
+  ],
+  "11-22": [
+    {
+      "name": "Cäcilia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/C%C3%A4cilia_von_Rom"
+    },
+    {
+      "name": "Cecília",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Cec%C3%ADlia"
+    }
+  ],
+  "11-23": [
+    {
+      "name": "Klemens",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Clemens_von_Rom"
+    },
+    {
+      "name": "Kelemen",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/I._Kelemen_p%C3%A1pa"
+    }
+  ],
+  "11-24": [
+    {
+      "name": "Flora",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Flora"
+    },
+    {
+      "name": "Emma",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Emma"
+    }
+  ],
+  "11-25": [
+    {
+      "name": "Katharina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Katharina_von_Alexandria"
+    },
+    {
+      "name": "Katalin",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Alexandriai_Szent_Katalin"
+    }
+  ],
+  "11-26": [
+    {
+      "name": "Konrad",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Konrad_von_Konstanz"
+    },
+    {
+      "name": "Virág",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Vir%C3%A1g"
+    }
+  ],
+  "11-27": [
+    {
+      "name": "Virgil",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Virgil_von_Salzburg"
+    },
+    {
+      "name": "Virgil",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Virgil"
+    }
+  ],
+  "11-28": [
+    {
+      "name": "Jakob",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Jakob"
+    },
+    {
+      "name": "Stefánia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Stef%C3%A1nia"
+    }
+  ],
+  "11-29": [
+    {
+      "name": "Friedrich",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Friedrich"
+    },
+    {
+      "name": "Taksony",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Taksony"
+    }
+  ],
+  "11-30": [
+    {
+      "name": "Andreas",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Andreas_(Apostel)"
+    },
+    {
+      "name": "András",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Andr%C3%A1s_apostol"
+    }
+  ],
+  "12-01": [
+    {
+      "name": "Eligius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Eligius_von_Noyon"
+    },
+    {
+      "name": "Elza",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Elza"
+    }
+  ],
+  "12-02": [
+    {
+      "name": "Bibiana",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Bibiana_(Heilige)"
+    },
+    {
+      "name": "Melinda",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Melinda"
+    }
+  ],
+  "12-03": [
+    {
+      "name": "Franz Xaver",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Franz_Xaver"
+    },
+    {
+      "name": "Ferenc",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Xav%C3%A9ri_Szent_Ferenc"
+    }
+  ],
+  "12-04": [
+    {
+      "name": "Barbara",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Barbara_von_Nikomedien"
+    },
+    {
+      "name": "Borbála",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Borb%C3%A1la"
+    },
+    {
+      "name": "Anno",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Anno_II._von_K%C3%B6ln"
+    }
+  ],
+  "12-05": [
+    {
+      "name": "Anno",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Anno_II._von_K%C3%B6ln"
+    },
+    {
+      "name": "Vilma",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Vilma"
+    }
+  ],
+  "12-06": [
+    {
+      "name": "Nikolaus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Nikolaus_von_Myra"
+    },
+    {
+      "name": "Miklós",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Mikl%C3%B3s"
+    }
+  ],
+  "12-07": [
+    {
+      "name": "Ambrosius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Ambrosius_von_Mailand"
+    },
+    {
+      "name": "Ambrus",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Ambrus"
+    }
+  ],
+  "12-08": [
+    {
+      "name": "Mariä Empfängnis",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Unbefleckte_Empf%C3%A4ngnis"
+    },
+    {
+      "name": "Mária",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szepl%C5%91telen_fogantat%C3%A1s"
+    }
+  ],
+  "12-09": [
+    {
+      "name": "Edith",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Edith"
+    },
+    {
+      "name": "Natália",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Nat%C3%A1lia"
+    }
+  ],
+  "12-10": [
+    {
+      "name": "Angelina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Angelina"
+    },
+    {
+      "name": "Judit",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Judit"
+    }
+  ],
+  "12-11": [
+    {
+      "name": "Damasus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Damasus_I."
+    },
+    {
+      "name": "Árpád",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%81rp%C3%A1d"
+    }
+  ],
+  "12-12": [
+    {
+      "name": "Johanna",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johanna"
+    },
+    {
+      "name": "Gabriella",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Gabriella"
+    }
+  ],
+  "12-13": [
+    {
+      "name": "Lucia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Lucia_von_Syrakus"
+    },
+    {
+      "name": "Luca",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Luca"
+    },
+    {
+      "name": "Odilia",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Odilia"
+    }
+  ],
+  "12-14": [
+    {
+      "name": "Johannes vom Kreuz",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_vom_Kreuz"
+    },
+    {
+      "name": "Szilárda",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szil%C3%A1rda"
+    }
+  ],
+  "12-15": [
+    {
+      "name": "Christiana",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Christiana"
+    },
+    {
+      "name": "Valér",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Val%C3%A9r"
+    }
+  ],
+  "12-16": [
+    {
+      "name": "Adelheid",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Adelheid_von_Burgund"
+    },
+    {
+      "name": "Etelka",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Etelka"
+    },
+    {
+      "name": "Sturmius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Sturmius"
+    }
+  ],
+  "12-17": [
+    {
+      "name": "Lazarus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Lazarus"
+    },
+    {
+      "name": "Lázár",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/L%C3%A1z%C3%A1r"
+    }
+  ],
+  "12-18": [
+    {
+      "name": "Wunibald",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wunibald"
+    },
+    {
+      "name": "Auguszta",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Auguszta"
+    }
+  ],
+  "12-19": [
+    {
+      "name": "Susanna",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Susanna"
+    },
+    {
+      "name": "Viola",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Viola"
+    }
+  ],
+  "12-20": [
+    {
+      "name": "Julius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Julius"
+    },
+    {
+      "name": "Teofil",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Teofil"
+    }
+  ],
+  "12-21": [
+    {
+      "name": "Petrus Canisius",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Petrus_Canisius"
+    },
+    {
+      "name": "Tamás",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Tam%C3%A1s"
+    }
+  ],
+  "12-22": [
+    {
+      "name": "Jutta",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Jutta"
+    },
+    {
+      "name": "Zénó",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Z%C3%A9n%C3%B3"
+    }
+  ],
+  "12-23": [
+    {
+      "name": "Victoria",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Victoria"
+    },
+    {
+      "name": "Viktória",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Vikt%C3%B3ria"
+    }
+  ],
+  "12-24": [
+    {
+      "name": "Adam",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Adam_und_Eva"
+    },
+    {
+      "name": "Ádám",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%81d%C3%A1m"
+    },
+    {
+      "name": "Eva",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Adam_und_Eva"
+    },
+    {
+      "name": "Éva",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/%C3%89va"
+    }
+  ],
+  "12-25": [
+    {
+      "name": "Weihnachten",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Weihnachten"
+    },
+    {
+      "name": "Eugénia",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Kar%C3%A1csony"
+    }
+  ],
+  "12-26": [
+    {
+      "name": "Stephanus",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Stephanus"
+    },
+    {
+      "name": "István",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_Istv%C3%A1n_v%C3%A9rtan%C3%BA"
+    },
+    {
+      "name": "Wivina",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Wivina"
+    }
+  ],
+  "12-27": [
+    {
+      "name": "Johannes",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Johannes_(Evangelist)"
+    },
+    {
+      "name": "János",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Szent_J%C3%A1nos_evang%C3%A9lista"
+    }
+  ],
+  "12-28": [
+    {
+      "name": "Unschuldige Kinder",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Unschuldige_Kinder"
+    },
+    {
+      "name": "Kamilla",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Kamilla"
+    }
+  ],
+  "12-29": [
+    {
+      "name": "Thomas Becket",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Thomas_Becket"
+    },
+    {
+      "name": "Tamás",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/Becket_Szent_Tam%C3%A1s"
+    }
+  ],
+  "12-30": [
+    {
+      "name": "Felix",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Felix_I."
+    },
+    {
+      "name": "Dávid",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/D%C3%A1vid"
+    }
+  ],
+  "12-31": [
+    {
+      "name": "Silvester",
+      "country": "DE",
+      "url": "https://de.wikipedia.org/wiki/Silvester_I."
+    },
+    {
+      "name": "Szilveszter",
+      "country": "HU",
+      "url": "https://hu.wikipedia.org/wiki/I._Szilveszter_p%C3%A1pa"
+    }
+  ]
+}
