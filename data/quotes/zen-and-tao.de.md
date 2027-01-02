@@ -1,5 +1,6 @@
 ---
 category: Zen and Tao
+language: de
 ---
 
 „Der Tao, der sich sagen lässt, ist nicht der ewige Tao.“ – Tao Te Ching

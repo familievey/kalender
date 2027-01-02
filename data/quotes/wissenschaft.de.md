@@ -1,5 +1,6 @@
 ---
 category: Wissenschaft
+language: de
 ---
 
 „Phantasie ist wichtiger als Wissen, denn Wissen ist begrenzt.“ – Albert Einstein

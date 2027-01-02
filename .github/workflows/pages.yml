@@ -22,6 +22,8 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Generate data manifest
+        run: python3 scripts/generate_manifest.py
       - name: Stage site (index.html + data)
         run: |
           mkdir -p _site

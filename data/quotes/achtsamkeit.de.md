@@ -1,5 +1,6 @@
 ---
 category: Achtsamkeit
+language: de
 ---
 
 „In der Ruhe liegt die Kraft.“ – Sprichwort

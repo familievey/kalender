@@ -1,5 +1,6 @@
 ---
 category: Humor
+language: de
 ---
 
 „Ich habe nichts gegen Arbeit – ich finde nur, man sollte sie nicht überstürzen.“

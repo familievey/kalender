@@ -1,5 +1,6 @@
 ---
 category: Motivation
+language: de
 ---
 
 „Der Anfang ist die Hälfte des Ganzen.“ – Aristoteles

@@ -1,0 +1,175 @@
+{
+  "category": "Landschaften",
+  "pictures": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Zugspitzmassiv-von-Almkopf-2024.jpg/960px-Zugspitzmassiv-von-Almkopf-2024.jpg",
+      "attribution": {
+        "author": "Tuxyso",
+        "license": "CC BY-SA 4.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Zugspitzmassiv-von-Almkopf-2024.jpg"
+      },
+      "descriptions": {
+        "de": "Zugspitze",
+        "hu": "Zugspitze"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Zugspitze",
+        "hu": "https://hu.wikipedia.org/wiki/Zugspitze"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/K%C3%B6nigsee_in_Bayern.jpg/960px-K%C3%B6nigsee_in_Bayern.jpg",
+      "attribution": {
+        "author": "Mtt1734",
+        "license": "CC BY-SA 4.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:K%C3%B6nigsee_in_Bayern.jpg"
+      },
+      "descriptions": {
+        "de": "Königssee",
+        "hu": "Königssee"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/K%C3%B6nigssee",
+        "hu": "https://hu.wikipedia.org/wiki/K%C3%B6nigssee"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg/960px-20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg",
+      "attribution": {
+        "author": "Günter Seggebäing, Coesfeld",
+        "license": "CC BY-SA 3.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:20150824_Watzmann%2C_Berchtesgaden_%2801982%29.jpg"
+      },
+      "descriptions": {
+        "de": "Watzmann",
+        "hu": "Watzmann"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Watzmann",
+        "hu": "https://hu.wikipedia.org/wiki/Watzmann"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Aerial_image_of_W%C3%B6rthersee_%28view_from_the_southeast%29.jpg/960px-Aerial_image_of_W%C3%B6rthersee_%28view_from_the_southeast%29.jpg",
+      "attribution": {
+        "author": "Carsten Steger",
+        "license": "CC BY-SA 4.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_W%C3%B6rthersee_%28view_from_the_southeast%29.jpg"
+      },
+      "descriptions": {
+        "de": "Wörthersee",
+        "hu": "Wörthi-tó"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/W%C3%B6rthersee",
+        "hu": "https://hu.wikipedia.org/wiki/W%C3%B6rthi-t%C3%B3"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Bodensee%2C_Meersburg%2C_reger_Schiffsverkehr_und_die_Nagelfluhkette_im_Allg%C3%A4u.jpg/960px-Bodensee%2C_Meersburg%2C_reger_Schiffsverkehr_und_die_Nagelfluhkette_im_Allg%C3%A4u.jpg",
+      "attribution": {
+        "author": "JoachimKohler-HB",
+        "license": "CC BY-SA 4.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Bodensee%2C_Meersburg%2C_reger_Schiffsverkehr_und_die_Nagelfluhkette_im_Allg%C3%A4u.jpg"
+      },
+      "descriptions": {
+        "de": "Bodensee",
+        "hu": "Boden-tó"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Bodensee",
+        "hu": "https://hu.wikipedia.org/wiki/Boden-t%C3%B3"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Gerlachovsky_stit_from_Velicka_dolina.jpg",
+      "attribution": {
+        "author": "Kristo",
+        "license": "CC BY-SA 3.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Gerlachovsky_stit_from_Velicka_dolina.jpg"
+      },
+      "descriptions": {
+        "de": "Gerlachovský štít",
+        "hu": "Gerlachfalvi-csúcs"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Gerlachovsk%C3%BD_%C5%A1t%C3%ADt",
+        "hu": "https://hu.wikipedia.org/wiki/Gerlachfalvi-cs%C3%BAcs"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Eiger_Nordwand_-_panoramio_%281%29.jpg/960px-Eiger_Nordwand_-_panoramio_%281%29.jpg",
+      "attribution": {
+        "author": "qwesy qwesy",
+        "license": "CC BY 3.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Eiger_Nordwand_-_panoramio_%281%29.jpg"
+      },
+      "descriptions": {
+        "de": "Eiger",
+        "hu": "Eiger"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Eiger",
+        "hu": "https://hu.wikipedia.org/wiki/Eiger"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/3818_-_Riffelberg_-_Matterhorn_viewed_from_Gornergratbahn.JPG/960px-3818_-_Riffelberg_-_Matterhorn_viewed_from_Gornergratbahn.JPG",
+      "attribution": {
+        "author": "Andrew Bossi",
+        "license": "CC BY-SA 2.5",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:3818_-_Riffelberg_-_Matterhorn_viewed_from_Gornergratbahn.JPG"
+      },
+      "descriptions": {
+        "de": "Matterhorn",
+        "hu": "Matterhorn"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Matterhorn",
+        "hu": "https://hu.wikipedia.org/wiki/Matterhorn"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Aerial_image_of_the_Chiemsee_%28view_from_the_southwest%29.jpg/960px-Aerial_image_of_the_Chiemsee_%28view_from_the_southwest%29.jpg",
+      "attribution": {
+        "author": "Carsten Steger",
+        "license": "CC BY-SA 4.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Chiemsee_%28view_from_the_southwest%29.jpg"
+      },
+      "descriptions": {
+        "de": "Chiemsee",
+        "hu": "Chiemsee"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Chiemsee",
+        "hu": "https://hu.wikipedia.org/wiki/Chiemsee_%28t%C3%B3%29"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Aerial_image_of_the_Tegernsee_%28view_from_the_southeast%29.jpg/960px-Aerial_image_of_the_Tegernsee_%28view_from_the_southeast%29.jpg",
+      "attribution": {
+        "author": "Carsten Steger",
+        "license": "CC BY-SA 4.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_the_Tegernsee_%28view_from_the_southeast%29.jpg"
+      },
+      "descriptions": {
+        "de": "Tegernsee",
+        "hu": "Tegernsee"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Tegernsee",
+        "hu": "https://hu.wikipedia.org/wiki/Tegernsee_%28t%C3%B3%29"
+      }
+    }
+  ]
+}

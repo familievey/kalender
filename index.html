@@ -569,10 +569,9 @@
 
   // Data is fetched at runtime from the published data/ directory
   // (the Pages workflow stages index.html + data/ — no embedding, no build step).
-  // Add new data/quotes/*.md files to QUOTE_FILES so they join the quote pool.
-  const QUOTE_FILES = ['Achtsamkeit.md', 'Humor.md', 'Motivation.md', 'Wissenschaft.md', 'Zen and Tao.md'];
-  // Add new data/pictures/*.json files here so they join the picture pool.
-  const PICTURE_FILES = ['birds.json'];
+  // data/manifest.json lists the quote and picture collection files; it is
+  // generated at build time by scripts/generate_manifest.py, so adding a file
+  // to data/quotes/ or data/pictures/ is enough — no code change needed.
   let DATA = {};
   const QUOTES = [];
   const PICTURES = [];
@@ -927,18 +926,40 @@
       console.warn('namedays load failed:', e);
     }
 
+    // Manifest: which quote + picture collection files to load (generated at build time).
+    let quoteFiles = [];
+    let pictureFiles = [];
+    try {
+      const res = await fetch('data/manifest.json');
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const manifest = await res.json();
+      if (Array.isArray(manifest.quotes)) quoteFiles = manifest.quotes;
+      if (Array.isArray(manifest.pictures)) pictureFiles = manifest.pictures;
+    } catch (e) {
+      console.warn('manifest load failed:', e);
+    }
+
     // Quotes: one fetch per markdown file; missing/broken files are skipped.
-    const settled = await Promise.allSettled(QUOTE_FILES.map(async (file) => {
+    const settled = await Promise.allSettled(quoteFiles.map(async (file) => {
+      // The filename (e.g. "zen-and-tao.de.md") is only used to fetch the file;
+      // category and language come from the frontmatter below, never from the name.
       const res = await fetch('data/quotes/' + encodeURIComponent(file));
       if (!res.ok) throw new Error(file + ': HTTP ' + res.status);
       const raw = await res.text();
-      const m = raw.match(/^---\s*\ncategory:\s*(.+?)\s*\n---\s*\n/);
-      if (!m) throw new Error(file + ': missing frontmatter');
-      const category = m[1];
-      return raw.slice(m[0].length).split('\n---\n')
+      const fm = raw.match(/^---\n([\s\S]*?)\n---\n/);
+      if (!fm) throw new Error(file + ': missing frontmatter');
+      const meta = {};
+      fm[1].split('\n').forEach((line) => {
+        const kv = line.match(/^([\w-]+):\s*(.*)$/);
+        if (kv) meta[kv[1]] = kv[2].trim();
+      });
+      const category = meta.category;
+      const language = meta.language || null;
+      if (!category) throw new Error(file + ': missing category');
+      return raw.slice(fm[0].length).split('\n---\n')
         .map((s) => s.trim())
         .filter(Boolean)
-        .map((text) => ({ category, text }));
+        .map((text) => ({ category, language, text }));
     }));
     settled.forEach((s, i) => {
       if (s.status === 'fulfilled') QUOTES.push(...s.value);
@@ -946,7 +967,7 @@
     });
 
     // Pictures: one fetch per JSON file; missing/broken files are skipped.
-    const picSettled = await Promise.allSettled(PICTURE_FILES.map(async (file) => {
+    const picSettled = await Promise.allSettled(pictureFiles.map(async (file) => {
       const res = await fetch('data/pictures/' + encodeURIComponent(file));
       if (!res.ok) throw new Error(file + ': HTTP ' + res.status);
       const doc = await res.json();
@@ -957,6 +978,18 @@
       if (s.status === 'fulfilled') PICTURES.push(...s.value);
       else console.warn('picture load failed:', s.reason);
     });
+    // Mix the categories: deterministically shuffle the combined pool so the
+    // daily banner doesn't show one category after another. The fixed-seed
+    // integer LCG (no float rounding) keeps the order — and thus the picture
+    // for a given date — identical on every load and device.
+    (function mixPictures(seed) {
+      let s = seed >>> 0;
+      const rand = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+      for (let i = PICTURES.length - 1; i > 0; i--) {
+        const j = Math.floor(rand() * (i + 1));
+        const t = PICTURES[i]; PICTURES[i] = PICTURES[j]; PICTURES[j] = t;
+      }
+    })(19);
 
     return namedaysOk;
   }
