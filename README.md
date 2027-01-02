@@ -1,6 +1,6 @@
 # Kalender — Nameday Calendar
 
-A one-page calendar webapp for Germany and Hungary that shows name days (Namenstage / névnapok) alongside day, week and month views. No build step, no dependencies — a single self-contained `index.html`. **The interface is in German** (`de-DE`): labels and dates are German, and dates use the German day-first convention with ordinals (e.g. „1. Januar", „28. Dez. 2026 – 3. Jan. 2027").
+A one-page calendar webapp for Germany and Hungary that shows name days (Namenstage / névnapok) alongside day, week and month views. No build step, no dependencies — `index.html` plus the `data/` directory it fetches at runtime. **The interface is in German** (`de-DE`): labels and dates are German, and dates use the German day-first convention with ordinals (e.g. „1. Januar", „28. Dez. 2026 – 3. Jan. 2027").
 
 ## Features
 
@@ -9,12 +9,13 @@ A one-page calendar webapp for Germany and Hungary that shows name days (Namenst
 - **No country UI** — no flags, country labels or country filter; names are shown plainly, mixed together.
 - **Bookmarkable state** — view and anchor date live in the URL query string (`?view=day&date=2027-01-01`, URL-encoded via `URLSearchParams`); `localStorage` is only the fallback for bare visits.
 - **Keyboard shortcuts** — `←`/`→` navigate periods, `H` jumps to today (Heute), `T`/`D`, `W`, `M` (or `1`/`2`/`3`) switch views (Tag/Woche/Monat).
-- **Print-friendly** — printing (⌘/Ctrl+P) omits the nav buttons and view selectors, keeps the period label and the calendar, and marks today with an outline (backgrounds don't print).
+- **Print-friendly** — printing (⌘/Ctrl+P) omits the nav buttons and view selectors, keeps the period label, the quote and the calendar, and marks today with an outline (backgrounds don't print).
+- **Random quote banner** — one quote from the `data/quotes/` pool (Achtsamkeit, Humor, Motivation, Wissenschaft) shown above the calendar; chosen randomly per page load, fixed while navigating.
 - **Responsive** — the week view stacks on narrow screens; works down to phone width.
 
 ## Running locally
 
-Open `index.html` directly in a browser, or serve the folder:
+The app fetches its data at runtime, so it must be served over HTTP (opening `index.html` via `file://` will not work):
 
 ```sh
 python3 -m http.server 8000
@@ -23,24 +24,23 @@ python3 -m http.server 8000
 
 ## Data
 
-- `data/namedays.json` is the source of truth: an object keyed by `MM-DD`, each value an array of `{ name, country ("DE"|"HU"), url }` entries covering all 366 dates (incl. 02-29). Curation rules live in `references/namedays.md`. The `country` field is kept in the data but deliberately **not rendered** in the UI (see AGENTS.md).
-- The deployed page must stay self-contained (the GitHub Pages workflow stages `index.html` only), so the JSON is **embedded** into `index.html` between `/* NAMEDAY-DATA:BEGIN */` and `/* NAMEDAY-DATA:END */` markers.
-- After changing `data/namedays.json`, regenerate the embed and commit the result:
+The app fetches everything from `data/` at runtime — no embedding, no build step. Edit the data files, push, done.
 
-```sh
-python3 scripts/build.py
-```
+- `data/namedays.json` — nameday data: an object keyed by `MM-DD`, each value an array of `{ name, country ("DE"|"HU"), url }` entries covering all 366 dates (incl. 02-29). Curation rules live in `references/namedays.md`. The `country` field is kept in the data but deliberately **not rendered** in the UI (see AGENTS.md).
+- `data/quotes/*.md` — quote collections (Achtsamkeit, Humor, Motivation, Wissenschaft; 199 quotes), fetched and parsed by the app at runtime. Each file: YAML frontmatter with `category:` (from the filename), then each quote as a standalone snippet separated by `---` thematic breaks. **To add a new collection, add its filename to `QUOTE_FILES` in `index.html`.** Shown as the random quote banner above the calendar.
+- `data/kalendersprueche_*.json` — German calendar phrases pool ("Kalendersprüche-Pool"), one file per category (10 files, 400 entries each, ids `K<cat>-<n>`). Not wired into the app yet.
 
 ## Deployment
 
-Pushes to `main` deploy via `.github/workflows/pages.yml` (GitHub Pages, `index.html` only).
+Pushes to `main` deploy via `.github/workflows/pages.yml` (GitHub Pages — stages `index.html` and `data/`).
 
 ## Project layout
 
 ```
-index.html            the whole app (markup, styles, logic, embedded data)
-data/namedays.json    source-of-truth nameday data (MM-DD keyed)
-scripts/build.py      embeds data/namedays.json into index.html
+index.html            the whole app (markup, styles, logic; fetches data/ at runtime)
+data/namedays.json    nameday data (MM-DD keyed)
+data/quotes/*.md      quote collections (frontmatter + --- snippets)
+data/kalendersprueche_*.json  calendar phrases pool (10 categories)
 references/namedays.md  data curation rules
-.github/workflows/pages.yml  GitHub Pages deploy
+.github/workflows/pages.yml  GitHub Pages deploy (index.html + data/)
 ```

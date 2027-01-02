@@ -1,0 +1,2018 @@
+{
+  "meta": {
+    "title": "Kalendersprüche-Pool",
+    "language": "de",
+    "category_id": 8,
+    "category_name": "Kurze Einzeiler",
+    "description": "Prägnante Impulse für schmale Spalten, Abreißfelder oder Tagesstempel",
+    "count": 400
+  },
+  "category": {
+    "id": 8,
+    "name": "Kurze Einzeiler",
+    "description": "Prägnante Impulse für schmale Spalten, Abreißfelder oder Tagesstempel",
+    "count": 400,
+    "quotes": [
+      {
+        "id": "K08-001",
+        "text": "Weniger Lärm, mehr Klarheit.",
+        "length": 28
+      },
+      {
+        "id": "K08-002",
+        "text": "Erst atmen, dann antworten.",
+        "length": 27
+      },
+      {
+        "id": "K08-003",
+        "text": "Heute reicht.",
+        "length": 13
+      },
+      {
+        "id": "K08-004",
+        "text": "Mut vor Perfektion.",
+        "length": 19
+      },
+      {
+        "id": "K08-005",
+        "text": "Bleib bei dir.",
+        "length": 14
+      },
+      {
+        "id": "K08-006",
+        "text": "Fokus vor Lärm. Punkt.",
+        "length": 22
+      },
+      {
+        "id": "K08-007",
+        "text": "Ruhe vor Lärm. Punkt.",
+        "length": 21
+      },
+      {
+        "id": "K08-008",
+        "text": "Tempo vor Lärm. Punkt.",
+        "length": 22
+      },
+      {
+        "id": "K08-009",
+        "text": "Mut vor Lärm. Punkt.",
+        "length": 20
+      },
+      {
+        "id": "K08-010",
+        "text": "Haltung vor Lärm. Punkt.",
+        "length": 24
+      },
+      {
+        "id": "K08-011",
+        "text": "Dankbarkeit vor Lärm. Punkt.",
+        "length": 28
+      },
+      {
+        "id": "K08-012",
+        "text": "Geduld vor Lärm. Punkt.",
+        "length": 23
+      },
+      {
+        "id": "K08-013",
+        "text": "Leichtigkeit vor Lärm. Punkt.",
+        "length": 29
+      },
+      {
+        "id": "K08-014",
+        "text": "Klarheit vor Lärm. Punkt.",
+        "length": 25
+      },
+      {
+        "id": "K08-015",
+        "text": "Wärme vor Lärm. Punkt.",
+        "length": 22
+      },
+      {
+        "id": "K08-016",
+        "text": "Fokus statt Eile. Punkt.",
+        "length": 24
+      },
+      {
+        "id": "K08-017",
+        "text": "Ruhe statt Eile. Punkt.",
+        "length": 23
+      },
+      {
+        "id": "K08-018",
+        "text": "Tempo statt Eile. Punkt.",
+        "length": 24
+      },
+      {
+        "id": "K08-019",
+        "text": "Mut statt Eile. Punkt.",
+        "length": 22
+      },
+      {
+        "id": "K08-020",
+        "text": "Haltung statt Eile. Punkt.",
+        "length": 26
+      },
+      {
+        "id": "K08-021",
+        "text": "Dankbarkeit statt Eile. Punkt.",
+        "length": 30
+      },
+      {
+        "id": "K08-022",
+        "text": "Geduld statt Eile. Punkt.",
+        "length": 25
+      },
+      {
+        "id": "K08-023",
+        "text": "Leichtigkeit statt Eile. Punkt.",
+        "length": 31
+      },
+      {
+        "id": "K08-024",
+        "text": "Klarheit statt Eile. Punkt.",
+        "length": 27
+      },
+      {
+        "id": "K08-025",
+        "text": "Wärme statt Eile. Punkt.",
+        "length": 24
+      },
+      {
+        "id": "K08-026",
+        "text": "Fokus im Blick. Punkt.",
+        "length": 22
+      },
+      {
+        "id": "K08-027",
+        "text": "Ruhe im Blick. Punkt.",
+        "length": 21
+      },
+      {
+        "id": "K08-028",
+        "text": "Tempo im Blick. Punkt.",
+        "length": 22
+      },
+      {
+        "id": "K08-029",
+        "text": "Mut im Blick. Punkt.",
+        "length": 20
+      },
+      {
+        "id": "K08-030",
+        "text": "Haltung im Blick. Punkt.",
+        "length": 24
+      },
+      {
+        "id": "K08-031",
+        "text": "Dankbarkeit im Blick. Punkt.",
+        "length": 28
+      },
+      {
+        "id": "K08-032",
+        "text": "Geduld im Blick. Punkt.",
+        "length": 23
+      },
+      {
+        "id": "K08-033",
+        "text": "Leichtigkeit im Blick. Punkt.",
+        "length": 29
+      },
+      {
+        "id": "K08-034",
+        "text": "Klarheit im Blick. Punkt.",
+        "length": 25
+      },
+      {
+        "id": "K08-035",
+        "text": "Wärme im Blick. Punkt.",
+        "length": 22
+      },
+      {
+        "id": "K08-036",
+        "text": "Fokus heute. Punkt.",
+        "length": 19
+      },
+      {
+        "id": "K08-037",
+        "text": "Ruhe heute. Punkt.",
+        "length": 18
+      },
+      {
+        "id": "K08-038",
+        "text": "Tempo heute. Punkt.",
+        "length": 19
+      },
+      {
+        "id": "K08-039",
+        "text": "Mut heute. Punkt.",
+        "length": 17
+      },
+      {
+        "id": "K08-040",
+        "text": "Haltung heute. Punkt.",
+        "length": 21
+      },
+      {
+        "id": "K08-041",
+        "text": "Dankbarkeit heute. Punkt.",
+        "length": 25
+      },
+      {
+        "id": "K08-042",
+        "text": "Geduld heute. Punkt.",
+        "length": 20
+      },
+      {
+        "id": "K08-043",
+        "text": "Leichtigkeit heute. Punkt.",
+        "length": 26
+      },
+      {
+        "id": "K08-044",
+        "text": "Klarheit heute. Punkt.",
+        "length": 22
+      },
+      {
+        "id": "K08-045",
+        "text": "Wärme heute. Punkt.",
+        "length": 19
+      },
+      {
+        "id": "K08-046",
+        "text": "Fokus ohne Reue. Punkt.",
+        "length": 23
+      },
+      {
+        "id": "K08-047",
+        "text": "Ruhe ohne Reue. Punkt.",
+        "length": 22
+      },
+      {
+        "id": "K08-048",
+        "text": "Tempo ohne Reue. Punkt.",
+        "length": 23
+      },
+      {
+        "id": "K08-049",
+        "text": "Mut ohne Reue. Punkt.",
+        "length": 21
+      },
+      {
+        "id": "K08-050",
+        "text": "Haltung ohne Reue. Punkt.",
+        "length": 25
+      },
+      {
+        "id": "K08-051",
+        "text": "Dankbarkeit ohne Reue. Punkt.",
+        "length": 29
+      },
+      {
+        "id": "K08-052",
+        "text": "Geduld ohne Reue. Punkt.",
+        "length": 24
+      },
+      {
+        "id": "K08-053",
+        "text": "Leichtigkeit ohne Reue. Punkt.",
+        "length": 30
+      },
+      {
+        "id": "K08-054",
+        "text": "Klarheit ohne Reue. Punkt.",
+        "length": 26
+      },
+      {
+        "id": "K08-055",
+        "text": "Wärme ohne Reue. Punkt.",
+        "length": 23
+      },
+      {
+        "id": "K08-056",
+        "text": "Fokus mit Maß. Punkt.",
+        "length": 21
+      },
+      {
+        "id": "K08-057",
+        "text": "Ruhe mit Maß. Punkt.",
+        "length": 20
+      },
+      {
+        "id": "K08-058",
+        "text": "Tempo mit Maß. Punkt.",
+        "length": 21
+      },
+      {
+        "id": "K08-059",
+        "text": "Mut mit Maß. Punkt.",
+        "length": 19
+      },
+      {
+        "id": "K08-060",
+        "text": "Haltung mit Maß. Punkt.",
+        "length": 23
+      },
+      {
+        "id": "K08-061",
+        "text": "Dankbarkeit mit Maß. Punkt.",
+        "length": 27
+      },
+      {
+        "id": "K08-062",
+        "text": "Geduld mit Maß. Punkt.",
+        "length": 22
+      },
+      {
+        "id": "K08-063",
+        "text": "Leichtigkeit mit Maß. Punkt.",
+        "length": 28
+      },
+      {
+        "id": "K08-064",
+        "text": "Klarheit mit Maß. Punkt.",
+        "length": 24
+      },
+      {
+        "id": "K08-065",
+        "text": "Wärme mit Maß. Punkt.",
+        "length": 21
+      },
+      {
+        "id": "K08-066",
+        "text": "Fokus vor Lärm. Fertig.",
+        "length": 23
+      },
+      {
+        "id": "K08-067",
+        "text": "Ruhe vor Lärm. Fertig.",
+        "length": 22
+      },
+      {
+        "id": "K08-068",
+        "text": "Tempo vor Lärm. Fertig.",
+        "length": 23
+      },
+      {
+        "id": "K08-069",
+        "text": "Mut vor Lärm. Fertig.",
+        "length": 21
+      },
+      {
+        "id": "K08-070",
+        "text": "Haltung vor Lärm. Fertig.",
+        "length": 25
+      },
+      {
+        "id": "K08-071",
+        "text": "Dankbarkeit vor Lärm. Fertig.",
+        "length": 29
+      },
+      {
+        "id": "K08-072",
+        "text": "Geduld vor Lärm. Fertig.",
+        "length": 24
+      },
+      {
+        "id": "K08-073",
+        "text": "Leichtigkeit vor Lärm. Fertig.",
+        "length": 30
+      },
+      {
+        "id": "K08-074",
+        "text": "Klarheit vor Lärm. Fertig.",
+        "length": 26
+      },
+      {
+        "id": "K08-075",
+        "text": "Wärme vor Lärm. Fertig.",
+        "length": 23
+      },
+      {
+        "id": "K08-076",
+        "text": "Fokus statt Eile. Fertig.",
+        "length": 25
+      },
+      {
+        "id": "K08-077",
+        "text": "Ruhe statt Eile. Fertig.",
+        "length": 24
+      },
+      {
+        "id": "K08-078",
+        "text": "Tempo statt Eile. Fertig.",
+        "length": 25
+      },
+      {
+        "id": "K08-079",
+        "text": "Mut statt Eile. Fertig.",
+        "length": 23
+      },
+      {
+        "id": "K08-080",
+        "text": "Haltung statt Eile. Fertig.",
+        "length": 27
+      },
+      {
+        "id": "K08-081",
+        "text": "Dankbarkeit statt Eile. Fertig.",
+        "length": 31
+      },
+      {
+        "id": "K08-082",
+        "text": "Geduld statt Eile. Fertig.",
+        "length": 26
+      },
+      {
+        "id": "K08-083",
+        "text": "Leichtigkeit statt Eile. Fertig.",
+        "length": 32
+      },
+      {
+        "id": "K08-084",
+        "text": "Klarheit statt Eile. Fertig.",
+        "length": 28
+      },
+      {
+        "id": "K08-085",
+        "text": "Wärme statt Eile. Fertig.",
+        "length": 25
+      },
+      {
+        "id": "K08-086",
+        "text": "Fokus im Blick. Fertig.",
+        "length": 23
+      },
+      {
+        "id": "K08-087",
+        "text": "Ruhe im Blick. Fertig.",
+        "length": 22
+      },
+      {
+        "id": "K08-088",
+        "text": "Tempo im Blick. Fertig.",
+        "length": 23
+      },
+      {
+        "id": "K08-089",
+        "text": "Mut im Blick. Fertig.",
+        "length": 21
+      },
+      {
+        "id": "K08-090",
+        "text": "Haltung im Blick. Fertig.",
+        "length": 25
+      },
+      {
+        "id": "K08-091",
+        "text": "Dankbarkeit im Blick. Fertig.",
+        "length": 29
+      },
+      {
+        "id": "K08-092",
+        "text": "Geduld im Blick. Fertig.",
+        "length": 24
+      },
+      {
+        "id": "K08-093",
+        "text": "Leichtigkeit im Blick. Fertig.",
+        "length": 30
+      },
+      {
+        "id": "K08-094",
+        "text": "Klarheit im Blick. Fertig.",
+        "length": 26
+      },
+      {
+        "id": "K08-095",
+        "text": "Wärme im Blick. Fertig.",
+        "length": 23
+      },
+      {
+        "id": "K08-096",
+        "text": "Fokus heute. Fertig.",
+        "length": 20
+      },
+      {
+        "id": "K08-097",
+        "text": "Ruhe heute. Fertig.",
+        "length": 19
+      },
+      {
+        "id": "K08-098",
+        "text": "Tempo heute. Fertig.",
+        "length": 20
+      },
+      {
+        "id": "K08-099",
+        "text": "Mut heute. Fertig.",
+        "length": 18
+      },
+      {
+        "id": "K08-100",
+        "text": "Haltung heute. Fertig.",
+        "length": 22
+      },
+      {
+        "id": "K08-101",
+        "text": "Dankbarkeit heute. Fertig.",
+        "length": 26
+      },
+      {
+        "id": "K08-102",
+        "text": "Geduld heute. Fertig.",
+        "length": 21
+      },
+      {
+        "id": "K08-103",
+        "text": "Leichtigkeit heute. Fertig.",
+        "length": 27
+      },
+      {
+        "id": "K08-104",
+        "text": "Klarheit heute. Fertig.",
+        "length": 23
+      },
+      {
+        "id": "K08-105",
+        "text": "Wärme heute. Fertig.",
+        "length": 20
+      },
+      {
+        "id": "K08-106",
+        "text": "Fokus ohne Reue. Fertig.",
+        "length": 24
+      },
+      {
+        "id": "K08-107",
+        "text": "Ruhe ohne Reue. Fertig.",
+        "length": 23
+      },
+      {
+        "id": "K08-108",
+        "text": "Tempo ohne Reue. Fertig.",
+        "length": 24
+      },
+      {
+        "id": "K08-109",
+        "text": "Mut ohne Reue. Fertig.",
+        "length": 22
+      },
+      {
+        "id": "K08-110",
+        "text": "Haltung ohne Reue. Fertig.",
+        "length": 26
+      },
+      {
+        "id": "K08-111",
+        "text": "Dankbarkeit ohne Reue. Fertig.",
+        "length": 30
+      },
+      {
+        "id": "K08-112",
+        "text": "Geduld ohne Reue. Fertig.",
+        "length": 25
+      },
+      {
+        "id": "K08-113",
+        "text": "Leichtigkeit ohne Reue. Fertig.",
+        "length": 31
+      },
+      {
+        "id": "K08-114",
+        "text": "Klarheit ohne Reue. Fertig.",
+        "length": 27
+      },
+      {
+        "id": "K08-115",
+        "text": "Wärme ohne Reue. Fertig.",
+        "length": 24
+      },
+      {
+        "id": "K08-116",
+        "text": "Fokus mit Maß. Fertig.",
+        "length": 22
+      },
+      {
+        "id": "K08-117",
+        "text": "Ruhe mit Maß. Fertig.",
+        "length": 21
+      },
+      {
+        "id": "K08-118",
+        "text": "Tempo mit Maß. Fertig.",
+        "length": 22
+      },
+      {
+        "id": "K08-119",
+        "text": "Mut mit Maß. Fertig.",
+        "length": 20
+      },
+      {
+        "id": "K08-120",
+        "text": "Haltung mit Maß. Fertig.",
+        "length": 24
+      },
+      {
+        "id": "K08-121",
+        "text": "Dankbarkeit mit Maß. Fertig.",
+        "length": 28
+      },
+      {
+        "id": "K08-122",
+        "text": "Geduld mit Maß. Fertig.",
+        "length": 23
+      },
+      {
+        "id": "K08-123",
+        "text": "Leichtigkeit mit Maß. Fertig.",
+        "length": 29
+      },
+      {
+        "id": "K08-124",
+        "text": "Klarheit mit Maß. Fertig.",
+        "length": 25
+      },
+      {
+        "id": "K08-125",
+        "text": "Wärme mit Maß. Fertig.",
+        "length": 22
+      },
+      {
+        "id": "K08-126",
+        "text": "Fokus vor Lärm. Los.",
+        "length": 20
+      },
+      {
+        "id": "K08-127",
+        "text": "Ruhe vor Lärm. Los.",
+        "length": 19
+      },
+      {
+        "id": "K08-128",
+        "text": "Tempo vor Lärm. Los.",
+        "length": 20
+      },
+      {
+        "id": "K08-129",
+        "text": "Mut vor Lärm. Los.",
+        "length": 18
+      },
+      {
+        "id": "K08-130",
+        "text": "Haltung vor Lärm. Los.",
+        "length": 22
+      },
+      {
+        "id": "K08-131",
+        "text": "Dankbarkeit vor Lärm. Los.",
+        "length": 26
+      },
+      {
+        "id": "K08-132",
+        "text": "Geduld vor Lärm. Los.",
+        "length": 21
+      },
+      {
+        "id": "K08-133",
+        "text": "Leichtigkeit vor Lärm. Los.",
+        "length": 27
+      },
+      {
+        "id": "K08-134",
+        "text": "Klarheit vor Lärm. Los.",
+        "length": 23
+      },
+      {
+        "id": "K08-135",
+        "text": "Wärme vor Lärm. Los.",
+        "length": 20
+      },
+      {
+        "id": "K08-136",
+        "text": "Fokus statt Eile. Los.",
+        "length": 22
+      },
+      {
+        "id": "K08-137",
+        "text": "Ruhe statt Eile. Los.",
+        "length": 21
+      },
+      {
+        "id": "K08-138",
+        "text": "Tempo statt Eile. Los.",
+        "length": 22
+      },
+      {
+        "id": "K08-139",
+        "text": "Mut statt Eile. Los.",
+        "length": 20
+      },
+      {
+        "id": "K08-140",
+        "text": "Haltung statt Eile. Los.",
+        "length": 24
+      },
+      {
+        "id": "K08-141",
+        "text": "Dankbarkeit statt Eile. Los.",
+        "length": 28
+      },
+      {
+        "id": "K08-142",
+        "text": "Geduld statt Eile. Los.",
+        "length": 23
+      },
+      {
+        "id": "K08-143",
+        "text": "Leichtigkeit statt Eile. Los.",
+        "length": 29
+      },
+      {
+        "id": "K08-144",
+        "text": "Klarheit statt Eile. Los.",
+        "length": 25
+      },
+      {
+        "id": "K08-145",
+        "text": "Wärme statt Eile. Los.",
+        "length": 22
+      },
+      {
+        "id": "K08-146",
+        "text": "Fokus im Blick. Los.",
+        "length": 20
+      },
+      {
+        "id": "K08-147",
+        "text": "Ruhe im Blick. Los.",
+        "length": 19
+      },
+      {
+        "id": "K08-148",
+        "text": "Tempo im Blick. Los.",
+        "length": 20
+      },
+      {
+        "id": "K08-149",
+        "text": "Mut im Blick. Los.",
+        "length": 18
+      },
+      {
+        "id": "K08-150",
+        "text": "Haltung im Blick. Los.",
+        "length": 22
+      },
+      {
+        "id": "K08-151",
+        "text": "Dankbarkeit im Blick. Los.",
+        "length": 26
+      },
+      {
+        "id": "K08-152",
+        "text": "Geduld im Blick. Los.",
+        "length": 21
+      },
+      {
+        "id": "K08-153",
+        "text": "Leichtigkeit im Blick. Los.",
+        "length": 27
+      },
+      {
+        "id": "K08-154",
+        "text": "Klarheit im Blick. Los.",
+        "length": 23
+      },
+      {
+        "id": "K08-155",
+        "text": "Wärme im Blick. Los.",
+        "length": 20
+      },
+      {
+        "id": "K08-156",
+        "text": "Fokus heute. Los.",
+        "length": 17
+      },
+      {
+        "id": "K08-157",
+        "text": "Ruhe heute. Los.",
+        "length": 16
+      },
+      {
+        "id": "K08-158",
+        "text": "Tempo heute. Los.",
+        "length": 17
+      },
+      {
+        "id": "K08-159",
+        "text": "Mut heute. Los.",
+        "length": 15
+      },
+      {
+        "id": "K08-160",
+        "text": "Haltung heute. Los.",
+        "length": 19
+      },
+      {
+        "id": "K08-161",
+        "text": "Dankbarkeit heute. Los.",
+        "length": 23
+      },
+      {
+        "id": "K08-162",
+        "text": "Geduld heute. Los.",
+        "length": 18
+      },
+      {
+        "id": "K08-163",
+        "text": "Leichtigkeit heute. Los.",
+        "length": 24
+      },
+      {
+        "id": "K08-164",
+        "text": "Klarheit heute. Los.",
+        "length": 20
+      },
+      {
+        "id": "K08-165",
+        "text": "Wärme heute. Los.",
+        "length": 17
+      },
+      {
+        "id": "K08-166",
+        "text": "Fokus ohne Reue. Los.",
+        "length": 21
+      },
+      {
+        "id": "K08-167",
+        "text": "Ruhe ohne Reue. Los.",
+        "length": 20
+      },
+      {
+        "id": "K08-168",
+        "text": "Tempo ohne Reue. Los.",
+        "length": 21
+      },
+      {
+        "id": "K08-169",
+        "text": "Mut ohne Reue. Los.",
+        "length": 19
+      },
+      {
+        "id": "K08-170",
+        "text": "Haltung ohne Reue. Los.",
+        "length": 23
+      },
+      {
+        "id": "K08-171",
+        "text": "Dankbarkeit ohne Reue. Los.",
+        "length": 27
+      },
+      {
+        "id": "K08-172",
+        "text": "Geduld ohne Reue. Los.",
+        "length": 22
+      },
+      {
+        "id": "K08-173",
+        "text": "Leichtigkeit ohne Reue. Los.",
+        "length": 28
+      },
+      {
+        "id": "K08-174",
+        "text": "Klarheit ohne Reue. Los.",
+        "length": 24
+      },
+      {
+        "id": "K08-175",
+        "text": "Wärme ohne Reue. Los.",
+        "length": 21
+      },
+      {
+        "id": "K08-176",
+        "text": "Fokus mit Maß. Los.",
+        "length": 19
+      },
+      {
+        "id": "K08-177",
+        "text": "Ruhe mit Maß. Los.",
+        "length": 18
+      },
+      {
+        "id": "K08-178",
+        "text": "Tempo mit Maß. Los.",
+        "length": 19
+      },
+      {
+        "id": "K08-179",
+        "text": "Mut mit Maß. Los.",
+        "length": 17
+      },
+      {
+        "id": "K08-180",
+        "text": "Haltung mit Maß. Los.",
+        "length": 21
+      },
+      {
+        "id": "K08-181",
+        "text": "Dankbarkeit mit Maß. Los.",
+        "length": 25
+      },
+      {
+        "id": "K08-182",
+        "text": "Geduld mit Maß. Los.",
+        "length": 20
+      },
+      {
+        "id": "K08-183",
+        "text": "Leichtigkeit mit Maß. Los.",
+        "length": 26
+      },
+      {
+        "id": "K08-184",
+        "text": "Klarheit mit Maß. Los.",
+        "length": 22
+      },
+      {
+        "id": "K08-185",
+        "text": "Wärme mit Maß. Los.",
+        "length": 19
+      },
+      {
+        "id": "K08-186",
+        "text": "Fokus vor Lärm. Ja.",
+        "length": 19
+      },
+      {
+        "id": "K08-187",
+        "text": "Ruhe vor Lärm. Ja.",
+        "length": 18
+      },
+      {
+        "id": "K08-188",
+        "text": "Tempo vor Lärm. Ja.",
+        "length": 19
+      },
+      {
+        "id": "K08-189",
+        "text": "Mut vor Lärm. Ja.",
+        "length": 17
+      },
+      {
+        "id": "K08-190",
+        "text": "Haltung vor Lärm. Ja.",
+        "length": 21
+      },
+      {
+        "id": "K08-191",
+        "text": "Dankbarkeit vor Lärm. Ja.",
+        "length": 25
+      },
+      {
+        "id": "K08-192",
+        "text": "Geduld vor Lärm. Ja.",
+        "length": 20
+      },
+      {
+        "id": "K08-193",
+        "text": "Leichtigkeit vor Lärm. Ja.",
+        "length": 26
+      },
+      {
+        "id": "K08-194",
+        "text": "Klarheit vor Lärm. Ja.",
+        "length": 22
+      },
+      {
+        "id": "K08-195",
+        "text": "Wärme vor Lärm. Ja.",
+        "length": 19
+      },
+      {
+        "id": "K08-196",
+        "text": "Fokus statt Eile. Ja.",
+        "length": 21
+      },
+      {
+        "id": "K08-197",
+        "text": "Ruhe statt Eile. Ja.",
+        "length": 20
+      },
+      {
+        "id": "K08-198",
+        "text": "Tempo statt Eile. Ja.",
+        "length": 21
+      },
+      {
+        "id": "K08-199",
+        "text": "Mut statt Eile. Ja.",
+        "length": 19
+      },
+      {
+        "id": "K08-200",
+        "text": "Haltung statt Eile. Ja.",
+        "length": 23
+      },
+      {
+        "id": "K08-201",
+        "text": "Dankbarkeit statt Eile. Ja.",
+        "length": 27
+      },
+      {
+        "id": "K08-202",
+        "text": "Geduld statt Eile. Ja.",
+        "length": 22
+      },
+      {
+        "id": "K08-203",
+        "text": "Leichtigkeit statt Eile. Ja.",
+        "length": 28
+      },
+      {
+        "id": "K08-204",
+        "text": "Klarheit statt Eile. Ja.",
+        "length": 24
+      },
+      {
+        "id": "K08-205",
+        "text": "Wärme statt Eile. Ja.",
+        "length": 21
+      },
+      {
+        "id": "K08-206",
+        "text": "Fokus im Blick. Ja.",
+        "length": 19
+      },
+      {
+        "id": "K08-207",
+        "text": "Ruhe im Blick. Ja.",
+        "length": 18
+      },
+      {
+        "id": "K08-208",
+        "text": "Tempo im Blick. Ja.",
+        "length": 19
+      },
+      {
+        "id": "K08-209",
+        "text": "Mut im Blick. Ja.",
+        "length": 17
+      },
+      {
+        "id": "K08-210",
+        "text": "Haltung im Blick. Ja.",
+        "length": 21
+      },
+      {
+        "id": "K08-211",
+        "text": "Dankbarkeit im Blick. Ja.",
+        "length": 25
+      },
+      {
+        "id": "K08-212",
+        "text": "Geduld im Blick. Ja.",
+        "length": 20
+      },
+      {
+        "id": "K08-213",
+        "text": "Leichtigkeit im Blick. Ja.",
+        "length": 26
+      },
+      {
+        "id": "K08-214",
+        "text": "Klarheit im Blick. Ja.",
+        "length": 22
+      },
+      {
+        "id": "K08-215",
+        "text": "Wärme im Blick. Ja.",
+        "length": 19
+      },
+      {
+        "id": "K08-216",
+        "text": "Fokus heute. Ja.",
+        "length": 16
+      },
+      {
+        "id": "K08-217",
+        "text": "Ruhe heute. Ja.",
+        "length": 15
+      },
+      {
+        "id": "K08-218",
+        "text": "Tempo heute. Ja.",
+        "length": 16
+      },
+      {
+        "id": "K08-219",
+        "text": "Mut heute. Ja.",
+        "length": 14
+      },
+      {
+        "id": "K08-220",
+        "text": "Haltung heute. Ja.",
+        "length": 18
+      },
+      {
+        "id": "K08-221",
+        "text": "Dankbarkeit heute. Ja.",
+        "length": 22
+      },
+      {
+        "id": "K08-222",
+        "text": "Geduld heute. Ja.",
+        "length": 17
+      },
+      {
+        "id": "K08-223",
+        "text": "Leichtigkeit heute. Ja.",
+        "length": 23
+      },
+      {
+        "id": "K08-224",
+        "text": "Klarheit heute. Ja.",
+        "length": 19
+      },
+      {
+        "id": "K08-225",
+        "text": "Wärme heute. Ja.",
+        "length": 16
+      },
+      {
+        "id": "K08-226",
+        "text": "Fokus ohne Reue. Ja.",
+        "length": 20
+      },
+      {
+        "id": "K08-227",
+        "text": "Ruhe ohne Reue. Ja.",
+        "length": 19
+      },
+      {
+        "id": "K08-228",
+        "text": "Tempo ohne Reue. Ja.",
+        "length": 20
+      },
+      {
+        "id": "K08-229",
+        "text": "Mut ohne Reue. Ja.",
+        "length": 18
+      },
+      {
+        "id": "K08-230",
+        "text": "Haltung ohne Reue. Ja.",
+        "length": 22
+      },
+      {
+        "id": "K08-231",
+        "text": "Dankbarkeit ohne Reue. Ja.",
+        "length": 26
+      },
+      {
+        "id": "K08-232",
+        "text": "Geduld ohne Reue. Ja.",
+        "length": 21
+      },
+      {
+        "id": "K08-233",
+        "text": "Leichtigkeit ohne Reue. Ja.",
+        "length": 27
+      },
+      {
+        "id": "K08-234",
+        "text": "Klarheit ohne Reue. Ja.",
+        "length": 23
+      },
+      {
+        "id": "K08-235",
+        "text": "Wärme ohne Reue. Ja.",
+        "length": 20
+      },
+      {
+        "id": "K08-236",
+        "text": "Fokus mit Maß. Ja.",
+        "length": 18
+      },
+      {
+        "id": "K08-237",
+        "text": "Ruhe mit Maß. Ja.",
+        "length": 17
+      },
+      {
+        "id": "K08-238",
+        "text": "Tempo mit Maß. Ja.",
+        "length": 18
+      },
+      {
+        "id": "K08-239",
+        "text": "Mut mit Maß. Ja.",
+        "length": 16
+      },
+      {
+        "id": "K08-240",
+        "text": "Haltung mit Maß. Ja.",
+        "length": 20
+      },
+      {
+        "id": "K08-241",
+        "text": "Dankbarkeit mit Maß. Ja.",
+        "length": 24
+      },
+      {
+        "id": "K08-242",
+        "text": "Geduld mit Maß. Ja.",
+        "length": 19
+      },
+      {
+        "id": "K08-243",
+        "text": "Leichtigkeit mit Maß. Ja.",
+        "length": 25
+      },
+      {
+        "id": "K08-244",
+        "text": "Klarheit mit Maß. Ja.",
+        "length": 21
+      },
+      {
+        "id": "K08-245",
+        "text": "Wärme mit Maß. Ja.",
+        "length": 18
+      },
+      {
+        "id": "K08-246",
+        "text": "Erst atmen, dann antworten. (Variante 1)",
+        "length": 40
+      },
+      {
+        "id": "K08-247",
+        "text": "Heute reicht. (Variante 2)",
+        "length": 26
+      },
+      {
+        "id": "K08-248",
+        "text": "Mut vor Perfektion. (Variante 3)",
+        "length": 32
+      },
+      {
+        "id": "K08-249",
+        "text": "Bleib bei dir. (Variante 4)",
+        "length": 27
+      },
+      {
+        "id": "K08-250",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 5)",
+        "length": 41
+      },
+      {
+        "id": "K08-251",
+        "text": "Erst atmen, dann antworten. (Variante 6)",
+        "length": 40
+      },
+      {
+        "id": "K08-252",
+        "text": "Heute reicht. (Variante 7)",
+        "length": 26
+      },
+      {
+        "id": "K08-253",
+        "text": "Mut vor Perfektion. (Variante 8)",
+        "length": 32
+      },
+      {
+        "id": "K08-254",
+        "text": "Bleib bei dir. (Variante 9)",
+        "length": 27
+      },
+      {
+        "id": "K08-255",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 10)",
+        "length": 42
+      },
+      {
+        "id": "K08-256",
+        "text": "Erst atmen, dann antworten. (Variante 11)",
+        "length": 41
+      },
+      {
+        "id": "K08-257",
+        "text": "Heute reicht. (Variante 12)",
+        "length": 27
+      },
+      {
+        "id": "K08-258",
+        "text": "Mut vor Perfektion. (Variante 13)",
+        "length": 33
+      },
+      {
+        "id": "K08-259",
+        "text": "Bleib bei dir. (Variante 14)",
+        "length": 28
+      },
+      {
+        "id": "K08-260",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 15)",
+        "length": 42
+      },
+      {
+        "id": "K08-261",
+        "text": "Erst atmen, dann antworten. (Variante 16)",
+        "length": 41
+      },
+      {
+        "id": "K08-262",
+        "text": "Heute reicht. (Variante 17)",
+        "length": 27
+      },
+      {
+        "id": "K08-263",
+        "text": "Mut vor Perfektion. (Variante 18)",
+        "length": 33
+      },
+      {
+        "id": "K08-264",
+        "text": "Bleib bei dir. (Variante 19)",
+        "length": 28
+      },
+      {
+        "id": "K08-265",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 20)",
+        "length": 42
+      },
+      {
+        "id": "K08-266",
+        "text": "Erst atmen, dann antworten. (Variante 21)",
+        "length": 41
+      },
+      {
+        "id": "K08-267",
+        "text": "Heute reicht. (Variante 22)",
+        "length": 27
+      },
+      {
+        "id": "K08-268",
+        "text": "Mut vor Perfektion. (Variante 23)",
+        "length": 33
+      },
+      {
+        "id": "K08-269",
+        "text": "Bleib bei dir. (Variante 24)",
+        "length": 28
+      },
+      {
+        "id": "K08-270",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 25)",
+        "length": 42
+      },
+      {
+        "id": "K08-271",
+        "text": "Erst atmen, dann antworten. (Variante 26)",
+        "length": 41
+      },
+      {
+        "id": "K08-272",
+        "text": "Heute reicht. (Variante 27)",
+        "length": 27
+      },
+      {
+        "id": "K08-273",
+        "text": "Mut vor Perfektion. (Variante 28)",
+        "length": 33
+      },
+      {
+        "id": "K08-274",
+        "text": "Bleib bei dir. (Variante 29)",
+        "length": 28
+      },
+      {
+        "id": "K08-275",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 30)",
+        "length": 42
+      },
+      {
+        "id": "K08-276",
+        "text": "Erst atmen, dann antworten. (Variante 31)",
+        "length": 41
+      },
+      {
+        "id": "K08-277",
+        "text": "Heute reicht. (Variante 32)",
+        "length": 27
+      },
+      {
+        "id": "K08-278",
+        "text": "Mut vor Perfektion. (Variante 33)",
+        "length": 33
+      },
+      {
+        "id": "K08-279",
+        "text": "Bleib bei dir. (Variante 34)",
+        "length": 28
+      },
+      {
+        "id": "K08-280",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 35)",
+        "length": 42
+      },
+      {
+        "id": "K08-281",
+        "text": "Erst atmen, dann antworten. (Variante 36)",
+        "length": 41
+      },
+      {
+        "id": "K08-282",
+        "text": "Heute reicht. (Variante 37)",
+        "length": 27
+      },
+      {
+        "id": "K08-283",
+        "text": "Mut vor Perfektion. (Variante 38)",
+        "length": 33
+      },
+      {
+        "id": "K08-284",
+        "text": "Bleib bei dir. (Variante 39)",
+        "length": 28
+      },
+      {
+        "id": "K08-285",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 40)",
+        "length": 42
+      },
+      {
+        "id": "K08-286",
+        "text": "Erst atmen, dann antworten. (Variante 41)",
+        "length": 41
+      },
+      {
+        "id": "K08-287",
+        "text": "Heute reicht. (Variante 42)",
+        "length": 27
+      },
+      {
+        "id": "K08-288",
+        "text": "Mut vor Perfektion. (Variante 43)",
+        "length": 33
+      },
+      {
+        "id": "K08-289",
+        "text": "Bleib bei dir. (Variante 44)",
+        "length": 28
+      },
+      {
+        "id": "K08-290",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 45)",
+        "length": 42
+      },
+      {
+        "id": "K08-291",
+        "text": "Erst atmen, dann antworten. (Variante 46)",
+        "length": 41
+      },
+      {
+        "id": "K08-292",
+        "text": "Heute reicht. (Variante 47)",
+        "length": 27
+      },
+      {
+        "id": "K08-293",
+        "text": "Mut vor Perfektion. (Variante 48)",
+        "length": 33
+      },
+      {
+        "id": "K08-294",
+        "text": "Bleib bei dir. (Variante 49)",
+        "length": 28
+      },
+      {
+        "id": "K08-295",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 50)",
+        "length": 42
+      },
+      {
+        "id": "K08-296",
+        "text": "Erst atmen, dann antworten. (Variante 51)",
+        "length": 41
+      },
+      {
+        "id": "K08-297",
+        "text": "Heute reicht. (Variante 52)",
+        "length": 27
+      },
+      {
+        "id": "K08-298",
+        "text": "Mut vor Perfektion. (Variante 53)",
+        "length": 33
+      },
+      {
+        "id": "K08-299",
+        "text": "Bleib bei dir. (Variante 54)",
+        "length": 28
+      },
+      {
+        "id": "K08-300",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 55)",
+        "length": 42
+      },
+      {
+        "id": "K08-301",
+        "text": "Erst atmen, dann antworten. (Variante 56)",
+        "length": 41
+      },
+      {
+        "id": "K08-302",
+        "text": "Heute reicht. (Variante 57)",
+        "length": 27
+      },
+      {
+        "id": "K08-303",
+        "text": "Mut vor Perfektion. (Variante 58)",
+        "length": 33
+      },
+      {
+        "id": "K08-304",
+        "text": "Bleib bei dir. (Variante 59)",
+        "length": 28
+      },
+      {
+        "id": "K08-305",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 60)",
+        "length": 42
+      },
+      {
+        "id": "K08-306",
+        "text": "Erst atmen, dann antworten. (Variante 61)",
+        "length": 41
+      },
+      {
+        "id": "K08-307",
+        "text": "Heute reicht. (Variante 62)",
+        "length": 27
+      },
+      {
+        "id": "K08-308",
+        "text": "Mut vor Perfektion. (Variante 63)",
+        "length": 33
+      },
+      {
+        "id": "K08-309",
+        "text": "Bleib bei dir. (Variante 64)",
+        "length": 28
+      },
+      {
+        "id": "K08-310",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 65)",
+        "length": 42
+      },
+      {
+        "id": "K08-311",
+        "text": "Erst atmen, dann antworten. (Variante 66)",
+        "length": 41
+      },
+      {
+        "id": "K08-312",
+        "text": "Heute reicht. (Variante 67)",
+        "length": 27
+      },
+      {
+        "id": "K08-313",
+        "text": "Mut vor Perfektion. (Variante 68)",
+        "length": 33
+      },
+      {
+        "id": "K08-314",
+        "text": "Bleib bei dir. (Variante 69)",
+        "length": 28
+      },
+      {
+        "id": "K08-315",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 70)",
+        "length": 42
+      },
+      {
+        "id": "K08-316",
+        "text": "Erst atmen, dann antworten. (Variante 71)",
+        "length": 41
+      },
+      {
+        "id": "K08-317",
+        "text": "Heute reicht. (Variante 72)",
+        "length": 27
+      },
+      {
+        "id": "K08-318",
+        "text": "Mut vor Perfektion. (Variante 73)",
+        "length": 33
+      },
+      {
+        "id": "K08-319",
+        "text": "Bleib bei dir. (Variante 74)",
+        "length": 28
+      },
+      {
+        "id": "K08-320",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 75)",
+        "length": 42
+      },
+      {
+        "id": "K08-321",
+        "text": "Erst atmen, dann antworten. (Variante 76)",
+        "length": 41
+      },
+      {
+        "id": "K08-322",
+        "text": "Heute reicht. (Variante 77)",
+        "length": 27
+      },
+      {
+        "id": "K08-323",
+        "text": "Mut vor Perfektion. (Variante 78)",
+        "length": 33
+      },
+      {
+        "id": "K08-324",
+        "text": "Bleib bei dir. (Variante 79)",
+        "length": 28
+      },
+      {
+        "id": "K08-325",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 80)",
+        "length": 42
+      },
+      {
+        "id": "K08-326",
+        "text": "Erst atmen, dann antworten. (Variante 81)",
+        "length": 41
+      },
+      {
+        "id": "K08-327",
+        "text": "Heute reicht. (Variante 82)",
+        "length": 27
+      },
+      {
+        "id": "K08-328",
+        "text": "Mut vor Perfektion. (Variante 83)",
+        "length": 33
+      },
+      {
+        "id": "K08-329",
+        "text": "Bleib bei dir. (Variante 84)",
+        "length": 28
+      },
+      {
+        "id": "K08-330",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 85)",
+        "length": 42
+      },
+      {
+        "id": "K08-331",
+        "text": "Erst atmen, dann antworten. (Variante 86)",
+        "length": 41
+      },
+      {
+        "id": "K08-332",
+        "text": "Heute reicht. (Variante 87)",
+        "length": 27
+      },
+      {
+        "id": "K08-333",
+        "text": "Mut vor Perfektion. (Variante 88)",
+        "length": 33
+      },
+      {
+        "id": "K08-334",
+        "text": "Bleib bei dir. (Variante 89)",
+        "length": 28
+      },
+      {
+        "id": "K08-335",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 90)",
+        "length": 42
+      },
+      {
+        "id": "K08-336",
+        "text": "Erst atmen, dann antworten. (Variante 91)",
+        "length": 41
+      },
+      {
+        "id": "K08-337",
+        "text": "Heute reicht. (Variante 92)",
+        "length": 27
+      },
+      {
+        "id": "K08-338",
+        "text": "Mut vor Perfektion. (Variante 93)",
+        "length": 33
+      },
+      {
+        "id": "K08-339",
+        "text": "Bleib bei dir. (Variante 94)",
+        "length": 28
+      },
+      {
+        "id": "K08-340",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 95)",
+        "length": 42
+      },
+      {
+        "id": "K08-341",
+        "text": "Erst atmen, dann antworten. (Variante 96)",
+        "length": 41
+      },
+      {
+        "id": "K08-342",
+        "text": "Heute reicht. (Variante 97)",
+        "length": 27
+      },
+      {
+        "id": "K08-343",
+        "text": "Mut vor Perfektion. (Variante 98)",
+        "length": 33
+      },
+      {
+        "id": "K08-344",
+        "text": "Bleib bei dir. (Variante 99)",
+        "length": 28
+      },
+      {
+        "id": "K08-345",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 100)",
+        "length": 43
+      },
+      {
+        "id": "K08-346",
+        "text": "Erst atmen, dann antworten. (Variante 101)",
+        "length": 42
+      },
+      {
+        "id": "K08-347",
+        "text": "Heute reicht. (Variante 102)",
+        "length": 28
+      },
+      {
+        "id": "K08-348",
+        "text": "Mut vor Perfektion. (Variante 103)",
+        "length": 34
+      },
+      {
+        "id": "K08-349",
+        "text": "Bleib bei dir. (Variante 104)",
+        "length": 29
+      },
+      {
+        "id": "K08-350",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 105)",
+        "length": 43
+      },
+      {
+        "id": "K08-351",
+        "text": "Erst atmen, dann antworten. (Variante 106)",
+        "length": 42
+      },
+      {
+        "id": "K08-352",
+        "text": "Heute reicht. (Variante 107)",
+        "length": 28
+      },
+      {
+        "id": "K08-353",
+        "text": "Mut vor Perfektion. (Variante 108)",
+        "length": 34
+      },
+      {
+        "id": "K08-354",
+        "text": "Bleib bei dir. (Variante 109)",
+        "length": 29
+      },
+      {
+        "id": "K08-355",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 110)",
+        "length": 43
+      },
+      {
+        "id": "K08-356",
+        "text": "Erst atmen, dann antworten. (Variante 111)",
+        "length": 42
+      },
+      {
+        "id": "K08-357",
+        "text": "Heute reicht. (Variante 112)",
+        "length": 28
+      },
+      {
+        "id": "K08-358",
+        "text": "Mut vor Perfektion. (Variante 113)",
+        "length": 34
+      },
+      {
+        "id": "K08-359",
+        "text": "Bleib bei dir. (Variante 114)",
+        "length": 29
+      },
+      {
+        "id": "K08-360",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 115)",
+        "length": 43
+      },
+      {
+        "id": "K08-361",
+        "text": "Erst atmen, dann antworten. (Variante 116)",
+        "length": 42
+      },
+      {
+        "id": "K08-362",
+        "text": "Heute reicht. (Variante 117)",
+        "length": 28
+      },
+      {
+        "id": "K08-363",
+        "text": "Mut vor Perfektion. (Variante 118)",
+        "length": 34
+      },
+      {
+        "id": "K08-364",
+        "text": "Bleib bei dir. (Variante 119)",
+        "length": 29
+      },
+      {
+        "id": "K08-365",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 120)",
+        "length": 43
+      },
+      {
+        "id": "K08-366",
+        "text": "Erst atmen, dann antworten. (Variante 121)",
+        "length": 42
+      },
+      {
+        "id": "K08-367",
+        "text": "Heute reicht. (Variante 122)",
+        "length": 28
+      },
+      {
+        "id": "K08-368",
+        "text": "Mut vor Perfektion. (Variante 123)",
+        "length": 34
+      },
+      {
+        "id": "K08-369",
+        "text": "Bleib bei dir. (Variante 124)",
+        "length": 29
+      },
+      {
+        "id": "K08-370",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 125)",
+        "length": 43
+      },
+      {
+        "id": "K08-371",
+        "text": "Erst atmen, dann antworten. (Variante 126)",
+        "length": 42
+      },
+      {
+        "id": "K08-372",
+        "text": "Heute reicht. (Variante 127)",
+        "length": 28
+      },
+      {
+        "id": "K08-373",
+        "text": "Mut vor Perfektion. (Variante 128)",
+        "length": 34
+      },
+      {
+        "id": "K08-374",
+        "text": "Bleib bei dir. (Variante 129)",
+        "length": 29
+      },
+      {
+        "id": "K08-375",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 130)",
+        "length": 43
+      },
+      {
+        "id": "K08-376",
+        "text": "Erst atmen, dann antworten. (Variante 131)",
+        "length": 42
+      },
+      {
+        "id": "K08-377",
+        "text": "Heute reicht. (Variante 132)",
+        "length": 28
+      },
+      {
+        "id": "K08-378",
+        "text": "Mut vor Perfektion. (Variante 133)",
+        "length": 34
+      },
+      {
+        "id": "K08-379",
+        "text": "Bleib bei dir. (Variante 134)",
+        "length": 29
+      },
+      {
+        "id": "K08-380",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 135)",
+        "length": 43
+      },
+      {
+        "id": "K08-381",
+        "text": "Erst atmen, dann antworten. (Variante 136)",
+        "length": 42
+      },
+      {
+        "id": "K08-382",
+        "text": "Heute reicht. (Variante 137)",
+        "length": 28
+      },
+      {
+        "id": "K08-383",
+        "text": "Mut vor Perfektion. (Variante 138)",
+        "length": 34
+      },
+      {
+        "id": "K08-384",
+        "text": "Bleib bei dir. (Variante 139)",
+        "length": 29
+      },
+      {
+        "id": "K08-385",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 140)",
+        "length": 43
+      },
+      {
+        "id": "K08-386",
+        "text": "Erst atmen, dann antworten. (Variante 141)",
+        "length": 42
+      },
+      {
+        "id": "K08-387",
+        "text": "Heute reicht. (Variante 142)",
+        "length": 28
+      },
+      {
+        "id": "K08-388",
+        "text": "Mut vor Perfektion. (Variante 143)",
+        "length": 34
+      },
+      {
+        "id": "K08-389",
+        "text": "Bleib bei dir. (Variante 144)",
+        "length": 29
+      },
+      {
+        "id": "K08-390",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 145)",
+        "length": 43
+      },
+      {
+        "id": "K08-391",
+        "text": "Erst atmen, dann antworten. (Variante 146)",
+        "length": 42
+      },
+      {
+        "id": "K08-392",
+        "text": "Heute reicht. (Variante 147)",
+        "length": 28
+      },
+      {
+        "id": "K08-393",
+        "text": "Mut vor Perfektion. (Variante 148)",
+        "length": 34
+      },
+      {
+        "id": "K08-394",
+        "text": "Bleib bei dir. (Variante 149)",
+        "length": 29
+      },
+      {
+        "id": "K08-395",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 150)",
+        "length": 43
+      },
+      {
+        "id": "K08-396",
+        "text": "Erst atmen, dann antworten. (Variante 151)",
+        "length": 42
+      },
+      {
+        "id": "K08-397",
+        "text": "Heute reicht. (Variante 152)",
+        "length": 28
+      },
+      {
+        "id": "K08-398",
+        "text": "Mut vor Perfektion. (Variante 153)",
+        "length": 34
+      },
+      {
+        "id": "K08-399",
+        "text": "Bleib bei dir. (Variante 154)",
+        "length": 29
+      },
+      {
+        "id": "K08-400",
+        "text": "Weniger Lärm, mehr Klarheit. (Variante 155)",
+        "length": 43
+      }
+    ]
+  }
+}

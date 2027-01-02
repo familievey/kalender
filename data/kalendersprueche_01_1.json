@@ -1,0 +1,2018 @@
+{
+  "meta": {
+    "title": "Kalendersprüche-Pool",
+    "language": "de",
+    "category_id": 1,
+    "category_name": "Klar & motivierend",
+    "description": "Fokus, Umsetzung, Disziplin und kleine Schritte",
+    "count": 400
+  },
+  "category": {
+    "id": 1,
+    "name": "Klar & motivierend",
+    "description": "Fokus, Umsetzung, Disziplin und kleine Schritte",
+    "count": 400,
+    "quotes": [
+      {
+        "id": "K01-001",
+        "text": "Fang klein an, aber fang heute an.",
+        "length": 34
+      },
+      {
+        "id": "K01-002",
+        "text": "Disziplin schlägt Motivation an den Tagen, an denen niemand zuschaut.",
+        "length": 69
+      },
+      {
+        "id": "K01-003",
+        "text": "Ein guter Tag beginnt nicht mit Perfektion, sondern mit dem ersten Schritt.",
+        "length": 75
+      },
+      {
+        "id": "K01-004",
+        "text": "Was du heute erledigst, schenkt dir morgen Ruhe.",
+        "length": 48
+      },
+      {
+        "id": "K01-005",
+        "text": "Fortschritt muss nicht laut sein, um echt zu sein.",
+        "length": 50
+      },
+      {
+        "id": "K01-006",
+        "text": "Manchmal ist „fertig“ besser als „perfekt“.",
+        "length": 43
+      },
+      {
+        "id": "K01-007",
+        "text": "Fokus heißt auch: zu vielem freundlich Nein sagen.",
+        "length": 50
+      },
+      {
+        "id": "K01-008",
+        "text": "Dein Tempo ist richtig, solange du nicht stehen bleibst.",
+        "length": 56
+      },
+      {
+        "id": "K01-009",
+        "text": "Große Dinge entstehen aus unscheinbaren Routinen.",
+        "length": 49
+      },
+      {
+        "id": "K01-010",
+        "text": "Heute ist ein guter Tag, um ein altes Versprechen an dich selbst zu halten.",
+        "length": 75
+      },
+      {
+        "id": "K01-011",
+        "text": "Der erste Schritt trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 66
+      },
+      {
+        "id": "K01-012",
+        "text": "Denk daran: der erste Schritt trägt dich weiter als jeder Vorsatz.",
+        "length": 66
+      },
+      {
+        "id": "K01-013",
+        "text": "Heute gilt: der erste Schritt trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 78
+      },
+      {
+        "id": "K01-014",
+        "text": "Oft ist es der erste Schritt, das trägt dich weiter als jeder Vorsatz.",
+        "length": 70
+      },
+      {
+        "id": "K01-015",
+        "text": "Vergiss nicht – der erste Schritt trägt dich weiter als jeder Vorsatz.",
+        "length": 70
+      },
+      {
+        "id": "K01-016",
+        "text": "Manchmal braucht es nur der erste Schritt; das trägt dich weiter als jeder Vorsatz.",
+        "length": 83
+      },
+      {
+        "id": "K01-017",
+        "text": "Ein Impuls: der erste Schritt trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 78
+      },
+      {
+        "id": "K01-018",
+        "text": "Bleib dran. der erste Schritt trägt dich weiter als jeder Vorsatz.",
+        "length": 66
+      },
+      {
+        "id": "K01-019",
+        "text": "Deine Routine trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 62
+      },
+      {
+        "id": "K01-020",
+        "text": "Denk daran: deine Routine trägt dich weiter als jeder Vorsatz.",
+        "length": 62
+      },
+      {
+        "id": "K01-021",
+        "text": "Heute gilt: deine Routine trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 74
+      },
+      {
+        "id": "K01-022",
+        "text": "Oft ist es deine Routine, das trägt dich weiter als jeder Vorsatz.",
+        "length": 66
+      },
+      {
+        "id": "K01-023",
+        "text": "Vergiss nicht – deine Routine trägt dich weiter als jeder Vorsatz.",
+        "length": 66
+      },
+      {
+        "id": "K01-024",
+        "text": "Manchmal braucht es nur deine Routine; das trägt dich weiter als jeder Vorsatz.",
+        "length": 79
+      },
+      {
+        "id": "K01-025",
+        "text": "Ein Impuls: deine Routine trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 74
+      },
+      {
+        "id": "K01-026",
+        "text": "Bleib dran. deine Routine trägt dich weiter als jeder Vorsatz.",
+        "length": 62
+      },
+      {
+        "id": "K01-027",
+        "text": "Ein klarer Fokus trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 65
+      },
+      {
+        "id": "K01-028",
+        "text": "Denk daran: ein klarer Fokus trägt dich weiter als jeder Vorsatz.",
+        "length": 65
+      },
+      {
+        "id": "K01-029",
+        "text": "Heute gilt: ein klarer Fokus trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 77
+      },
+      {
+        "id": "K01-030",
+        "text": "Oft ist es ein klarer Fokus, das trägt dich weiter als jeder Vorsatz.",
+        "length": 69
+      },
+      {
+        "id": "K01-031",
+        "text": "Vergiss nicht – ein klarer Fokus trägt dich weiter als jeder Vorsatz.",
+        "length": 69
+      },
+      {
+        "id": "K01-032",
+        "text": "Manchmal braucht es nur ein klarer Fokus; das trägt dich weiter als jeder Vorsatz.",
+        "length": 82
+      },
+      {
+        "id": "K01-033",
+        "text": "Ein Impuls: ein klarer Fokus trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 77
+      },
+      {
+        "id": "K01-034",
+        "text": "Bleib dran. ein klarer Fokus trägt dich weiter als jeder Vorsatz.",
+        "length": 65
+      },
+      {
+        "id": "K01-035",
+        "text": "Die kleine Aufgabe trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-036",
+        "text": "Denk daran: die kleine Aufgabe trägt dich weiter als jeder Vorsatz.",
+        "length": 67
+      },
+      {
+        "id": "K01-037",
+        "text": "Heute gilt: die kleine Aufgabe trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 79
+      },
+      {
+        "id": "K01-038",
+        "text": "Oft ist es die kleine Aufgabe, das trägt dich weiter als jeder Vorsatz.",
+        "length": 71
+      },
+      {
+        "id": "K01-039",
+        "text": "Vergiss nicht – die kleine Aufgabe trägt dich weiter als jeder Vorsatz.",
+        "length": 71
+      },
+      {
+        "id": "K01-040",
+        "text": "Manchmal braucht es nur die kleine Aufgabe; das trägt dich weiter als jeder Vorsatz.",
+        "length": 84
+      },
+      {
+        "id": "K01-041",
+        "text": "Ein Impuls: die kleine Aufgabe trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 79
+      },
+      {
+        "id": "K01-042",
+        "text": "Bleib dran. die kleine Aufgabe trägt dich weiter als jeder Vorsatz.",
+        "length": 67
+      },
+      {
+        "id": "K01-043",
+        "text": "Dein Tagesziel trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 63
+      },
+      {
+        "id": "K01-044",
+        "text": "Denk daran: dein Tagesziel trägt dich weiter als jeder Vorsatz.",
+        "length": 63
+      },
+      {
+        "id": "K01-045",
+        "text": "Heute gilt: dein Tagesziel trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 75
+      },
+      {
+        "id": "K01-046",
+        "text": "Oft ist es dein Tagesziel, das trägt dich weiter als jeder Vorsatz.",
+        "length": 67
+      },
+      {
+        "id": "K01-047",
+        "text": "Vergiss nicht – dein Tagesziel trägt dich weiter als jeder Vorsatz.",
+        "length": 67
+      },
+      {
+        "id": "K01-048",
+        "text": "Manchmal braucht es nur dein Tagesziel; das trägt dich weiter als jeder Vorsatz.",
+        "length": 80
+      },
+      {
+        "id": "K01-049",
+        "text": "Ein Impuls: dein Tagesziel trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 75
+      },
+      {
+        "id": "K01-050",
+        "text": "Bleib dran. dein Tagesziel trägt dich weiter als jeder Vorsatz.",
+        "length": 63
+      },
+      {
+        "id": "K01-051",
+        "text": "Der Mut zum Anfang trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-052",
+        "text": "Denk daran: der Mut zum Anfang trägt dich weiter als jeder Vorsatz.",
+        "length": 67
+      },
+      {
+        "id": "K01-053",
+        "text": "Heute gilt: der Mut zum Anfang trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 79
+      },
+      {
+        "id": "K01-054",
+        "text": "Oft ist es der Mut zum Anfang, das trägt dich weiter als jeder Vorsatz.",
+        "length": 71
+      },
+      {
+        "id": "K01-055",
+        "text": "Vergiss nicht – der Mut zum Anfang trägt dich weiter als jeder Vorsatz.",
+        "length": 71
+      },
+      {
+        "id": "K01-056",
+        "text": "Manchmal braucht es nur der Mut zum Anfang; das trägt dich weiter als jeder Vorsatz.",
+        "length": 84
+      },
+      {
+        "id": "K01-057",
+        "text": "Ein Impuls: der Mut zum Anfang trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 79
+      },
+      {
+        "id": "K01-058",
+        "text": "Bleib dran. der Mut zum Anfang trägt dich weiter als jeder Vorsatz.",
+        "length": 67
+      },
+      {
+        "id": "K01-059",
+        "text": "Deine Ausdauer trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 63
+      },
+      {
+        "id": "K01-060",
+        "text": "Denk daran: deine Ausdauer trägt dich weiter als jeder Vorsatz.",
+        "length": 63
+      },
+      {
+        "id": "K01-061",
+        "text": "Heute gilt: deine Ausdauer trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 75
+      },
+      {
+        "id": "K01-062",
+        "text": "Oft ist es deine Ausdauer, das trägt dich weiter als jeder Vorsatz.",
+        "length": 67
+      },
+      {
+        "id": "K01-063",
+        "text": "Vergiss nicht – deine Ausdauer trägt dich weiter als jeder Vorsatz.",
+        "length": 67
+      },
+      {
+        "id": "K01-064",
+        "text": "Manchmal braucht es nur deine Ausdauer; das trägt dich weiter als jeder Vorsatz.",
+        "length": 80
+      },
+      {
+        "id": "K01-065",
+        "text": "Ein Impuls: deine Ausdauer trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 75
+      },
+      {
+        "id": "K01-066",
+        "text": "Bleib dran. deine Ausdauer trägt dich weiter als jeder Vorsatz.",
+        "length": 63
+      },
+      {
+        "id": "K01-067",
+        "text": "Ein ehrlicher Check-in trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 71
+      },
+      {
+        "id": "K01-068",
+        "text": "Denk daran: ein ehrlicher Check-in trägt dich weiter als jeder Vorsatz.",
+        "length": 71
+      },
+      {
+        "id": "K01-069",
+        "text": "Heute gilt: ein ehrlicher Check-in trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 83
+      },
+      {
+        "id": "K01-070",
+        "text": "Oft ist es ein ehrlicher Check-in, das trägt dich weiter als jeder Vorsatz.",
+        "length": 75
+      },
+      {
+        "id": "K01-071",
+        "text": "Vergiss nicht – ein ehrlicher Check-in trägt dich weiter als jeder Vorsatz.",
+        "length": 75
+      },
+      {
+        "id": "K01-072",
+        "text": "Manchmal braucht es nur ein ehrlicher Check-in; das trägt dich weiter als jeder Vorsatz.",
+        "length": 88
+      },
+      {
+        "id": "K01-073",
+        "text": "Ein Impuls: ein ehrlicher Check-in trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 83
+      },
+      {
+        "id": "K01-074",
+        "text": "Bleib dran. ein ehrlicher Check-in trägt dich weiter als jeder Vorsatz.",
+        "length": 71
+      },
+      {
+        "id": "K01-075",
+        "text": "Die nächste Etappe trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-076",
+        "text": "Denk daran: die nächste Etappe trägt dich weiter als jeder Vorsatz.",
+        "length": 67
+      },
+      {
+        "id": "K01-077",
+        "text": "Heute gilt: die nächste Etappe trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 79
+      },
+      {
+        "id": "K01-078",
+        "text": "Oft ist es die nächste Etappe, das trägt dich weiter als jeder Vorsatz.",
+        "length": 71
+      },
+      {
+        "id": "K01-079",
+        "text": "Vergiss nicht – die nächste Etappe trägt dich weiter als jeder Vorsatz.",
+        "length": 71
+      },
+      {
+        "id": "K01-080",
+        "text": "Manchmal braucht es nur die nächste Etappe; das trägt dich weiter als jeder Vorsatz.",
+        "length": 84
+      },
+      {
+        "id": "K01-081",
+        "text": "Ein Impuls: die nächste Etappe trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 79
+      },
+      {
+        "id": "K01-082",
+        "text": "Bleib dran. die nächste Etappe trägt dich weiter als jeder Vorsatz.",
+        "length": 67
+      },
+      {
+        "id": "K01-083",
+        "text": "Deine Priorität trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-084",
+        "text": "Denk daran: deine Priorität trägt dich weiter als jeder Vorsatz.",
+        "length": 64
+      },
+      {
+        "id": "K01-085",
+        "text": "Heute gilt: deine Priorität trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 76
+      },
+      {
+        "id": "K01-086",
+        "text": "Oft ist es deine Priorität, das trägt dich weiter als jeder Vorsatz.",
+        "length": 68
+      },
+      {
+        "id": "K01-087",
+        "text": "Vergiss nicht – deine Priorität trägt dich weiter als jeder Vorsatz.",
+        "length": 68
+      },
+      {
+        "id": "K01-088",
+        "text": "Manchmal braucht es nur deine Priorität; das trägt dich weiter als jeder Vorsatz.",
+        "length": 81
+      },
+      {
+        "id": "K01-089",
+        "text": "Ein Impuls: deine Priorität trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 76
+      },
+      {
+        "id": "K01-090",
+        "text": "Bleib dran. deine Priorität trägt dich weiter als jeder Vorsatz.",
+        "length": 64
+      },
+      {
+        "id": "K01-091",
+        "text": "Ein ruhiger Start trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 66
+      },
+      {
+        "id": "K01-092",
+        "text": "Denk daran: ein ruhiger Start trägt dich weiter als jeder Vorsatz.",
+        "length": 66
+      },
+      {
+        "id": "K01-093",
+        "text": "Heute gilt: ein ruhiger Start trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 78
+      },
+      {
+        "id": "K01-094",
+        "text": "Oft ist es ein ruhiger Start, das trägt dich weiter als jeder Vorsatz.",
+        "length": 70
+      },
+      {
+        "id": "K01-095",
+        "text": "Vergiss nicht – ein ruhiger Start trägt dich weiter als jeder Vorsatz.",
+        "length": 70
+      },
+      {
+        "id": "K01-096",
+        "text": "Manchmal braucht es nur ein ruhiger Start; das trägt dich weiter als jeder Vorsatz.",
+        "length": 83
+      },
+      {
+        "id": "K01-097",
+        "text": "Ein Impuls: ein ruhiger Start trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 78
+      },
+      {
+        "id": "K01-098",
+        "text": "Bleib dran. ein ruhiger Start trägt dich weiter als jeder Vorsatz.",
+        "length": 66
+      },
+      {
+        "id": "K01-099",
+        "text": "Die Umsetzung trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 62
+      },
+      {
+        "id": "K01-100",
+        "text": "Denk daran: die Umsetzung trägt dich weiter als jeder Vorsatz.",
+        "length": 62
+      },
+      {
+        "id": "K01-101",
+        "text": "Heute gilt: die Umsetzung trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 74
+      },
+      {
+        "id": "K01-102",
+        "text": "Oft ist es die Umsetzung, das trägt dich weiter als jeder Vorsatz.",
+        "length": 66
+      },
+      {
+        "id": "K01-103",
+        "text": "Vergiss nicht – die Umsetzung trägt dich weiter als jeder Vorsatz.",
+        "length": 66
+      },
+      {
+        "id": "K01-104",
+        "text": "Manchmal braucht es nur die Umsetzung; das trägt dich weiter als jeder Vorsatz.",
+        "length": 79
+      },
+      {
+        "id": "K01-105",
+        "text": "Ein Impuls: die Umsetzung trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 74
+      },
+      {
+        "id": "K01-106",
+        "text": "Bleib dran. die Umsetzung trägt dich weiter als jeder Vorsatz.",
+        "length": 62
+      },
+      {
+        "id": "K01-107",
+        "text": "Dein Vorhaben trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 62
+      },
+      {
+        "id": "K01-108",
+        "text": "Denk daran: dein Vorhaben trägt dich weiter als jeder Vorsatz.",
+        "length": 62
+      },
+      {
+        "id": "K01-109",
+        "text": "Heute gilt: dein Vorhaben trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 74
+      },
+      {
+        "id": "K01-110",
+        "text": "Oft ist es dein Vorhaben, das trägt dich weiter als jeder Vorsatz.",
+        "length": 66
+      },
+      {
+        "id": "K01-111",
+        "text": "Vergiss nicht – dein Vorhaben trägt dich weiter als jeder Vorsatz.",
+        "length": 66
+      },
+      {
+        "id": "K01-112",
+        "text": "Manchmal braucht es nur dein Vorhaben; das trägt dich weiter als jeder Vorsatz.",
+        "length": 79
+      },
+      {
+        "id": "K01-113",
+        "text": "Ein Impuls: dein Vorhaben trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 74
+      },
+      {
+        "id": "K01-114",
+        "text": "Bleib dran. dein Vorhaben trägt dich weiter als jeder Vorsatz.",
+        "length": 62
+      },
+      {
+        "id": "K01-115",
+        "text": "Der eigene Takt trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-116",
+        "text": "Denk daran: der eigene Takt trägt dich weiter als jeder Vorsatz.",
+        "length": 64
+      },
+      {
+        "id": "K01-117",
+        "text": "Heute gilt: der eigene Takt trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 76
+      },
+      {
+        "id": "K01-118",
+        "text": "Oft ist es der eigene Takt, das trägt dich weiter als jeder Vorsatz.",
+        "length": 68
+      },
+      {
+        "id": "K01-119",
+        "text": "Vergiss nicht – der eigene Takt trägt dich weiter als jeder Vorsatz.",
+        "length": 68
+      },
+      {
+        "id": "K01-120",
+        "text": "Manchmal braucht es nur der eigene Takt; das trägt dich weiter als jeder Vorsatz.",
+        "length": 81
+      },
+      {
+        "id": "K01-121",
+        "text": "Ein Impuls: der eigene Takt trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 76
+      },
+      {
+        "id": "K01-122",
+        "text": "Bleib dran. der eigene Takt trägt dich weiter als jeder Vorsatz.",
+        "length": 64
+      },
+      {
+        "id": "K01-123",
+        "text": "Eine bewusste Entscheidung trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 75
+      },
+      {
+        "id": "K01-124",
+        "text": "Denk daran: eine bewusste Entscheidung trägt dich weiter als jeder Vorsatz.",
+        "length": 75
+      },
+      {
+        "id": "K01-125",
+        "text": "Heute gilt: eine bewusste Entscheidung trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 87
+      },
+      {
+        "id": "K01-126",
+        "text": "Oft ist es eine bewusste Entscheidung, das trägt dich weiter als jeder Vorsatz.",
+        "length": 79
+      },
+      {
+        "id": "K01-127",
+        "text": "Vergiss nicht – eine bewusste Entscheidung trägt dich weiter als jeder Vorsatz.",
+        "length": 79
+      },
+      {
+        "id": "K01-128",
+        "text": "Manchmal braucht es nur eine bewusste Entscheidung; das trägt dich weiter als jeder Vorsatz.",
+        "length": 92
+      },
+      {
+        "id": "K01-129",
+        "text": "Ein Impuls: eine bewusste Entscheidung trägt dich weiter als jeder Vorsatz. Bleib dran.",
+        "length": 87
+      },
+      {
+        "id": "K01-130",
+        "text": "Bleib dran. eine bewusste Entscheidung trägt dich weiter als jeder Vorsatz.",
+        "length": 75
+      },
+      {
+        "id": "K01-131",
+        "text": "Der erste Schritt schafft Ordnung im Kopf. Bleib dran.",
+        "length": 54
+      },
+      {
+        "id": "K01-132",
+        "text": "Denk daran: der erste Schritt schafft Ordnung im Kopf.",
+        "length": 54
+      },
+      {
+        "id": "K01-133",
+        "text": "Heute gilt: der erste Schritt schafft Ordnung im Kopf. Bleib dran.",
+        "length": 66
+      },
+      {
+        "id": "K01-134",
+        "text": "Oft ist es der erste Schritt, das schafft Ordnung im Kopf.",
+        "length": 58
+      },
+      {
+        "id": "K01-135",
+        "text": "Vergiss nicht – der erste Schritt schafft Ordnung im Kopf.",
+        "length": 58
+      },
+      {
+        "id": "K01-136",
+        "text": "Manchmal braucht es nur der erste Schritt; das schafft Ordnung im Kopf.",
+        "length": 71
+      },
+      {
+        "id": "K01-137",
+        "text": "Ein Impuls: der erste Schritt schafft Ordnung im Kopf. Bleib dran.",
+        "length": 66
+      },
+      {
+        "id": "K01-138",
+        "text": "Bleib dran. der erste Schritt schafft Ordnung im Kopf.",
+        "length": 54
+      },
+      {
+        "id": "K01-139",
+        "text": "Deine Routine schafft Ordnung im Kopf. Bleib dran.",
+        "length": 50
+      },
+      {
+        "id": "K01-140",
+        "text": "Denk daran: deine Routine schafft Ordnung im Kopf.",
+        "length": 50
+      },
+      {
+        "id": "K01-141",
+        "text": "Heute gilt: deine Routine schafft Ordnung im Kopf. Bleib dran.",
+        "length": 62
+      },
+      {
+        "id": "K01-142",
+        "text": "Oft ist es deine Routine, das schafft Ordnung im Kopf.",
+        "length": 54
+      },
+      {
+        "id": "K01-143",
+        "text": "Vergiss nicht – deine Routine schafft Ordnung im Kopf.",
+        "length": 54
+      },
+      {
+        "id": "K01-144",
+        "text": "Manchmal braucht es nur deine Routine; das schafft Ordnung im Kopf.",
+        "length": 67
+      },
+      {
+        "id": "K01-145",
+        "text": "Ein Impuls: deine Routine schafft Ordnung im Kopf. Bleib dran.",
+        "length": 62
+      },
+      {
+        "id": "K01-146",
+        "text": "Bleib dran. deine Routine schafft Ordnung im Kopf.",
+        "length": 50
+      },
+      {
+        "id": "K01-147",
+        "text": "Ein klarer Fokus schafft Ordnung im Kopf. Bleib dran.",
+        "length": 53
+      },
+      {
+        "id": "K01-148",
+        "text": "Denk daran: ein klarer Fokus schafft Ordnung im Kopf.",
+        "length": 53
+      },
+      {
+        "id": "K01-149",
+        "text": "Heute gilt: ein klarer Fokus schafft Ordnung im Kopf. Bleib dran.",
+        "length": 65
+      },
+      {
+        "id": "K01-150",
+        "text": "Oft ist es ein klarer Fokus, das schafft Ordnung im Kopf.",
+        "length": 57
+      },
+      {
+        "id": "K01-151",
+        "text": "Vergiss nicht – ein klarer Fokus schafft Ordnung im Kopf.",
+        "length": 57
+      },
+      {
+        "id": "K01-152",
+        "text": "Manchmal braucht es nur ein klarer Fokus; das schafft Ordnung im Kopf.",
+        "length": 70
+      },
+      {
+        "id": "K01-153",
+        "text": "Ein Impuls: ein klarer Fokus schafft Ordnung im Kopf. Bleib dran.",
+        "length": 65
+      },
+      {
+        "id": "K01-154",
+        "text": "Bleib dran. ein klarer Fokus schafft Ordnung im Kopf.",
+        "length": 53
+      },
+      {
+        "id": "K01-155",
+        "text": "Die kleine Aufgabe schafft Ordnung im Kopf. Bleib dran.",
+        "length": 55
+      },
+      {
+        "id": "K01-156",
+        "text": "Denk daran: die kleine Aufgabe schafft Ordnung im Kopf.",
+        "length": 55
+      },
+      {
+        "id": "K01-157",
+        "text": "Heute gilt: die kleine Aufgabe schafft Ordnung im Kopf. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-158",
+        "text": "Oft ist es die kleine Aufgabe, das schafft Ordnung im Kopf.",
+        "length": 59
+      },
+      {
+        "id": "K01-159",
+        "text": "Vergiss nicht – die kleine Aufgabe schafft Ordnung im Kopf.",
+        "length": 59
+      },
+      {
+        "id": "K01-160",
+        "text": "Manchmal braucht es nur die kleine Aufgabe; das schafft Ordnung im Kopf.",
+        "length": 72
+      },
+      {
+        "id": "K01-161",
+        "text": "Ein Impuls: die kleine Aufgabe schafft Ordnung im Kopf. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-162",
+        "text": "Bleib dran. die kleine Aufgabe schafft Ordnung im Kopf.",
+        "length": 55
+      },
+      {
+        "id": "K01-163",
+        "text": "Dein Tagesziel schafft Ordnung im Kopf. Bleib dran.",
+        "length": 51
+      },
+      {
+        "id": "K01-164",
+        "text": "Denk daran: dein Tagesziel schafft Ordnung im Kopf.",
+        "length": 51
+      },
+      {
+        "id": "K01-165",
+        "text": "Heute gilt: dein Tagesziel schafft Ordnung im Kopf. Bleib dran.",
+        "length": 63
+      },
+      {
+        "id": "K01-166",
+        "text": "Oft ist es dein Tagesziel, das schafft Ordnung im Kopf.",
+        "length": 55
+      },
+      {
+        "id": "K01-167",
+        "text": "Vergiss nicht – dein Tagesziel schafft Ordnung im Kopf.",
+        "length": 55
+      },
+      {
+        "id": "K01-168",
+        "text": "Manchmal braucht es nur dein Tagesziel; das schafft Ordnung im Kopf.",
+        "length": 68
+      },
+      {
+        "id": "K01-169",
+        "text": "Ein Impuls: dein Tagesziel schafft Ordnung im Kopf. Bleib dran.",
+        "length": 63
+      },
+      {
+        "id": "K01-170",
+        "text": "Bleib dran. dein Tagesziel schafft Ordnung im Kopf.",
+        "length": 51
+      },
+      {
+        "id": "K01-171",
+        "text": "Der Mut zum Anfang schafft Ordnung im Kopf. Bleib dran.",
+        "length": 55
+      },
+      {
+        "id": "K01-172",
+        "text": "Denk daran: der Mut zum Anfang schafft Ordnung im Kopf.",
+        "length": 55
+      },
+      {
+        "id": "K01-173",
+        "text": "Heute gilt: der Mut zum Anfang schafft Ordnung im Kopf. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-174",
+        "text": "Oft ist es der Mut zum Anfang, das schafft Ordnung im Kopf.",
+        "length": 59
+      },
+      {
+        "id": "K01-175",
+        "text": "Vergiss nicht – der Mut zum Anfang schafft Ordnung im Kopf.",
+        "length": 59
+      },
+      {
+        "id": "K01-176",
+        "text": "Manchmal braucht es nur der Mut zum Anfang; das schafft Ordnung im Kopf.",
+        "length": 72
+      },
+      {
+        "id": "K01-177",
+        "text": "Ein Impuls: der Mut zum Anfang schafft Ordnung im Kopf. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-178",
+        "text": "Bleib dran. der Mut zum Anfang schafft Ordnung im Kopf.",
+        "length": 55
+      },
+      {
+        "id": "K01-179",
+        "text": "Deine Ausdauer schafft Ordnung im Kopf. Bleib dran.",
+        "length": 51
+      },
+      {
+        "id": "K01-180",
+        "text": "Denk daran: deine Ausdauer schafft Ordnung im Kopf.",
+        "length": 51
+      },
+      {
+        "id": "K01-181",
+        "text": "Heute gilt: deine Ausdauer schafft Ordnung im Kopf. Bleib dran.",
+        "length": 63
+      },
+      {
+        "id": "K01-182",
+        "text": "Oft ist es deine Ausdauer, das schafft Ordnung im Kopf.",
+        "length": 55
+      },
+      {
+        "id": "K01-183",
+        "text": "Vergiss nicht – deine Ausdauer schafft Ordnung im Kopf.",
+        "length": 55
+      },
+      {
+        "id": "K01-184",
+        "text": "Manchmal braucht es nur deine Ausdauer; das schafft Ordnung im Kopf.",
+        "length": 68
+      },
+      {
+        "id": "K01-185",
+        "text": "Ein Impuls: deine Ausdauer schafft Ordnung im Kopf. Bleib dran.",
+        "length": 63
+      },
+      {
+        "id": "K01-186",
+        "text": "Bleib dran. deine Ausdauer schafft Ordnung im Kopf.",
+        "length": 51
+      },
+      {
+        "id": "K01-187",
+        "text": "Ein ehrlicher Check-in schafft Ordnung im Kopf. Bleib dran.",
+        "length": 59
+      },
+      {
+        "id": "K01-188",
+        "text": "Denk daran: ein ehrlicher Check-in schafft Ordnung im Kopf.",
+        "length": 59
+      },
+      {
+        "id": "K01-189",
+        "text": "Heute gilt: ein ehrlicher Check-in schafft Ordnung im Kopf. Bleib dran.",
+        "length": 71
+      },
+      {
+        "id": "K01-190",
+        "text": "Oft ist es ein ehrlicher Check-in, das schafft Ordnung im Kopf.",
+        "length": 63
+      },
+      {
+        "id": "K01-191",
+        "text": "Vergiss nicht – ein ehrlicher Check-in schafft Ordnung im Kopf.",
+        "length": 63
+      },
+      {
+        "id": "K01-192",
+        "text": "Manchmal braucht es nur ein ehrlicher Check-in; das schafft Ordnung im Kopf.",
+        "length": 76
+      },
+      {
+        "id": "K01-193",
+        "text": "Ein Impuls: ein ehrlicher Check-in schafft Ordnung im Kopf. Bleib dran.",
+        "length": 71
+      },
+      {
+        "id": "K01-194",
+        "text": "Bleib dran. ein ehrlicher Check-in schafft Ordnung im Kopf.",
+        "length": 59
+      },
+      {
+        "id": "K01-195",
+        "text": "Die nächste Etappe schafft Ordnung im Kopf. Bleib dran.",
+        "length": 55
+      },
+      {
+        "id": "K01-196",
+        "text": "Denk daran: die nächste Etappe schafft Ordnung im Kopf.",
+        "length": 55
+      },
+      {
+        "id": "K01-197",
+        "text": "Heute gilt: die nächste Etappe schafft Ordnung im Kopf. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-198",
+        "text": "Oft ist es die nächste Etappe, das schafft Ordnung im Kopf.",
+        "length": 59
+      },
+      {
+        "id": "K01-199",
+        "text": "Vergiss nicht – die nächste Etappe schafft Ordnung im Kopf.",
+        "length": 59
+      },
+      {
+        "id": "K01-200",
+        "text": "Manchmal braucht es nur die nächste Etappe; das schafft Ordnung im Kopf.",
+        "length": 72
+      },
+      {
+        "id": "K01-201",
+        "text": "Ein Impuls: die nächste Etappe schafft Ordnung im Kopf. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-202",
+        "text": "Bleib dran. die nächste Etappe schafft Ordnung im Kopf.",
+        "length": 55
+      },
+      {
+        "id": "K01-203",
+        "text": "Deine Priorität schafft Ordnung im Kopf. Bleib dran.",
+        "length": 52
+      },
+      {
+        "id": "K01-204",
+        "text": "Denk daran: deine Priorität schafft Ordnung im Kopf.",
+        "length": 52
+      },
+      {
+        "id": "K01-205",
+        "text": "Heute gilt: deine Priorität schafft Ordnung im Kopf. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-206",
+        "text": "Oft ist es deine Priorität, das schafft Ordnung im Kopf.",
+        "length": 56
+      },
+      {
+        "id": "K01-207",
+        "text": "Vergiss nicht – deine Priorität schafft Ordnung im Kopf.",
+        "length": 56
+      },
+      {
+        "id": "K01-208",
+        "text": "Manchmal braucht es nur deine Priorität; das schafft Ordnung im Kopf.",
+        "length": 69
+      },
+      {
+        "id": "K01-209",
+        "text": "Ein Impuls: deine Priorität schafft Ordnung im Kopf. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-210",
+        "text": "Bleib dran. deine Priorität schafft Ordnung im Kopf.",
+        "length": 52
+      },
+      {
+        "id": "K01-211",
+        "text": "Ein ruhiger Start schafft Ordnung im Kopf. Bleib dran.",
+        "length": 54
+      },
+      {
+        "id": "K01-212",
+        "text": "Denk daran: ein ruhiger Start schafft Ordnung im Kopf.",
+        "length": 54
+      },
+      {
+        "id": "K01-213",
+        "text": "Heute gilt: ein ruhiger Start schafft Ordnung im Kopf. Bleib dran.",
+        "length": 66
+      },
+      {
+        "id": "K01-214",
+        "text": "Oft ist es ein ruhiger Start, das schafft Ordnung im Kopf.",
+        "length": 58
+      },
+      {
+        "id": "K01-215",
+        "text": "Vergiss nicht – ein ruhiger Start schafft Ordnung im Kopf.",
+        "length": 58
+      },
+      {
+        "id": "K01-216",
+        "text": "Manchmal braucht es nur ein ruhiger Start; das schafft Ordnung im Kopf.",
+        "length": 71
+      },
+      {
+        "id": "K01-217",
+        "text": "Ein Impuls: ein ruhiger Start schafft Ordnung im Kopf. Bleib dran.",
+        "length": 66
+      },
+      {
+        "id": "K01-218",
+        "text": "Bleib dran. ein ruhiger Start schafft Ordnung im Kopf.",
+        "length": 54
+      },
+      {
+        "id": "K01-219",
+        "text": "Die Umsetzung schafft Ordnung im Kopf. Bleib dran.",
+        "length": 50
+      },
+      {
+        "id": "K01-220",
+        "text": "Denk daran: die Umsetzung schafft Ordnung im Kopf.",
+        "length": 50
+      },
+      {
+        "id": "K01-221",
+        "text": "Heute gilt: die Umsetzung schafft Ordnung im Kopf. Bleib dran.",
+        "length": 62
+      },
+      {
+        "id": "K01-222",
+        "text": "Oft ist es die Umsetzung, das schafft Ordnung im Kopf.",
+        "length": 54
+      },
+      {
+        "id": "K01-223",
+        "text": "Vergiss nicht – die Umsetzung schafft Ordnung im Kopf.",
+        "length": 54
+      },
+      {
+        "id": "K01-224",
+        "text": "Manchmal braucht es nur die Umsetzung; das schafft Ordnung im Kopf.",
+        "length": 67
+      },
+      {
+        "id": "K01-225",
+        "text": "Ein Impuls: die Umsetzung schafft Ordnung im Kopf. Bleib dran.",
+        "length": 62
+      },
+      {
+        "id": "K01-226",
+        "text": "Bleib dran. die Umsetzung schafft Ordnung im Kopf.",
+        "length": 50
+      },
+      {
+        "id": "K01-227",
+        "text": "Dein Vorhaben schafft Ordnung im Kopf. Bleib dran.",
+        "length": 50
+      },
+      {
+        "id": "K01-228",
+        "text": "Denk daran: dein Vorhaben schafft Ordnung im Kopf.",
+        "length": 50
+      },
+      {
+        "id": "K01-229",
+        "text": "Heute gilt: dein Vorhaben schafft Ordnung im Kopf. Bleib dran.",
+        "length": 62
+      },
+      {
+        "id": "K01-230",
+        "text": "Oft ist es dein Vorhaben, das schafft Ordnung im Kopf.",
+        "length": 54
+      },
+      {
+        "id": "K01-231",
+        "text": "Vergiss nicht – dein Vorhaben schafft Ordnung im Kopf.",
+        "length": 54
+      },
+      {
+        "id": "K01-232",
+        "text": "Manchmal braucht es nur dein Vorhaben; das schafft Ordnung im Kopf.",
+        "length": 67
+      },
+      {
+        "id": "K01-233",
+        "text": "Ein Impuls: dein Vorhaben schafft Ordnung im Kopf. Bleib dran.",
+        "length": 62
+      },
+      {
+        "id": "K01-234",
+        "text": "Bleib dran. dein Vorhaben schafft Ordnung im Kopf.",
+        "length": 50
+      },
+      {
+        "id": "K01-235",
+        "text": "Der eigene Takt schafft Ordnung im Kopf. Bleib dran.",
+        "length": 52
+      },
+      {
+        "id": "K01-236",
+        "text": "Denk daran: der eigene Takt schafft Ordnung im Kopf.",
+        "length": 52
+      },
+      {
+        "id": "K01-237",
+        "text": "Heute gilt: der eigene Takt schafft Ordnung im Kopf. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-238",
+        "text": "Oft ist es der eigene Takt, das schafft Ordnung im Kopf.",
+        "length": 56
+      },
+      {
+        "id": "K01-239",
+        "text": "Vergiss nicht – der eigene Takt schafft Ordnung im Kopf.",
+        "length": 56
+      },
+      {
+        "id": "K01-240",
+        "text": "Manchmal braucht es nur der eigene Takt; das schafft Ordnung im Kopf.",
+        "length": 69
+      },
+      {
+        "id": "K01-241",
+        "text": "Ein Impuls: der eigene Takt schafft Ordnung im Kopf. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-242",
+        "text": "Bleib dran. der eigene Takt schafft Ordnung im Kopf.",
+        "length": 52
+      },
+      {
+        "id": "K01-243",
+        "text": "Eine bewusste Entscheidung schafft Ordnung im Kopf. Bleib dran.",
+        "length": 63
+      },
+      {
+        "id": "K01-244",
+        "text": "Denk daran: eine bewusste Entscheidung schafft Ordnung im Kopf.",
+        "length": 63
+      },
+      {
+        "id": "K01-245",
+        "text": "Heute gilt: eine bewusste Entscheidung schafft Ordnung im Kopf. Bleib dran.",
+        "length": 75
+      },
+      {
+        "id": "K01-246",
+        "text": "Oft ist es eine bewusste Entscheidung, das schafft Ordnung im Kopf.",
+        "length": 67
+      },
+      {
+        "id": "K01-247",
+        "text": "Vergiss nicht – eine bewusste Entscheidung schafft Ordnung im Kopf.",
+        "length": 67
+      },
+      {
+        "id": "K01-248",
+        "text": "Manchmal braucht es nur eine bewusste Entscheidung; das schafft Ordnung im Kopf.",
+        "length": 80
+      },
+      {
+        "id": "K01-249",
+        "text": "Ein Impuls: eine bewusste Entscheidung schafft Ordnung im Kopf. Bleib dran.",
+        "length": 75
+      },
+      {
+        "id": "K01-250",
+        "text": "Bleib dran. eine bewusste Entscheidung schafft Ordnung im Kopf.",
+        "length": 63
+      },
+      {
+        "id": "K01-251",
+        "text": "Der erste Schritt nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 56
+      },
+      {
+        "id": "K01-252",
+        "text": "Denk daran: der erste Schritt nimmt dem Tag die Schwere.",
+        "length": 56
+      },
+      {
+        "id": "K01-253",
+        "text": "Heute gilt: der erste Schritt nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 68
+      },
+      {
+        "id": "K01-254",
+        "text": "Oft ist es der erste Schritt, das nimmt dem Tag die Schwere.",
+        "length": 60
+      },
+      {
+        "id": "K01-255",
+        "text": "Vergiss nicht – der erste Schritt nimmt dem Tag die Schwere.",
+        "length": 60
+      },
+      {
+        "id": "K01-256",
+        "text": "Manchmal braucht es nur der erste Schritt; das nimmt dem Tag die Schwere.",
+        "length": 73
+      },
+      {
+        "id": "K01-257",
+        "text": "Ein Impuls: der erste Schritt nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 68
+      },
+      {
+        "id": "K01-258",
+        "text": "Bleib dran. der erste Schritt nimmt dem Tag die Schwere.",
+        "length": 56
+      },
+      {
+        "id": "K01-259",
+        "text": "Deine Routine nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 52
+      },
+      {
+        "id": "K01-260",
+        "text": "Denk daran: deine Routine nimmt dem Tag die Schwere.",
+        "length": 52
+      },
+      {
+        "id": "K01-261",
+        "text": "Heute gilt: deine Routine nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-262",
+        "text": "Oft ist es deine Routine, das nimmt dem Tag die Schwere.",
+        "length": 56
+      },
+      {
+        "id": "K01-263",
+        "text": "Vergiss nicht – deine Routine nimmt dem Tag die Schwere.",
+        "length": 56
+      },
+      {
+        "id": "K01-264",
+        "text": "Manchmal braucht es nur deine Routine; das nimmt dem Tag die Schwere.",
+        "length": 69
+      },
+      {
+        "id": "K01-265",
+        "text": "Ein Impuls: deine Routine nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-266",
+        "text": "Bleib dran. deine Routine nimmt dem Tag die Schwere.",
+        "length": 52
+      },
+      {
+        "id": "K01-267",
+        "text": "Ein klarer Fokus nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 55
+      },
+      {
+        "id": "K01-268",
+        "text": "Denk daran: ein klarer Fokus nimmt dem Tag die Schwere.",
+        "length": 55
+      },
+      {
+        "id": "K01-269",
+        "text": "Heute gilt: ein klarer Fokus nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-270",
+        "text": "Oft ist es ein klarer Fokus, das nimmt dem Tag die Schwere.",
+        "length": 59
+      },
+      {
+        "id": "K01-271",
+        "text": "Vergiss nicht – ein klarer Fokus nimmt dem Tag die Schwere.",
+        "length": 59
+      },
+      {
+        "id": "K01-272",
+        "text": "Manchmal braucht es nur ein klarer Fokus; das nimmt dem Tag die Schwere.",
+        "length": 72
+      },
+      {
+        "id": "K01-273",
+        "text": "Ein Impuls: ein klarer Fokus nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 67
+      },
+      {
+        "id": "K01-274",
+        "text": "Bleib dran. ein klarer Fokus nimmt dem Tag die Schwere.",
+        "length": 55
+      },
+      {
+        "id": "K01-275",
+        "text": "Die kleine Aufgabe nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 57
+      },
+      {
+        "id": "K01-276",
+        "text": "Denk daran: die kleine Aufgabe nimmt dem Tag die Schwere.",
+        "length": 57
+      },
+      {
+        "id": "K01-277",
+        "text": "Heute gilt: die kleine Aufgabe nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 69
+      },
+      {
+        "id": "K01-278",
+        "text": "Oft ist es die kleine Aufgabe, das nimmt dem Tag die Schwere.",
+        "length": 61
+      },
+      {
+        "id": "K01-279",
+        "text": "Vergiss nicht – die kleine Aufgabe nimmt dem Tag die Schwere.",
+        "length": 61
+      },
+      {
+        "id": "K01-280",
+        "text": "Manchmal braucht es nur die kleine Aufgabe; das nimmt dem Tag die Schwere.",
+        "length": 74
+      },
+      {
+        "id": "K01-281",
+        "text": "Ein Impuls: die kleine Aufgabe nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 69
+      },
+      {
+        "id": "K01-282",
+        "text": "Bleib dran. die kleine Aufgabe nimmt dem Tag die Schwere.",
+        "length": 57
+      },
+      {
+        "id": "K01-283",
+        "text": "Dein Tagesziel nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 53
+      },
+      {
+        "id": "K01-284",
+        "text": "Denk daran: dein Tagesziel nimmt dem Tag die Schwere.",
+        "length": 53
+      },
+      {
+        "id": "K01-285",
+        "text": "Heute gilt: dein Tagesziel nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 65
+      },
+      {
+        "id": "K01-286",
+        "text": "Oft ist es dein Tagesziel, das nimmt dem Tag die Schwere.",
+        "length": 57
+      },
+      {
+        "id": "K01-287",
+        "text": "Vergiss nicht – dein Tagesziel nimmt dem Tag die Schwere.",
+        "length": 57
+      },
+      {
+        "id": "K01-288",
+        "text": "Manchmal braucht es nur dein Tagesziel; das nimmt dem Tag die Schwere.",
+        "length": 70
+      },
+      {
+        "id": "K01-289",
+        "text": "Ein Impuls: dein Tagesziel nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 65
+      },
+      {
+        "id": "K01-290",
+        "text": "Bleib dran. dein Tagesziel nimmt dem Tag die Schwere.",
+        "length": 53
+      },
+      {
+        "id": "K01-291",
+        "text": "Der Mut zum Anfang nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 57
+      },
+      {
+        "id": "K01-292",
+        "text": "Denk daran: der Mut zum Anfang nimmt dem Tag die Schwere.",
+        "length": 57
+      },
+      {
+        "id": "K01-293",
+        "text": "Heute gilt: der Mut zum Anfang nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 69
+      },
+      {
+        "id": "K01-294",
+        "text": "Oft ist es der Mut zum Anfang, das nimmt dem Tag die Schwere.",
+        "length": 61
+      },
+      {
+        "id": "K01-295",
+        "text": "Vergiss nicht – der Mut zum Anfang nimmt dem Tag die Schwere.",
+        "length": 61
+      },
+      {
+        "id": "K01-296",
+        "text": "Manchmal braucht es nur der Mut zum Anfang; das nimmt dem Tag die Schwere.",
+        "length": 74
+      },
+      {
+        "id": "K01-297",
+        "text": "Ein Impuls: der Mut zum Anfang nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 69
+      },
+      {
+        "id": "K01-298",
+        "text": "Bleib dran. der Mut zum Anfang nimmt dem Tag die Schwere.",
+        "length": 57
+      },
+      {
+        "id": "K01-299",
+        "text": "Deine Ausdauer nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 53
+      },
+      {
+        "id": "K01-300",
+        "text": "Denk daran: deine Ausdauer nimmt dem Tag die Schwere.",
+        "length": 53
+      },
+      {
+        "id": "K01-301",
+        "text": "Heute gilt: deine Ausdauer nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 65
+      },
+      {
+        "id": "K01-302",
+        "text": "Oft ist es deine Ausdauer, das nimmt dem Tag die Schwere.",
+        "length": 57
+      },
+      {
+        "id": "K01-303",
+        "text": "Vergiss nicht – deine Ausdauer nimmt dem Tag die Schwere.",
+        "length": 57
+      },
+      {
+        "id": "K01-304",
+        "text": "Manchmal braucht es nur deine Ausdauer; das nimmt dem Tag die Schwere.",
+        "length": 70
+      },
+      {
+        "id": "K01-305",
+        "text": "Ein Impuls: deine Ausdauer nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 65
+      },
+      {
+        "id": "K01-306",
+        "text": "Bleib dran. deine Ausdauer nimmt dem Tag die Schwere.",
+        "length": 53
+      },
+      {
+        "id": "K01-307",
+        "text": "Ein ehrlicher Check-in nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 61
+      },
+      {
+        "id": "K01-308",
+        "text": "Denk daran: ein ehrlicher Check-in nimmt dem Tag die Schwere.",
+        "length": 61
+      },
+      {
+        "id": "K01-309",
+        "text": "Heute gilt: ein ehrlicher Check-in nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 73
+      },
+      {
+        "id": "K01-310",
+        "text": "Oft ist es ein ehrlicher Check-in, das nimmt dem Tag die Schwere.",
+        "length": 65
+      },
+      {
+        "id": "K01-311",
+        "text": "Vergiss nicht – ein ehrlicher Check-in nimmt dem Tag die Schwere.",
+        "length": 65
+      },
+      {
+        "id": "K01-312",
+        "text": "Manchmal braucht es nur ein ehrlicher Check-in; das nimmt dem Tag die Schwere.",
+        "length": 78
+      },
+      {
+        "id": "K01-313",
+        "text": "Ein Impuls: ein ehrlicher Check-in nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 73
+      },
+      {
+        "id": "K01-314",
+        "text": "Bleib dran. ein ehrlicher Check-in nimmt dem Tag die Schwere.",
+        "length": 61
+      },
+      {
+        "id": "K01-315",
+        "text": "Die nächste Etappe nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 57
+      },
+      {
+        "id": "K01-316",
+        "text": "Denk daran: die nächste Etappe nimmt dem Tag die Schwere.",
+        "length": 57
+      },
+      {
+        "id": "K01-317",
+        "text": "Heute gilt: die nächste Etappe nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 69
+      },
+      {
+        "id": "K01-318",
+        "text": "Oft ist es die nächste Etappe, das nimmt dem Tag die Schwere.",
+        "length": 61
+      },
+      {
+        "id": "K01-319",
+        "text": "Vergiss nicht – die nächste Etappe nimmt dem Tag die Schwere.",
+        "length": 61
+      },
+      {
+        "id": "K01-320",
+        "text": "Manchmal braucht es nur die nächste Etappe; das nimmt dem Tag die Schwere.",
+        "length": 74
+      },
+      {
+        "id": "K01-321",
+        "text": "Ein Impuls: die nächste Etappe nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 69
+      },
+      {
+        "id": "K01-322",
+        "text": "Bleib dran. die nächste Etappe nimmt dem Tag die Schwere.",
+        "length": 57
+      },
+      {
+        "id": "K01-323",
+        "text": "Deine Priorität nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 54
+      },
+      {
+        "id": "K01-324",
+        "text": "Denk daran: deine Priorität nimmt dem Tag die Schwere.",
+        "length": 54
+      },
+      {
+        "id": "K01-325",
+        "text": "Heute gilt: deine Priorität nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 66
+      },
+      {
+        "id": "K01-326",
+        "text": "Oft ist es deine Priorität, das nimmt dem Tag die Schwere.",
+        "length": 58
+      },
+      {
+        "id": "K01-327",
+        "text": "Vergiss nicht – deine Priorität nimmt dem Tag die Schwere.",
+        "length": 58
+      },
+      {
+        "id": "K01-328",
+        "text": "Manchmal braucht es nur deine Priorität; das nimmt dem Tag die Schwere.",
+        "length": 71
+      },
+      {
+        "id": "K01-329",
+        "text": "Ein Impuls: deine Priorität nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 66
+      },
+      {
+        "id": "K01-330",
+        "text": "Bleib dran. deine Priorität nimmt dem Tag die Schwere.",
+        "length": 54
+      },
+      {
+        "id": "K01-331",
+        "text": "Ein ruhiger Start nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 56
+      },
+      {
+        "id": "K01-332",
+        "text": "Denk daran: ein ruhiger Start nimmt dem Tag die Schwere.",
+        "length": 56
+      },
+      {
+        "id": "K01-333",
+        "text": "Heute gilt: ein ruhiger Start nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 68
+      },
+      {
+        "id": "K01-334",
+        "text": "Oft ist es ein ruhiger Start, das nimmt dem Tag die Schwere.",
+        "length": 60
+      },
+      {
+        "id": "K01-335",
+        "text": "Vergiss nicht – ein ruhiger Start nimmt dem Tag die Schwere.",
+        "length": 60
+      },
+      {
+        "id": "K01-336",
+        "text": "Manchmal braucht es nur ein ruhiger Start; das nimmt dem Tag die Schwere.",
+        "length": 73
+      },
+      {
+        "id": "K01-337",
+        "text": "Ein Impuls: ein ruhiger Start nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 68
+      },
+      {
+        "id": "K01-338",
+        "text": "Bleib dran. ein ruhiger Start nimmt dem Tag die Schwere.",
+        "length": 56
+      },
+      {
+        "id": "K01-339",
+        "text": "Die Umsetzung nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 52
+      },
+      {
+        "id": "K01-340",
+        "text": "Denk daran: die Umsetzung nimmt dem Tag die Schwere.",
+        "length": 52
+      },
+      {
+        "id": "K01-341",
+        "text": "Heute gilt: die Umsetzung nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-342",
+        "text": "Oft ist es die Umsetzung, das nimmt dem Tag die Schwere.",
+        "length": 56
+      },
+      {
+        "id": "K01-343",
+        "text": "Vergiss nicht – die Umsetzung nimmt dem Tag die Schwere.",
+        "length": 56
+      },
+      {
+        "id": "K01-344",
+        "text": "Manchmal braucht es nur die Umsetzung; das nimmt dem Tag die Schwere.",
+        "length": 69
+      },
+      {
+        "id": "K01-345",
+        "text": "Ein Impuls: die Umsetzung nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-346",
+        "text": "Bleib dran. die Umsetzung nimmt dem Tag die Schwere.",
+        "length": 52
+      },
+      {
+        "id": "K01-347",
+        "text": "Dein Vorhaben nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 52
+      },
+      {
+        "id": "K01-348",
+        "text": "Denk daran: dein Vorhaben nimmt dem Tag die Schwere.",
+        "length": 52
+      },
+      {
+        "id": "K01-349",
+        "text": "Heute gilt: dein Vorhaben nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-350",
+        "text": "Oft ist es dein Vorhaben, das nimmt dem Tag die Schwere.",
+        "length": 56
+      },
+      {
+        "id": "K01-351",
+        "text": "Vergiss nicht – dein Vorhaben nimmt dem Tag die Schwere.",
+        "length": 56
+      },
+      {
+        "id": "K01-352",
+        "text": "Manchmal braucht es nur dein Vorhaben; das nimmt dem Tag die Schwere.",
+        "length": 69
+      },
+      {
+        "id": "K01-353",
+        "text": "Ein Impuls: dein Vorhaben nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 64
+      },
+      {
+        "id": "K01-354",
+        "text": "Bleib dran. dein Vorhaben nimmt dem Tag die Schwere.",
+        "length": 52
+      },
+      {
+        "id": "K01-355",
+        "text": "Der eigene Takt nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 54
+      },
+      {
+        "id": "K01-356",
+        "text": "Denk daran: der eigene Takt nimmt dem Tag die Schwere.",
+        "length": 54
+      },
+      {
+        "id": "K01-357",
+        "text": "Heute gilt: der eigene Takt nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 66
+      },
+      {
+        "id": "K01-358",
+        "text": "Oft ist es der eigene Takt, das nimmt dem Tag die Schwere.",
+        "length": 58
+      },
+      {
+        "id": "K01-359",
+        "text": "Vergiss nicht – der eigene Takt nimmt dem Tag die Schwere.",
+        "length": 58
+      },
+      {
+        "id": "K01-360",
+        "text": "Manchmal braucht es nur der eigene Takt; das nimmt dem Tag die Schwere.",
+        "length": 71
+      },
+      {
+        "id": "K01-361",
+        "text": "Ein Impuls: der eigene Takt nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 66
+      },
+      {
+        "id": "K01-362",
+        "text": "Bleib dran. der eigene Takt nimmt dem Tag die Schwere.",
+        "length": 54
+      },
+      {
+        "id": "K01-363",
+        "text": "Eine bewusste Entscheidung nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 65
+      },
+      {
+        "id": "K01-364",
+        "text": "Denk daran: eine bewusste Entscheidung nimmt dem Tag die Schwere.",
+        "length": 65
+      },
+      {
+        "id": "K01-365",
+        "text": "Heute gilt: eine bewusste Entscheidung nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 77
+      },
+      {
+        "id": "K01-366",
+        "text": "Oft ist es eine bewusste Entscheidung, das nimmt dem Tag die Schwere.",
+        "length": 69
+      },
+      {
+        "id": "K01-367",
+        "text": "Vergiss nicht – eine bewusste Entscheidung nimmt dem Tag die Schwere.",
+        "length": 69
+      },
+      {
+        "id": "K01-368",
+        "text": "Manchmal braucht es nur eine bewusste Entscheidung; das nimmt dem Tag die Schwere.",
+        "length": 82
+      },
+      {
+        "id": "K01-369",
+        "text": "Ein Impuls: eine bewusste Entscheidung nimmt dem Tag die Schwere. Bleib dran.",
+        "length": 77
+      },
+      {
+        "id": "K01-370",
+        "text": "Bleib dran. eine bewusste Entscheidung nimmt dem Tag die Schwere.",
+        "length": 65
+      },
+      {
+        "id": "K01-371",
+        "text": "Der erste Schritt ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 69
+      },
+      {
+        "id": "K01-372",
+        "text": "Denk daran: der erste Schritt ist der beste Beweis für deinen Willen.",
+        "length": 69
+      },
+      {
+        "id": "K01-373",
+        "text": "Heute gilt: der erste Schritt ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 81
+      },
+      {
+        "id": "K01-374",
+        "text": "Oft ist es der erste Schritt, das ist der beste Beweis für deinen Willen.",
+        "length": 73
+      },
+      {
+        "id": "K01-375",
+        "text": "Vergiss nicht – der erste Schritt ist der beste Beweis für deinen Willen.",
+        "length": 73
+      },
+      {
+        "id": "K01-376",
+        "text": "Manchmal braucht es nur der erste Schritt; das ist der beste Beweis für deinen Willen.",
+        "length": 86
+      },
+      {
+        "id": "K01-377",
+        "text": "Ein Impuls: der erste Schritt ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 81
+      },
+      {
+        "id": "K01-378",
+        "text": "Bleib dran. der erste Schritt ist der beste Beweis für deinen Willen.",
+        "length": 69
+      },
+      {
+        "id": "K01-379",
+        "text": "Deine Routine ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 65
+      },
+      {
+        "id": "K01-380",
+        "text": "Denk daran: deine Routine ist der beste Beweis für deinen Willen.",
+        "length": 65
+      },
+      {
+        "id": "K01-381",
+        "text": "Heute gilt: deine Routine ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 77
+      },
+      {
+        "id": "K01-382",
+        "text": "Oft ist es deine Routine, das ist der beste Beweis für deinen Willen.",
+        "length": 69
+      },
+      {
+        "id": "K01-383",
+        "text": "Vergiss nicht – deine Routine ist der beste Beweis für deinen Willen.",
+        "length": 69
+      },
+      {
+        "id": "K01-384",
+        "text": "Manchmal braucht es nur deine Routine; das ist der beste Beweis für deinen Willen.",
+        "length": 82
+      },
+      {
+        "id": "K01-385",
+        "text": "Ein Impuls: deine Routine ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 77
+      },
+      {
+        "id": "K01-386",
+        "text": "Bleib dran. deine Routine ist der beste Beweis für deinen Willen.",
+        "length": 65
+      },
+      {
+        "id": "K01-387",
+        "text": "Ein klarer Fokus ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 68
+      },
+      {
+        "id": "K01-388",
+        "text": "Denk daran: ein klarer Fokus ist der beste Beweis für deinen Willen.",
+        "length": 68
+      },
+      {
+        "id": "K01-389",
+        "text": "Heute gilt: ein klarer Fokus ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 80
+      },
+      {
+        "id": "K01-390",
+        "text": "Oft ist es ein klarer Fokus, das ist der beste Beweis für deinen Willen.",
+        "length": 72
+      },
+      {
+        "id": "K01-391",
+        "text": "Vergiss nicht – ein klarer Fokus ist der beste Beweis für deinen Willen.",
+        "length": 72
+      },
+      {
+        "id": "K01-392",
+        "text": "Manchmal braucht es nur ein klarer Fokus; das ist der beste Beweis für deinen Willen.",
+        "length": 85
+      },
+      {
+        "id": "K01-393",
+        "text": "Ein Impuls: ein klarer Fokus ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 80
+      },
+      {
+        "id": "K01-394",
+        "text": "Bleib dran. ein klarer Fokus ist der beste Beweis für deinen Willen.",
+        "length": 68
+      },
+      {
+        "id": "K01-395",
+        "text": "Die kleine Aufgabe ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 70
+      },
+      {
+        "id": "K01-396",
+        "text": "Denk daran: die kleine Aufgabe ist der beste Beweis für deinen Willen.",
+        "length": 70
+      },
+      {
+        "id": "K01-397",
+        "text": "Heute gilt: die kleine Aufgabe ist der beste Beweis für deinen Willen. Bleib dran.",
+        "length": 82
+      },
+      {
+        "id": "K01-398",
+        "text": "Oft ist es die kleine Aufgabe, das ist der beste Beweis für deinen Willen.",
+        "length": 74
+      },
+      {
+        "id": "K01-399",
+        "text": "Vergiss nicht – die kleine Aufgabe ist der beste Beweis für deinen Willen.",
+        "length": 74
+      },
+      {
+        "id": "K01-400",
+        "text": "Manchmal braucht es nur die kleine Aufgabe; das ist der beste Beweis für deinen Willen.",
+        "length": 87
+      }
+    ]
+  }
+}

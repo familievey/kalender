@@ -1,0 +1,2018 @@
+{
+  "meta": {
+    "title": "Kalendersprüche-Pool",
+    "language": "de",
+    "category_id": 4,
+    "category_name": "Poetik, Tiefe & Perspektive",
+    "description": "Reflexion, Sinnfragen, Wandel und Haltung",
+    "count": 400
+  },
+  "category": {
+    "id": 4,
+    "name": "Poetik, Tiefe & Perspektive",
+    "description": "Reflexion, Sinnfragen, Wandel und Haltung",
+    "count": 400,
+    "quotes": [
+      {
+        "id": "K04-001",
+        "text": "Zwischen dem, was war, und dem, was kommt, liegt genau dieser Satz.",
+        "length": 67
+      },
+      {
+        "id": "K04-002",
+        "text": "Viele Antworten zeigen sich erst, wenn man die Frage eine Weile ruhen lässt.",
+        "length": 76
+      },
+      {
+        "id": "K04-003",
+        "text": "Das Licht eines Tages hängt selten vom Wetter ab.",
+        "length": 49
+      },
+      {
+        "id": "K04-004",
+        "text": "Mut klingt oft gar nicht heldenhaft, sondern nach einer leisen Entscheidung.",
+        "length": 76
+      },
+      {
+        "id": "K04-005",
+        "text": "Was uns prägt, ist selten der große Knall, sondern die Wiederholung.",
+        "length": 68
+      },
+      {
+        "id": "K04-006",
+        "text": "Jeder Abschied macht Platz für eine neue Neugier.",
+        "length": 49
+      },
+      {
+        "id": "K04-007",
+        "text": "Manchmal erkennt man den Umweg erst rückblickend als Abkürzung.",
+        "length": 63
+      },
+      {
+        "id": "K04-008",
+        "text": "Eine gute Frage ist oft wertvoller als eine schnelle Meinung.",
+        "length": 61
+      },
+      {
+        "id": "K04-009",
+        "text": "Zuhause ist dort, wo du den Schultern erlauben kannst zu sinken.",
+        "length": 64
+      },
+      {
+        "id": "K04-010",
+        "text": "Am Ende zählt nicht, wie voll der Tag war, sondern wie echt er sich angefühlt hat.",
+        "length": 82
+      },
+      {
+        "id": "K04-011",
+        "text": "Jeder Schatten birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 54
+      },
+      {
+        "id": "K04-012",
+        "text": "Denk daran: jeder Schatten birgt eine eigene Wahrheit.",
+        "length": 54
+      },
+      {
+        "id": "K04-013",
+        "text": "Heute gilt: jeder Schatten birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 66
+      },
+      {
+        "id": "K04-014",
+        "text": "Oft ist es jeder Schatten, das birgt eine eigene Wahrheit.",
+        "length": 58
+      },
+      {
+        "id": "K04-015",
+        "text": "Vergiss nicht – jeder Schatten birgt eine eigene Wahrheit.",
+        "length": 58
+      },
+      {
+        "id": "K04-016",
+        "text": "Manchmal braucht es nur jeder Schatten; das birgt eine eigene Wahrheit.",
+        "length": 71
+      },
+      {
+        "id": "K04-017",
+        "text": "Ein Impuls: jeder Schatten birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 66
+      },
+      {
+        "id": "K04-018",
+        "text": "Bleib wach. jeder Schatten birgt eine eigene Wahrheit.",
+        "length": 54
+      },
+      {
+        "id": "K04-019",
+        "text": "Ein leiser Zweifel birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 58
+      },
+      {
+        "id": "K04-020",
+        "text": "Denk daran: ein leiser Zweifel birgt eine eigene Wahrheit.",
+        "length": 58
+      },
+      {
+        "id": "K04-021",
+        "text": "Heute gilt: ein leiser Zweifel birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 70
+      },
+      {
+        "id": "K04-022",
+        "text": "Oft ist es ein leiser Zweifel, das birgt eine eigene Wahrheit.",
+        "length": 62
+      },
+      {
+        "id": "K04-023",
+        "text": "Vergiss nicht – ein leiser Zweifel birgt eine eigene Wahrheit.",
+        "length": 62
+      },
+      {
+        "id": "K04-024",
+        "text": "Manchmal braucht es nur ein leiser Zweifel; das birgt eine eigene Wahrheit.",
+        "length": 75
+      },
+      {
+        "id": "K04-025",
+        "text": "Ein Impuls: ein leiser Zweifel birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 70
+      },
+      {
+        "id": "K04-026",
+        "text": "Bleib wach. ein leiser Zweifel birgt eine eigene Wahrheit.",
+        "length": 58
+      },
+      {
+        "id": "K04-027",
+        "text": "Der lange Blick birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 55
+      },
+      {
+        "id": "K04-028",
+        "text": "Denk daran: der lange Blick birgt eine eigene Wahrheit.",
+        "length": 55
+      },
+      {
+        "id": "K04-029",
+        "text": "Heute gilt: der lange Blick birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-030",
+        "text": "Oft ist es der lange Blick, das birgt eine eigene Wahrheit.",
+        "length": 59
+      },
+      {
+        "id": "K04-031",
+        "text": "Vergiss nicht – der lange Blick birgt eine eigene Wahrheit.",
+        "length": 59
+      },
+      {
+        "id": "K04-032",
+        "text": "Manchmal braucht es nur der lange Blick; das birgt eine eigene Wahrheit.",
+        "length": 72
+      },
+      {
+        "id": "K04-033",
+        "text": "Ein Impuls: der lange Blick birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-034",
+        "text": "Bleib wach. der lange Blick birgt eine eigene Wahrheit.",
+        "length": 55
+      },
+      {
+        "id": "K04-035",
+        "text": "Ein stilles Staunen birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 59
+      },
+      {
+        "id": "K04-036",
+        "text": "Denk daran: ein stilles Staunen birgt eine eigene Wahrheit.",
+        "length": 59
+      },
+      {
+        "id": "K04-037",
+        "text": "Heute gilt: ein stilles Staunen birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 71
+      },
+      {
+        "id": "K04-038",
+        "text": "Oft ist es ein stilles Staunen, das birgt eine eigene Wahrheit.",
+        "length": 63
+      },
+      {
+        "id": "K04-039",
+        "text": "Vergiss nicht – ein stilles Staunen birgt eine eigene Wahrheit.",
+        "length": 63
+      },
+      {
+        "id": "K04-040",
+        "text": "Manchmal braucht es nur ein stilles Staunen; das birgt eine eigene Wahrheit.",
+        "length": 76
+      },
+      {
+        "id": "K04-041",
+        "text": "Ein Impuls: ein stilles Staunen birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 71
+      },
+      {
+        "id": "K04-042",
+        "text": "Bleib wach. ein stilles Staunen birgt eine eigene Wahrheit.",
+        "length": 59
+      },
+      {
+        "id": "K04-043",
+        "text": "Die Zeit dazwischen birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 59
+      },
+      {
+        "id": "K04-044",
+        "text": "Denk daran: die Zeit dazwischen birgt eine eigene Wahrheit.",
+        "length": 59
+      },
+      {
+        "id": "K04-045",
+        "text": "Heute gilt: die Zeit dazwischen birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 71
+      },
+      {
+        "id": "K04-046",
+        "text": "Oft ist es die Zeit dazwischen, das birgt eine eigene Wahrheit.",
+        "length": 63
+      },
+      {
+        "id": "K04-047",
+        "text": "Vergiss nicht – die Zeit dazwischen birgt eine eigene Wahrheit.",
+        "length": 63
+      },
+      {
+        "id": "K04-048",
+        "text": "Manchmal braucht es nur die Zeit dazwischen; das birgt eine eigene Wahrheit.",
+        "length": 76
+      },
+      {
+        "id": "K04-049",
+        "text": "Ein Impuls: die Zeit dazwischen birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 71
+      },
+      {
+        "id": "K04-050",
+        "text": "Bleib wach. die Zeit dazwischen birgt eine eigene Wahrheit.",
+        "length": 59
+      },
+      {
+        "id": "K04-051",
+        "text": "Ein offenes Ende birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 56
+      },
+      {
+        "id": "K04-052",
+        "text": "Denk daran: ein offenes Ende birgt eine eigene Wahrheit.",
+        "length": 56
+      },
+      {
+        "id": "K04-053",
+        "text": "Heute gilt: ein offenes Ende birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 68
+      },
+      {
+        "id": "K04-054",
+        "text": "Oft ist es ein offenes Ende, das birgt eine eigene Wahrheit.",
+        "length": 60
+      },
+      {
+        "id": "K04-055",
+        "text": "Vergiss nicht – ein offenes Ende birgt eine eigene Wahrheit.",
+        "length": 60
+      },
+      {
+        "id": "K04-056",
+        "text": "Manchmal braucht es nur ein offenes Ende; das birgt eine eigene Wahrheit.",
+        "length": 73
+      },
+      {
+        "id": "K04-057",
+        "text": "Ein Impuls: ein offenes Ende birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 68
+      },
+      {
+        "id": "K04-058",
+        "text": "Bleib wach. ein offenes Ende birgt eine eigene Wahrheit.",
+        "length": 56
+      },
+      {
+        "id": "K04-059",
+        "text": "Die eigene Spur birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 55
+      },
+      {
+        "id": "K04-060",
+        "text": "Denk daran: die eigene Spur birgt eine eigene Wahrheit.",
+        "length": 55
+      },
+      {
+        "id": "K04-061",
+        "text": "Heute gilt: die eigene Spur birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-062",
+        "text": "Oft ist es die eigene Spur, das birgt eine eigene Wahrheit.",
+        "length": 59
+      },
+      {
+        "id": "K04-063",
+        "text": "Vergiss nicht – die eigene Spur birgt eine eigene Wahrheit.",
+        "length": 59
+      },
+      {
+        "id": "K04-064",
+        "text": "Manchmal braucht es nur die eigene Spur; das birgt eine eigene Wahrheit.",
+        "length": 72
+      },
+      {
+        "id": "K04-065",
+        "text": "Ein Impuls: die eigene Spur birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-066",
+        "text": "Bleib wach. die eigene Spur birgt eine eigene Wahrheit.",
+        "length": 55
+      },
+      {
+        "id": "K04-067",
+        "text": "Ein ehrlicher Abschied birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 62
+      },
+      {
+        "id": "K04-068",
+        "text": "Denk daran: ein ehrlicher Abschied birgt eine eigene Wahrheit.",
+        "length": 62
+      },
+      {
+        "id": "K04-069",
+        "text": "Heute gilt: ein ehrlicher Abschied birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 74
+      },
+      {
+        "id": "K04-070",
+        "text": "Oft ist es ein ehrlicher Abschied, das birgt eine eigene Wahrheit.",
+        "length": 66
+      },
+      {
+        "id": "K04-071",
+        "text": "Vergiss nicht – ein ehrlicher Abschied birgt eine eigene Wahrheit.",
+        "length": 66
+      },
+      {
+        "id": "K04-072",
+        "text": "Manchmal braucht es nur ein ehrlicher Abschied; das birgt eine eigene Wahrheit.",
+        "length": 79
+      },
+      {
+        "id": "K04-073",
+        "text": "Ein Impuls: ein ehrlicher Abschied birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 74
+      },
+      {
+        "id": "K04-074",
+        "text": "Bleib wach. ein ehrlicher Abschied birgt eine eigene Wahrheit.",
+        "length": 62
+      },
+      {
+        "id": "K04-075",
+        "text": "Der Blick zurück birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 56
+      },
+      {
+        "id": "K04-076",
+        "text": "Denk daran: der Blick zurück birgt eine eigene Wahrheit.",
+        "length": 56
+      },
+      {
+        "id": "K04-077",
+        "text": "Heute gilt: der Blick zurück birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 68
+      },
+      {
+        "id": "K04-078",
+        "text": "Oft ist es der Blick zurück, das birgt eine eigene Wahrheit.",
+        "length": 60
+      },
+      {
+        "id": "K04-079",
+        "text": "Vergiss nicht – der Blick zurück birgt eine eigene Wahrheit.",
+        "length": 60
+      },
+      {
+        "id": "K04-080",
+        "text": "Manchmal braucht es nur der Blick zurück; das birgt eine eigene Wahrheit.",
+        "length": 73
+      },
+      {
+        "id": "K04-081",
+        "text": "Ein Impuls: der Blick zurück birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 68
+      },
+      {
+        "id": "K04-082",
+        "text": "Bleib wach. der Blick zurück birgt eine eigene Wahrheit.",
+        "length": 56
+      },
+      {
+        "id": "K04-083",
+        "text": "Die Tiefe des Moments birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 61
+      },
+      {
+        "id": "K04-084",
+        "text": "Denk daran: die Tiefe des Moments birgt eine eigene Wahrheit.",
+        "length": 61
+      },
+      {
+        "id": "K04-085",
+        "text": "Heute gilt: die Tiefe des Moments birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 73
+      },
+      {
+        "id": "K04-086",
+        "text": "Oft ist es die Tiefe des Moments, das birgt eine eigene Wahrheit.",
+        "length": 65
+      },
+      {
+        "id": "K04-087",
+        "text": "Vergiss nicht – die Tiefe des Moments birgt eine eigene Wahrheit.",
+        "length": 65
+      },
+      {
+        "id": "K04-088",
+        "text": "Manchmal braucht es nur die Tiefe des Moments; das birgt eine eigene Wahrheit.",
+        "length": 78
+      },
+      {
+        "id": "K04-089",
+        "text": "Ein Impuls: die Tiefe des Moments birgt eine eigene Wahrheit. Bleib wach.",
+        "length": 73
+      },
+      {
+        "id": "K04-090",
+        "text": "Bleib wach. die Tiefe des Moments birgt eine eigene Wahrheit.",
+        "length": 61
+      },
+      {
+        "id": "K04-091",
+        "text": "Jeder Schatten formt unsere Haltung. Bleib wach.",
+        "length": 48
+      },
+      {
+        "id": "K04-092",
+        "text": "Denk daran: jeder Schatten formt unsere Haltung.",
+        "length": 48
+      },
+      {
+        "id": "K04-093",
+        "text": "Heute gilt: jeder Schatten formt unsere Haltung. Bleib wach.",
+        "length": 60
+      },
+      {
+        "id": "K04-094",
+        "text": "Oft ist es jeder Schatten, das formt unsere Haltung.",
+        "length": 52
+      },
+      {
+        "id": "K04-095",
+        "text": "Vergiss nicht – jeder Schatten formt unsere Haltung.",
+        "length": 52
+      },
+      {
+        "id": "K04-096",
+        "text": "Manchmal braucht es nur jeder Schatten; das formt unsere Haltung.",
+        "length": 65
+      },
+      {
+        "id": "K04-097",
+        "text": "Ein Impuls: jeder Schatten formt unsere Haltung. Bleib wach.",
+        "length": 60
+      },
+      {
+        "id": "K04-098",
+        "text": "Bleib wach. jeder Schatten formt unsere Haltung.",
+        "length": 48
+      },
+      {
+        "id": "K04-099",
+        "text": "Ein leiser Zweifel formt unsere Haltung. Bleib wach.",
+        "length": 52
+      },
+      {
+        "id": "K04-100",
+        "text": "Denk daran: ein leiser Zweifel formt unsere Haltung.",
+        "length": 52
+      },
+      {
+        "id": "K04-101",
+        "text": "Heute gilt: ein leiser Zweifel formt unsere Haltung. Bleib wach.",
+        "length": 64
+      },
+      {
+        "id": "K04-102",
+        "text": "Oft ist es ein leiser Zweifel, das formt unsere Haltung.",
+        "length": 56
+      },
+      {
+        "id": "K04-103",
+        "text": "Vergiss nicht – ein leiser Zweifel formt unsere Haltung.",
+        "length": 56
+      },
+      {
+        "id": "K04-104",
+        "text": "Manchmal braucht es nur ein leiser Zweifel; das formt unsere Haltung.",
+        "length": 69
+      },
+      {
+        "id": "K04-105",
+        "text": "Ein Impuls: ein leiser Zweifel formt unsere Haltung. Bleib wach.",
+        "length": 64
+      },
+      {
+        "id": "K04-106",
+        "text": "Bleib wach. ein leiser Zweifel formt unsere Haltung.",
+        "length": 52
+      },
+      {
+        "id": "K04-107",
+        "text": "Der lange Blick formt unsere Haltung. Bleib wach.",
+        "length": 49
+      },
+      {
+        "id": "K04-108",
+        "text": "Denk daran: der lange Blick formt unsere Haltung.",
+        "length": 49
+      },
+      {
+        "id": "K04-109",
+        "text": "Heute gilt: der lange Blick formt unsere Haltung. Bleib wach.",
+        "length": 61
+      },
+      {
+        "id": "K04-110",
+        "text": "Oft ist es der lange Blick, das formt unsere Haltung.",
+        "length": 53
+      },
+      {
+        "id": "K04-111",
+        "text": "Vergiss nicht – der lange Blick formt unsere Haltung.",
+        "length": 53
+      },
+      {
+        "id": "K04-112",
+        "text": "Manchmal braucht es nur der lange Blick; das formt unsere Haltung.",
+        "length": 66
+      },
+      {
+        "id": "K04-113",
+        "text": "Ein Impuls: der lange Blick formt unsere Haltung. Bleib wach.",
+        "length": 61
+      },
+      {
+        "id": "K04-114",
+        "text": "Bleib wach. der lange Blick formt unsere Haltung.",
+        "length": 49
+      },
+      {
+        "id": "K04-115",
+        "text": "Ein stilles Staunen formt unsere Haltung. Bleib wach.",
+        "length": 53
+      },
+      {
+        "id": "K04-116",
+        "text": "Denk daran: ein stilles Staunen formt unsere Haltung.",
+        "length": 53
+      },
+      {
+        "id": "K04-117",
+        "text": "Heute gilt: ein stilles Staunen formt unsere Haltung. Bleib wach.",
+        "length": 65
+      },
+      {
+        "id": "K04-118",
+        "text": "Oft ist es ein stilles Staunen, das formt unsere Haltung.",
+        "length": 57
+      },
+      {
+        "id": "K04-119",
+        "text": "Vergiss nicht – ein stilles Staunen formt unsere Haltung.",
+        "length": 57
+      },
+      {
+        "id": "K04-120",
+        "text": "Manchmal braucht es nur ein stilles Staunen; das formt unsere Haltung.",
+        "length": 70
+      },
+      {
+        "id": "K04-121",
+        "text": "Ein Impuls: ein stilles Staunen formt unsere Haltung. Bleib wach.",
+        "length": 65
+      },
+      {
+        "id": "K04-122",
+        "text": "Bleib wach. ein stilles Staunen formt unsere Haltung.",
+        "length": 53
+      },
+      {
+        "id": "K04-123",
+        "text": "Die Zeit dazwischen formt unsere Haltung. Bleib wach.",
+        "length": 53
+      },
+      {
+        "id": "K04-124",
+        "text": "Denk daran: die Zeit dazwischen formt unsere Haltung.",
+        "length": 53
+      },
+      {
+        "id": "K04-125",
+        "text": "Heute gilt: die Zeit dazwischen formt unsere Haltung. Bleib wach.",
+        "length": 65
+      },
+      {
+        "id": "K04-126",
+        "text": "Oft ist es die Zeit dazwischen, das formt unsere Haltung.",
+        "length": 57
+      },
+      {
+        "id": "K04-127",
+        "text": "Vergiss nicht – die Zeit dazwischen formt unsere Haltung.",
+        "length": 57
+      },
+      {
+        "id": "K04-128",
+        "text": "Manchmal braucht es nur die Zeit dazwischen; das formt unsere Haltung.",
+        "length": 70
+      },
+      {
+        "id": "K04-129",
+        "text": "Ein Impuls: die Zeit dazwischen formt unsere Haltung. Bleib wach.",
+        "length": 65
+      },
+      {
+        "id": "K04-130",
+        "text": "Bleib wach. die Zeit dazwischen formt unsere Haltung.",
+        "length": 53
+      },
+      {
+        "id": "K04-131",
+        "text": "Ein offenes Ende formt unsere Haltung. Bleib wach.",
+        "length": 50
+      },
+      {
+        "id": "K04-132",
+        "text": "Denk daran: ein offenes Ende formt unsere Haltung.",
+        "length": 50
+      },
+      {
+        "id": "K04-133",
+        "text": "Heute gilt: ein offenes Ende formt unsere Haltung. Bleib wach.",
+        "length": 62
+      },
+      {
+        "id": "K04-134",
+        "text": "Oft ist es ein offenes Ende, das formt unsere Haltung.",
+        "length": 54
+      },
+      {
+        "id": "K04-135",
+        "text": "Vergiss nicht – ein offenes Ende formt unsere Haltung.",
+        "length": 54
+      },
+      {
+        "id": "K04-136",
+        "text": "Manchmal braucht es nur ein offenes Ende; das formt unsere Haltung.",
+        "length": 67
+      },
+      {
+        "id": "K04-137",
+        "text": "Ein Impuls: ein offenes Ende formt unsere Haltung. Bleib wach.",
+        "length": 62
+      },
+      {
+        "id": "K04-138",
+        "text": "Bleib wach. ein offenes Ende formt unsere Haltung.",
+        "length": 50
+      },
+      {
+        "id": "K04-139",
+        "text": "Die eigene Spur formt unsere Haltung. Bleib wach.",
+        "length": 49
+      },
+      {
+        "id": "K04-140",
+        "text": "Denk daran: die eigene Spur formt unsere Haltung.",
+        "length": 49
+      },
+      {
+        "id": "K04-141",
+        "text": "Heute gilt: die eigene Spur formt unsere Haltung. Bleib wach.",
+        "length": 61
+      },
+      {
+        "id": "K04-142",
+        "text": "Oft ist es die eigene Spur, das formt unsere Haltung.",
+        "length": 53
+      },
+      {
+        "id": "K04-143",
+        "text": "Vergiss nicht – die eigene Spur formt unsere Haltung.",
+        "length": 53
+      },
+      {
+        "id": "K04-144",
+        "text": "Manchmal braucht es nur die eigene Spur; das formt unsere Haltung.",
+        "length": 66
+      },
+      {
+        "id": "K04-145",
+        "text": "Ein Impuls: die eigene Spur formt unsere Haltung. Bleib wach.",
+        "length": 61
+      },
+      {
+        "id": "K04-146",
+        "text": "Bleib wach. die eigene Spur formt unsere Haltung.",
+        "length": 49
+      },
+      {
+        "id": "K04-147",
+        "text": "Ein ehrlicher Abschied formt unsere Haltung. Bleib wach.",
+        "length": 56
+      },
+      {
+        "id": "K04-148",
+        "text": "Denk daran: ein ehrlicher Abschied formt unsere Haltung.",
+        "length": 56
+      },
+      {
+        "id": "K04-149",
+        "text": "Heute gilt: ein ehrlicher Abschied formt unsere Haltung. Bleib wach.",
+        "length": 68
+      },
+      {
+        "id": "K04-150",
+        "text": "Oft ist es ein ehrlicher Abschied, das formt unsere Haltung.",
+        "length": 60
+      },
+      {
+        "id": "K04-151",
+        "text": "Vergiss nicht – ein ehrlicher Abschied formt unsere Haltung.",
+        "length": 60
+      },
+      {
+        "id": "K04-152",
+        "text": "Manchmal braucht es nur ein ehrlicher Abschied; das formt unsere Haltung.",
+        "length": 73
+      },
+      {
+        "id": "K04-153",
+        "text": "Ein Impuls: ein ehrlicher Abschied formt unsere Haltung. Bleib wach.",
+        "length": 68
+      },
+      {
+        "id": "K04-154",
+        "text": "Bleib wach. ein ehrlicher Abschied formt unsere Haltung.",
+        "length": 56
+      },
+      {
+        "id": "K04-155",
+        "text": "Der Blick zurück formt unsere Haltung. Bleib wach.",
+        "length": 50
+      },
+      {
+        "id": "K04-156",
+        "text": "Denk daran: der Blick zurück formt unsere Haltung.",
+        "length": 50
+      },
+      {
+        "id": "K04-157",
+        "text": "Heute gilt: der Blick zurück formt unsere Haltung. Bleib wach.",
+        "length": 62
+      },
+      {
+        "id": "K04-158",
+        "text": "Oft ist es der Blick zurück, das formt unsere Haltung.",
+        "length": 54
+      },
+      {
+        "id": "K04-159",
+        "text": "Vergiss nicht – der Blick zurück formt unsere Haltung.",
+        "length": 54
+      },
+      {
+        "id": "K04-160",
+        "text": "Manchmal braucht es nur der Blick zurück; das formt unsere Haltung.",
+        "length": 67
+      },
+      {
+        "id": "K04-161",
+        "text": "Ein Impuls: der Blick zurück formt unsere Haltung. Bleib wach.",
+        "length": 62
+      },
+      {
+        "id": "K04-162",
+        "text": "Bleib wach. der Blick zurück formt unsere Haltung.",
+        "length": 50
+      },
+      {
+        "id": "K04-163",
+        "text": "Die Tiefe des Moments formt unsere Haltung. Bleib wach.",
+        "length": 55
+      },
+      {
+        "id": "K04-164",
+        "text": "Denk daran: die Tiefe des Moments formt unsere Haltung.",
+        "length": 55
+      },
+      {
+        "id": "K04-165",
+        "text": "Heute gilt: die Tiefe des Moments formt unsere Haltung. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-166",
+        "text": "Oft ist es die Tiefe des Moments, das formt unsere Haltung.",
+        "length": 59
+      },
+      {
+        "id": "K04-167",
+        "text": "Vergiss nicht – die Tiefe des Moments formt unsere Haltung.",
+        "length": 59
+      },
+      {
+        "id": "K04-168",
+        "text": "Manchmal braucht es nur die Tiefe des Moments; das formt unsere Haltung.",
+        "length": 72
+      },
+      {
+        "id": "K04-169",
+        "text": "Ein Impuls: die Tiefe des Moments formt unsere Haltung. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-170",
+        "text": "Bleib wach. die Tiefe des Moments formt unsere Haltung.",
+        "length": 55
+      },
+      {
+        "id": "K04-171",
+        "text": "Jeder Schatten erzählt mehr als Worte. Bleib wach.",
+        "length": 50
+      },
+      {
+        "id": "K04-172",
+        "text": "Denk daran: jeder Schatten erzählt mehr als Worte.",
+        "length": 50
+      },
+      {
+        "id": "K04-173",
+        "text": "Heute gilt: jeder Schatten erzählt mehr als Worte. Bleib wach.",
+        "length": 62
+      },
+      {
+        "id": "K04-174",
+        "text": "Oft ist es jeder Schatten, das erzählt mehr als Worte.",
+        "length": 54
+      },
+      {
+        "id": "K04-175",
+        "text": "Vergiss nicht – jeder Schatten erzählt mehr als Worte.",
+        "length": 54
+      },
+      {
+        "id": "K04-176",
+        "text": "Manchmal braucht es nur jeder Schatten; das erzählt mehr als Worte.",
+        "length": 67
+      },
+      {
+        "id": "K04-177",
+        "text": "Ein Impuls: jeder Schatten erzählt mehr als Worte. Bleib wach.",
+        "length": 62
+      },
+      {
+        "id": "K04-178",
+        "text": "Bleib wach. jeder Schatten erzählt mehr als Worte.",
+        "length": 50
+      },
+      {
+        "id": "K04-179",
+        "text": "Ein leiser Zweifel erzählt mehr als Worte. Bleib wach.",
+        "length": 54
+      },
+      {
+        "id": "K04-180",
+        "text": "Denk daran: ein leiser Zweifel erzählt mehr als Worte.",
+        "length": 54
+      },
+      {
+        "id": "K04-181",
+        "text": "Heute gilt: ein leiser Zweifel erzählt mehr als Worte. Bleib wach.",
+        "length": 66
+      },
+      {
+        "id": "K04-182",
+        "text": "Oft ist es ein leiser Zweifel, das erzählt mehr als Worte.",
+        "length": 58
+      },
+      {
+        "id": "K04-183",
+        "text": "Vergiss nicht – ein leiser Zweifel erzählt mehr als Worte.",
+        "length": 58
+      },
+      {
+        "id": "K04-184",
+        "text": "Manchmal braucht es nur ein leiser Zweifel; das erzählt mehr als Worte.",
+        "length": 71
+      },
+      {
+        "id": "K04-185",
+        "text": "Ein Impuls: ein leiser Zweifel erzählt mehr als Worte. Bleib wach.",
+        "length": 66
+      },
+      {
+        "id": "K04-186",
+        "text": "Bleib wach. ein leiser Zweifel erzählt mehr als Worte.",
+        "length": 54
+      },
+      {
+        "id": "K04-187",
+        "text": "Der lange Blick erzählt mehr als Worte. Bleib wach.",
+        "length": 51
+      },
+      {
+        "id": "K04-188",
+        "text": "Denk daran: der lange Blick erzählt mehr als Worte.",
+        "length": 51
+      },
+      {
+        "id": "K04-189",
+        "text": "Heute gilt: der lange Blick erzählt mehr als Worte. Bleib wach.",
+        "length": 63
+      },
+      {
+        "id": "K04-190",
+        "text": "Oft ist es der lange Blick, das erzählt mehr als Worte.",
+        "length": 55
+      },
+      {
+        "id": "K04-191",
+        "text": "Vergiss nicht – der lange Blick erzählt mehr als Worte.",
+        "length": 55
+      },
+      {
+        "id": "K04-192",
+        "text": "Manchmal braucht es nur der lange Blick; das erzählt mehr als Worte.",
+        "length": 68
+      },
+      {
+        "id": "K04-193",
+        "text": "Ein Impuls: der lange Blick erzählt mehr als Worte. Bleib wach.",
+        "length": 63
+      },
+      {
+        "id": "K04-194",
+        "text": "Bleib wach. der lange Blick erzählt mehr als Worte.",
+        "length": 51
+      },
+      {
+        "id": "K04-195",
+        "text": "Ein stilles Staunen erzählt mehr als Worte. Bleib wach.",
+        "length": 55
+      },
+      {
+        "id": "K04-196",
+        "text": "Denk daran: ein stilles Staunen erzählt mehr als Worte.",
+        "length": 55
+      },
+      {
+        "id": "K04-197",
+        "text": "Heute gilt: ein stilles Staunen erzählt mehr als Worte. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-198",
+        "text": "Oft ist es ein stilles Staunen, das erzählt mehr als Worte.",
+        "length": 59
+      },
+      {
+        "id": "K04-199",
+        "text": "Vergiss nicht – ein stilles Staunen erzählt mehr als Worte.",
+        "length": 59
+      },
+      {
+        "id": "K04-200",
+        "text": "Manchmal braucht es nur ein stilles Staunen; das erzählt mehr als Worte.",
+        "length": 72
+      },
+      {
+        "id": "K04-201",
+        "text": "Ein Impuls: ein stilles Staunen erzählt mehr als Worte. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-202",
+        "text": "Bleib wach. ein stilles Staunen erzählt mehr als Worte.",
+        "length": 55
+      },
+      {
+        "id": "K04-203",
+        "text": "Die Zeit dazwischen erzählt mehr als Worte. Bleib wach.",
+        "length": 55
+      },
+      {
+        "id": "K04-204",
+        "text": "Denk daran: die Zeit dazwischen erzählt mehr als Worte.",
+        "length": 55
+      },
+      {
+        "id": "K04-205",
+        "text": "Heute gilt: die Zeit dazwischen erzählt mehr als Worte. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-206",
+        "text": "Oft ist es die Zeit dazwischen, das erzählt mehr als Worte.",
+        "length": 59
+      },
+      {
+        "id": "K04-207",
+        "text": "Vergiss nicht – die Zeit dazwischen erzählt mehr als Worte.",
+        "length": 59
+      },
+      {
+        "id": "K04-208",
+        "text": "Manchmal braucht es nur die Zeit dazwischen; das erzählt mehr als Worte.",
+        "length": 72
+      },
+      {
+        "id": "K04-209",
+        "text": "Ein Impuls: die Zeit dazwischen erzählt mehr als Worte. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-210",
+        "text": "Bleib wach. die Zeit dazwischen erzählt mehr als Worte.",
+        "length": 55
+      },
+      {
+        "id": "K04-211",
+        "text": "Ein offenes Ende erzählt mehr als Worte. Bleib wach.",
+        "length": 52
+      },
+      {
+        "id": "K04-212",
+        "text": "Denk daran: ein offenes Ende erzählt mehr als Worte.",
+        "length": 52
+      },
+      {
+        "id": "K04-213",
+        "text": "Heute gilt: ein offenes Ende erzählt mehr als Worte. Bleib wach.",
+        "length": 64
+      },
+      {
+        "id": "K04-214",
+        "text": "Oft ist es ein offenes Ende, das erzählt mehr als Worte.",
+        "length": 56
+      },
+      {
+        "id": "K04-215",
+        "text": "Vergiss nicht – ein offenes Ende erzählt mehr als Worte.",
+        "length": 56
+      },
+      {
+        "id": "K04-216",
+        "text": "Manchmal braucht es nur ein offenes Ende; das erzählt mehr als Worte.",
+        "length": 69
+      },
+      {
+        "id": "K04-217",
+        "text": "Ein Impuls: ein offenes Ende erzählt mehr als Worte. Bleib wach.",
+        "length": 64
+      },
+      {
+        "id": "K04-218",
+        "text": "Bleib wach. ein offenes Ende erzählt mehr als Worte.",
+        "length": 52
+      },
+      {
+        "id": "K04-219",
+        "text": "Die eigene Spur erzählt mehr als Worte. Bleib wach.",
+        "length": 51
+      },
+      {
+        "id": "K04-220",
+        "text": "Denk daran: die eigene Spur erzählt mehr als Worte.",
+        "length": 51
+      },
+      {
+        "id": "K04-221",
+        "text": "Heute gilt: die eigene Spur erzählt mehr als Worte. Bleib wach.",
+        "length": 63
+      },
+      {
+        "id": "K04-222",
+        "text": "Oft ist es die eigene Spur, das erzählt mehr als Worte.",
+        "length": 55
+      },
+      {
+        "id": "K04-223",
+        "text": "Vergiss nicht – die eigene Spur erzählt mehr als Worte.",
+        "length": 55
+      },
+      {
+        "id": "K04-224",
+        "text": "Manchmal braucht es nur die eigene Spur; das erzählt mehr als Worte.",
+        "length": 68
+      },
+      {
+        "id": "K04-225",
+        "text": "Ein Impuls: die eigene Spur erzählt mehr als Worte. Bleib wach.",
+        "length": 63
+      },
+      {
+        "id": "K04-226",
+        "text": "Bleib wach. die eigene Spur erzählt mehr als Worte.",
+        "length": 51
+      },
+      {
+        "id": "K04-227",
+        "text": "Ein ehrlicher Abschied erzählt mehr als Worte. Bleib wach.",
+        "length": 58
+      },
+      {
+        "id": "K04-228",
+        "text": "Denk daran: ein ehrlicher Abschied erzählt mehr als Worte.",
+        "length": 58
+      },
+      {
+        "id": "K04-229",
+        "text": "Heute gilt: ein ehrlicher Abschied erzählt mehr als Worte. Bleib wach.",
+        "length": 70
+      },
+      {
+        "id": "K04-230",
+        "text": "Oft ist es ein ehrlicher Abschied, das erzählt mehr als Worte.",
+        "length": 62
+      },
+      {
+        "id": "K04-231",
+        "text": "Vergiss nicht – ein ehrlicher Abschied erzählt mehr als Worte.",
+        "length": 62
+      },
+      {
+        "id": "K04-232",
+        "text": "Manchmal braucht es nur ein ehrlicher Abschied; das erzählt mehr als Worte.",
+        "length": 75
+      },
+      {
+        "id": "K04-233",
+        "text": "Ein Impuls: ein ehrlicher Abschied erzählt mehr als Worte. Bleib wach.",
+        "length": 70
+      },
+      {
+        "id": "K04-234",
+        "text": "Bleib wach. ein ehrlicher Abschied erzählt mehr als Worte.",
+        "length": 58
+      },
+      {
+        "id": "K04-235",
+        "text": "Der Blick zurück erzählt mehr als Worte. Bleib wach.",
+        "length": 52
+      },
+      {
+        "id": "K04-236",
+        "text": "Denk daran: der Blick zurück erzählt mehr als Worte.",
+        "length": 52
+      },
+      {
+        "id": "K04-237",
+        "text": "Heute gilt: der Blick zurück erzählt mehr als Worte. Bleib wach.",
+        "length": 64
+      },
+      {
+        "id": "K04-238",
+        "text": "Oft ist es der Blick zurück, das erzählt mehr als Worte.",
+        "length": 56
+      },
+      {
+        "id": "K04-239",
+        "text": "Vergiss nicht – der Blick zurück erzählt mehr als Worte.",
+        "length": 56
+      },
+      {
+        "id": "K04-240",
+        "text": "Manchmal braucht es nur der Blick zurück; das erzählt mehr als Worte.",
+        "length": 69
+      },
+      {
+        "id": "K04-241",
+        "text": "Ein Impuls: der Blick zurück erzählt mehr als Worte. Bleib wach.",
+        "length": 64
+      },
+      {
+        "id": "K04-242",
+        "text": "Bleib wach. der Blick zurück erzählt mehr als Worte.",
+        "length": 52
+      },
+      {
+        "id": "K04-243",
+        "text": "Die Tiefe des Moments erzählt mehr als Worte. Bleib wach.",
+        "length": 57
+      },
+      {
+        "id": "K04-244",
+        "text": "Denk daran: die Tiefe des Moments erzählt mehr als Worte.",
+        "length": 57
+      },
+      {
+        "id": "K04-245",
+        "text": "Heute gilt: die Tiefe des Moments erzählt mehr als Worte. Bleib wach.",
+        "length": 69
+      },
+      {
+        "id": "K04-246",
+        "text": "Oft ist es die Tiefe des Moments, das erzählt mehr als Worte.",
+        "length": 61
+      },
+      {
+        "id": "K04-247",
+        "text": "Vergiss nicht – die Tiefe des Moments erzählt mehr als Worte.",
+        "length": 61
+      },
+      {
+        "id": "K04-248",
+        "text": "Manchmal braucht es nur die Tiefe des Moments; das erzählt mehr als Worte.",
+        "length": 74
+      },
+      {
+        "id": "K04-249",
+        "text": "Ein Impuls: die Tiefe des Moments erzählt mehr als Worte. Bleib wach.",
+        "length": 69
+      },
+      {
+        "id": "K04-250",
+        "text": "Bleib wach. die Tiefe des Moments erzählt mehr als Worte.",
+        "length": 57
+      },
+      {
+        "id": "K04-251",
+        "text": "Jeder Schatten verbindet Gestern und Morgen. Bleib wach.",
+        "length": 56
+      },
+      {
+        "id": "K04-252",
+        "text": "Denk daran: jeder Schatten verbindet Gestern und Morgen.",
+        "length": 56
+      },
+      {
+        "id": "K04-253",
+        "text": "Heute gilt: jeder Schatten verbindet Gestern und Morgen. Bleib wach.",
+        "length": 68
+      },
+      {
+        "id": "K04-254",
+        "text": "Oft ist es jeder Schatten, das verbindet Gestern und Morgen.",
+        "length": 60
+      },
+      {
+        "id": "K04-255",
+        "text": "Vergiss nicht – jeder Schatten verbindet Gestern und Morgen.",
+        "length": 60
+      },
+      {
+        "id": "K04-256",
+        "text": "Manchmal braucht es nur jeder Schatten; das verbindet Gestern und Morgen.",
+        "length": 73
+      },
+      {
+        "id": "K04-257",
+        "text": "Ein Impuls: jeder Schatten verbindet Gestern und Morgen. Bleib wach.",
+        "length": 68
+      },
+      {
+        "id": "K04-258",
+        "text": "Bleib wach. jeder Schatten verbindet Gestern und Morgen.",
+        "length": 56
+      },
+      {
+        "id": "K04-259",
+        "text": "Ein leiser Zweifel verbindet Gestern und Morgen. Bleib wach.",
+        "length": 60
+      },
+      {
+        "id": "K04-260",
+        "text": "Denk daran: ein leiser Zweifel verbindet Gestern und Morgen.",
+        "length": 60
+      },
+      {
+        "id": "K04-261",
+        "text": "Heute gilt: ein leiser Zweifel verbindet Gestern und Morgen. Bleib wach.",
+        "length": 72
+      },
+      {
+        "id": "K04-262",
+        "text": "Oft ist es ein leiser Zweifel, das verbindet Gestern und Morgen.",
+        "length": 64
+      },
+      {
+        "id": "K04-263",
+        "text": "Vergiss nicht – ein leiser Zweifel verbindet Gestern und Morgen.",
+        "length": 64
+      },
+      {
+        "id": "K04-264",
+        "text": "Manchmal braucht es nur ein leiser Zweifel; das verbindet Gestern und Morgen.",
+        "length": 77
+      },
+      {
+        "id": "K04-265",
+        "text": "Ein Impuls: ein leiser Zweifel verbindet Gestern und Morgen. Bleib wach.",
+        "length": 72
+      },
+      {
+        "id": "K04-266",
+        "text": "Bleib wach. ein leiser Zweifel verbindet Gestern und Morgen.",
+        "length": 60
+      },
+      {
+        "id": "K04-267",
+        "text": "Der lange Blick verbindet Gestern und Morgen. Bleib wach.",
+        "length": 57
+      },
+      {
+        "id": "K04-268",
+        "text": "Denk daran: der lange Blick verbindet Gestern und Morgen.",
+        "length": 57
+      },
+      {
+        "id": "K04-269",
+        "text": "Heute gilt: der lange Blick verbindet Gestern und Morgen. Bleib wach.",
+        "length": 69
+      },
+      {
+        "id": "K04-270",
+        "text": "Oft ist es der lange Blick, das verbindet Gestern und Morgen.",
+        "length": 61
+      },
+      {
+        "id": "K04-271",
+        "text": "Vergiss nicht – der lange Blick verbindet Gestern und Morgen.",
+        "length": 61
+      },
+      {
+        "id": "K04-272",
+        "text": "Manchmal braucht es nur der lange Blick; das verbindet Gestern und Morgen.",
+        "length": 74
+      },
+      {
+        "id": "K04-273",
+        "text": "Ein Impuls: der lange Blick verbindet Gestern und Morgen. Bleib wach.",
+        "length": 69
+      },
+      {
+        "id": "K04-274",
+        "text": "Bleib wach. der lange Blick verbindet Gestern und Morgen.",
+        "length": 57
+      },
+      {
+        "id": "K04-275",
+        "text": "Ein stilles Staunen verbindet Gestern und Morgen. Bleib wach.",
+        "length": 61
+      },
+      {
+        "id": "K04-276",
+        "text": "Denk daran: ein stilles Staunen verbindet Gestern und Morgen.",
+        "length": 61
+      },
+      {
+        "id": "K04-277",
+        "text": "Heute gilt: ein stilles Staunen verbindet Gestern und Morgen. Bleib wach.",
+        "length": 73
+      },
+      {
+        "id": "K04-278",
+        "text": "Oft ist es ein stilles Staunen, das verbindet Gestern und Morgen.",
+        "length": 65
+      },
+      {
+        "id": "K04-279",
+        "text": "Vergiss nicht – ein stilles Staunen verbindet Gestern und Morgen.",
+        "length": 65
+      },
+      {
+        "id": "K04-280",
+        "text": "Manchmal braucht es nur ein stilles Staunen; das verbindet Gestern und Morgen.",
+        "length": 78
+      },
+      {
+        "id": "K04-281",
+        "text": "Ein Impuls: ein stilles Staunen verbindet Gestern und Morgen. Bleib wach.",
+        "length": 73
+      },
+      {
+        "id": "K04-282",
+        "text": "Bleib wach. ein stilles Staunen verbindet Gestern und Morgen.",
+        "length": 61
+      },
+      {
+        "id": "K04-283",
+        "text": "Die Zeit dazwischen verbindet Gestern und Morgen. Bleib wach.",
+        "length": 61
+      },
+      {
+        "id": "K04-284",
+        "text": "Denk daran: die Zeit dazwischen verbindet Gestern und Morgen.",
+        "length": 61
+      },
+      {
+        "id": "K04-285",
+        "text": "Heute gilt: die Zeit dazwischen verbindet Gestern und Morgen. Bleib wach.",
+        "length": 73
+      },
+      {
+        "id": "K04-286",
+        "text": "Oft ist es die Zeit dazwischen, das verbindet Gestern und Morgen.",
+        "length": 65
+      },
+      {
+        "id": "K04-287",
+        "text": "Vergiss nicht – die Zeit dazwischen verbindet Gestern und Morgen.",
+        "length": 65
+      },
+      {
+        "id": "K04-288",
+        "text": "Manchmal braucht es nur die Zeit dazwischen; das verbindet Gestern und Morgen.",
+        "length": 78
+      },
+      {
+        "id": "K04-289",
+        "text": "Ein Impuls: die Zeit dazwischen verbindet Gestern und Morgen. Bleib wach.",
+        "length": 73
+      },
+      {
+        "id": "K04-290",
+        "text": "Bleib wach. die Zeit dazwischen verbindet Gestern und Morgen.",
+        "length": 61
+      },
+      {
+        "id": "K04-291",
+        "text": "Ein offenes Ende verbindet Gestern und Morgen. Bleib wach.",
+        "length": 58
+      },
+      {
+        "id": "K04-292",
+        "text": "Denk daran: ein offenes Ende verbindet Gestern und Morgen.",
+        "length": 58
+      },
+      {
+        "id": "K04-293",
+        "text": "Heute gilt: ein offenes Ende verbindet Gestern und Morgen. Bleib wach.",
+        "length": 70
+      },
+      {
+        "id": "K04-294",
+        "text": "Oft ist es ein offenes Ende, das verbindet Gestern und Morgen.",
+        "length": 62
+      },
+      {
+        "id": "K04-295",
+        "text": "Vergiss nicht – ein offenes Ende verbindet Gestern und Morgen.",
+        "length": 62
+      },
+      {
+        "id": "K04-296",
+        "text": "Manchmal braucht es nur ein offenes Ende; das verbindet Gestern und Morgen.",
+        "length": 75
+      },
+      {
+        "id": "K04-297",
+        "text": "Ein Impuls: ein offenes Ende verbindet Gestern und Morgen. Bleib wach.",
+        "length": 70
+      },
+      {
+        "id": "K04-298",
+        "text": "Bleib wach. ein offenes Ende verbindet Gestern und Morgen.",
+        "length": 58
+      },
+      {
+        "id": "K04-299",
+        "text": "Die eigene Spur verbindet Gestern und Morgen. Bleib wach.",
+        "length": 57
+      },
+      {
+        "id": "K04-300",
+        "text": "Denk daran: die eigene Spur verbindet Gestern und Morgen.",
+        "length": 57
+      },
+      {
+        "id": "K04-301",
+        "text": "Heute gilt: die eigene Spur verbindet Gestern und Morgen. Bleib wach.",
+        "length": 69
+      },
+      {
+        "id": "K04-302",
+        "text": "Oft ist es die eigene Spur, das verbindet Gestern und Morgen.",
+        "length": 61
+      },
+      {
+        "id": "K04-303",
+        "text": "Vergiss nicht – die eigene Spur verbindet Gestern und Morgen.",
+        "length": 61
+      },
+      {
+        "id": "K04-304",
+        "text": "Manchmal braucht es nur die eigene Spur; das verbindet Gestern und Morgen.",
+        "length": 74
+      },
+      {
+        "id": "K04-305",
+        "text": "Ein Impuls: die eigene Spur verbindet Gestern und Morgen. Bleib wach.",
+        "length": 69
+      },
+      {
+        "id": "K04-306",
+        "text": "Bleib wach. die eigene Spur verbindet Gestern und Morgen.",
+        "length": 57
+      },
+      {
+        "id": "K04-307",
+        "text": "Ein ehrlicher Abschied verbindet Gestern und Morgen. Bleib wach.",
+        "length": 64
+      },
+      {
+        "id": "K04-308",
+        "text": "Denk daran: ein ehrlicher Abschied verbindet Gestern und Morgen.",
+        "length": 64
+      },
+      {
+        "id": "K04-309",
+        "text": "Heute gilt: ein ehrlicher Abschied verbindet Gestern und Morgen. Bleib wach.",
+        "length": 76
+      },
+      {
+        "id": "K04-310",
+        "text": "Oft ist es ein ehrlicher Abschied, das verbindet Gestern und Morgen.",
+        "length": 68
+      },
+      {
+        "id": "K04-311",
+        "text": "Vergiss nicht – ein ehrlicher Abschied verbindet Gestern und Morgen.",
+        "length": 68
+      },
+      {
+        "id": "K04-312",
+        "text": "Manchmal braucht es nur ein ehrlicher Abschied; das verbindet Gestern und Morgen.",
+        "length": 81
+      },
+      {
+        "id": "K04-313",
+        "text": "Ein Impuls: ein ehrlicher Abschied verbindet Gestern und Morgen. Bleib wach.",
+        "length": 76
+      },
+      {
+        "id": "K04-314",
+        "text": "Bleib wach. ein ehrlicher Abschied verbindet Gestern und Morgen.",
+        "length": 64
+      },
+      {
+        "id": "K04-315",
+        "text": "Der Blick zurück verbindet Gestern und Morgen. Bleib wach.",
+        "length": 58
+      },
+      {
+        "id": "K04-316",
+        "text": "Denk daran: der Blick zurück verbindet Gestern und Morgen.",
+        "length": 58
+      },
+      {
+        "id": "K04-317",
+        "text": "Heute gilt: der Blick zurück verbindet Gestern und Morgen. Bleib wach.",
+        "length": 70
+      },
+      {
+        "id": "K04-318",
+        "text": "Oft ist es der Blick zurück, das verbindet Gestern und Morgen.",
+        "length": 62
+      },
+      {
+        "id": "K04-319",
+        "text": "Vergiss nicht – der Blick zurück verbindet Gestern und Morgen.",
+        "length": 62
+      },
+      {
+        "id": "K04-320",
+        "text": "Manchmal braucht es nur der Blick zurück; das verbindet Gestern und Morgen.",
+        "length": 75
+      },
+      {
+        "id": "K04-321",
+        "text": "Ein Impuls: der Blick zurück verbindet Gestern und Morgen. Bleib wach.",
+        "length": 70
+      },
+      {
+        "id": "K04-322",
+        "text": "Bleib wach. der Blick zurück verbindet Gestern und Morgen.",
+        "length": 58
+      },
+      {
+        "id": "K04-323",
+        "text": "Die Tiefe des Moments verbindet Gestern und Morgen. Bleib wach.",
+        "length": 63
+      },
+      {
+        "id": "K04-324",
+        "text": "Denk daran: die Tiefe des Moments verbindet Gestern und Morgen.",
+        "length": 63
+      },
+      {
+        "id": "K04-325",
+        "text": "Heute gilt: die Tiefe des Moments verbindet Gestern und Morgen. Bleib wach.",
+        "length": 75
+      },
+      {
+        "id": "K04-326",
+        "text": "Oft ist es die Tiefe des Moments, das verbindet Gestern und Morgen.",
+        "length": 67
+      },
+      {
+        "id": "K04-327",
+        "text": "Vergiss nicht – die Tiefe des Moments verbindet Gestern und Morgen.",
+        "length": 67
+      },
+      {
+        "id": "K04-328",
+        "text": "Manchmal braucht es nur die Tiefe des Moments; das verbindet Gestern und Morgen.",
+        "length": 80
+      },
+      {
+        "id": "K04-329",
+        "text": "Ein Impuls: die Tiefe des Moments verbindet Gestern und Morgen. Bleib wach.",
+        "length": 75
+      },
+      {
+        "id": "K04-330",
+        "text": "Bleib wach. die Tiefe des Moments verbindet Gestern und Morgen.",
+        "length": 63
+      },
+      {
+        "id": "K04-331",
+        "text": "Jeder Schatten lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 62
+      },
+      {
+        "id": "K04-332",
+        "text": "Denk daran: jeder Schatten lässt uns wachsen, ohne zu drängen.",
+        "length": 62
+      },
+      {
+        "id": "K04-333",
+        "text": "Heute gilt: jeder Schatten lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 74
+      },
+      {
+        "id": "K04-334",
+        "text": "Oft ist es jeder Schatten, das lässt uns wachsen, ohne zu drängen.",
+        "length": 66
+      },
+      {
+        "id": "K04-335",
+        "text": "Vergiss nicht – jeder Schatten lässt uns wachsen, ohne zu drängen.",
+        "length": 66
+      },
+      {
+        "id": "K04-336",
+        "text": "Manchmal braucht es nur jeder Schatten; das lässt uns wachsen, ohne zu drängen.",
+        "length": 79
+      },
+      {
+        "id": "K04-337",
+        "text": "Ein Impuls: jeder Schatten lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 74
+      },
+      {
+        "id": "K04-338",
+        "text": "Bleib wach. jeder Schatten lässt uns wachsen, ohne zu drängen.",
+        "length": 62
+      },
+      {
+        "id": "K04-339",
+        "text": "Ein leiser Zweifel lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 66
+      },
+      {
+        "id": "K04-340",
+        "text": "Denk daran: ein leiser Zweifel lässt uns wachsen, ohne zu drängen.",
+        "length": 66
+      },
+      {
+        "id": "K04-341",
+        "text": "Heute gilt: ein leiser Zweifel lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 78
+      },
+      {
+        "id": "K04-342",
+        "text": "Oft ist es ein leiser Zweifel, das lässt uns wachsen, ohne zu drängen.",
+        "length": 70
+      },
+      {
+        "id": "K04-343",
+        "text": "Vergiss nicht – ein leiser Zweifel lässt uns wachsen, ohne zu drängen.",
+        "length": 70
+      },
+      {
+        "id": "K04-344",
+        "text": "Manchmal braucht es nur ein leiser Zweifel; das lässt uns wachsen, ohne zu drängen.",
+        "length": 83
+      },
+      {
+        "id": "K04-345",
+        "text": "Ein Impuls: ein leiser Zweifel lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 78
+      },
+      {
+        "id": "K04-346",
+        "text": "Bleib wach. ein leiser Zweifel lässt uns wachsen, ohne zu drängen.",
+        "length": 66
+      },
+      {
+        "id": "K04-347",
+        "text": "Der lange Blick lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 63
+      },
+      {
+        "id": "K04-348",
+        "text": "Denk daran: der lange Blick lässt uns wachsen, ohne zu drängen.",
+        "length": 63
+      },
+      {
+        "id": "K04-349",
+        "text": "Heute gilt: der lange Blick lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 75
+      },
+      {
+        "id": "K04-350",
+        "text": "Oft ist es der lange Blick, das lässt uns wachsen, ohne zu drängen.",
+        "length": 67
+      },
+      {
+        "id": "K04-351",
+        "text": "Vergiss nicht – der lange Blick lässt uns wachsen, ohne zu drängen.",
+        "length": 67
+      },
+      {
+        "id": "K04-352",
+        "text": "Manchmal braucht es nur der lange Blick; das lässt uns wachsen, ohne zu drängen.",
+        "length": 80
+      },
+      {
+        "id": "K04-353",
+        "text": "Ein Impuls: der lange Blick lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 75
+      },
+      {
+        "id": "K04-354",
+        "text": "Bleib wach. der lange Blick lässt uns wachsen, ohne zu drängen.",
+        "length": 63
+      },
+      {
+        "id": "K04-355",
+        "text": "Ein stilles Staunen lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-356",
+        "text": "Denk daran: ein stilles Staunen lässt uns wachsen, ohne zu drängen.",
+        "length": 67
+      },
+      {
+        "id": "K04-357",
+        "text": "Heute gilt: ein stilles Staunen lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 79
+      },
+      {
+        "id": "K04-358",
+        "text": "Oft ist es ein stilles Staunen, das lässt uns wachsen, ohne zu drängen.",
+        "length": 71
+      },
+      {
+        "id": "K04-359",
+        "text": "Vergiss nicht – ein stilles Staunen lässt uns wachsen, ohne zu drängen.",
+        "length": 71
+      },
+      {
+        "id": "K04-360",
+        "text": "Manchmal braucht es nur ein stilles Staunen; das lässt uns wachsen, ohne zu drängen.",
+        "length": 84
+      },
+      {
+        "id": "K04-361",
+        "text": "Ein Impuls: ein stilles Staunen lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 79
+      },
+      {
+        "id": "K04-362",
+        "text": "Bleib wach. ein stilles Staunen lässt uns wachsen, ohne zu drängen.",
+        "length": 67
+      },
+      {
+        "id": "K04-363",
+        "text": "Die Zeit dazwischen lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 67
+      },
+      {
+        "id": "K04-364",
+        "text": "Denk daran: die Zeit dazwischen lässt uns wachsen, ohne zu drängen.",
+        "length": 67
+      },
+      {
+        "id": "K04-365",
+        "text": "Heute gilt: die Zeit dazwischen lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 79
+      },
+      {
+        "id": "K04-366",
+        "text": "Oft ist es die Zeit dazwischen, das lässt uns wachsen, ohne zu drängen.",
+        "length": 71
+      },
+      {
+        "id": "K04-367",
+        "text": "Vergiss nicht – die Zeit dazwischen lässt uns wachsen, ohne zu drängen.",
+        "length": 71
+      },
+      {
+        "id": "K04-368",
+        "text": "Manchmal braucht es nur die Zeit dazwischen; das lässt uns wachsen, ohne zu drängen.",
+        "length": 84
+      },
+      {
+        "id": "K04-369",
+        "text": "Ein Impuls: die Zeit dazwischen lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 79
+      },
+      {
+        "id": "K04-370",
+        "text": "Bleib wach. die Zeit dazwischen lässt uns wachsen, ohne zu drängen.",
+        "length": 67
+      },
+      {
+        "id": "K04-371",
+        "text": "Ein offenes Ende lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 64
+      },
+      {
+        "id": "K04-372",
+        "text": "Denk daran: ein offenes Ende lässt uns wachsen, ohne zu drängen.",
+        "length": 64
+      },
+      {
+        "id": "K04-373",
+        "text": "Heute gilt: ein offenes Ende lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 76
+      },
+      {
+        "id": "K04-374",
+        "text": "Oft ist es ein offenes Ende, das lässt uns wachsen, ohne zu drängen.",
+        "length": 68
+      },
+      {
+        "id": "K04-375",
+        "text": "Vergiss nicht – ein offenes Ende lässt uns wachsen, ohne zu drängen.",
+        "length": 68
+      },
+      {
+        "id": "K04-376",
+        "text": "Manchmal braucht es nur ein offenes Ende; das lässt uns wachsen, ohne zu drängen.",
+        "length": 81
+      },
+      {
+        "id": "K04-377",
+        "text": "Ein Impuls: ein offenes Ende lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 76
+      },
+      {
+        "id": "K04-378",
+        "text": "Bleib wach. ein offenes Ende lässt uns wachsen, ohne zu drängen.",
+        "length": 64
+      },
+      {
+        "id": "K04-379",
+        "text": "Die eigene Spur lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 63
+      },
+      {
+        "id": "K04-380",
+        "text": "Denk daran: die eigene Spur lässt uns wachsen, ohne zu drängen.",
+        "length": 63
+      },
+      {
+        "id": "K04-381",
+        "text": "Heute gilt: die eigene Spur lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 75
+      },
+      {
+        "id": "K04-382",
+        "text": "Oft ist es die eigene Spur, das lässt uns wachsen, ohne zu drängen.",
+        "length": 67
+      },
+      {
+        "id": "K04-383",
+        "text": "Vergiss nicht – die eigene Spur lässt uns wachsen, ohne zu drängen.",
+        "length": 67
+      },
+      {
+        "id": "K04-384",
+        "text": "Manchmal braucht es nur die eigene Spur; das lässt uns wachsen, ohne zu drängen.",
+        "length": 80
+      },
+      {
+        "id": "K04-385",
+        "text": "Ein Impuls: die eigene Spur lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 75
+      },
+      {
+        "id": "K04-386",
+        "text": "Bleib wach. die eigene Spur lässt uns wachsen, ohne zu drängen.",
+        "length": 63
+      },
+      {
+        "id": "K04-387",
+        "text": "Ein ehrlicher Abschied lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 70
+      },
+      {
+        "id": "K04-388",
+        "text": "Denk daran: ein ehrlicher Abschied lässt uns wachsen, ohne zu drängen.",
+        "length": 70
+      },
+      {
+        "id": "K04-389",
+        "text": "Heute gilt: ein ehrlicher Abschied lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 82
+      },
+      {
+        "id": "K04-390",
+        "text": "Oft ist es ein ehrlicher Abschied, das lässt uns wachsen, ohne zu drängen.",
+        "length": 74
+      },
+      {
+        "id": "K04-391",
+        "text": "Vergiss nicht – ein ehrlicher Abschied lässt uns wachsen, ohne zu drängen.",
+        "length": 74
+      },
+      {
+        "id": "K04-392",
+        "text": "Manchmal braucht es nur ein ehrlicher Abschied; das lässt uns wachsen, ohne zu drängen.",
+        "length": 87
+      },
+      {
+        "id": "K04-393",
+        "text": "Ein Impuls: ein ehrlicher Abschied lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 82
+      },
+      {
+        "id": "K04-394",
+        "text": "Bleib wach. ein ehrlicher Abschied lässt uns wachsen, ohne zu drängen.",
+        "length": 70
+      },
+      {
+        "id": "K04-395",
+        "text": "Der Blick zurück lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 64
+      },
+      {
+        "id": "K04-396",
+        "text": "Denk daran: der Blick zurück lässt uns wachsen, ohne zu drängen.",
+        "length": 64
+      },
+      {
+        "id": "K04-397",
+        "text": "Heute gilt: der Blick zurück lässt uns wachsen, ohne zu drängen. Bleib wach.",
+        "length": 76
+      },
+      {
+        "id": "K04-398",
+        "text": "Oft ist es der Blick zurück, das lässt uns wachsen, ohne zu drängen.",
+        "length": 68
+      },
+      {
+        "id": "K04-399",
+        "text": "Vergiss nicht – der Blick zurück lässt uns wachsen, ohne zu drängen.",
+        "length": 68
+      },
+      {
+        "id": "K04-400",
+        "text": "Manchmal braucht es nur der Blick zurück; das lässt uns wachsen, ohne zu drängen.",
+        "length": 81
+      }
+    ]
+  }
+}

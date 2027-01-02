@@ -1,0 +1,2018 @@
+{
+  "meta": {
+    "title": "Kalendersprüche-Pool",
+    "language": "de",
+    "category_id": 5,
+    "category_name": "Jahreszeiten & Natur",
+    "description": "Stimmungen, Licht, Wettermetaphern und der Rhythmus des Jahres",
+    "count": 400
+  },
+  "category": {
+    "id": 5,
+    "name": "Jahreszeiten & Natur",
+    "description": "Stimmungen, Licht, Wettermetaphern und der Rhythmus des Jahres",
+    "count": 400,
+    "quotes": [
+      {
+        "id": "K05-001",
+        "text": "Auch der Frost bereitet den Boden für das nächste Grün.",
+        "length": 55
+      },
+      {
+        "id": "K05-002",
+        "text": "Morgennebel nimmt die Weite, aber schärft den Blick für den nächsten Schritt.",
+        "length": 77
+      },
+      {
+        "id": "K05-003",
+        "text": "Kein Baum drängt seine Knospen – und doch kommt der Frühling.",
+        "length": 61
+      },
+      {
+        "id": "K05-004",
+        "text": "Regen wäscht den Staub ab, bevor die Sonne wieder zählt.",
+        "length": 56
+      },
+      {
+        "id": "K05-005",
+        "text": "Der Herbst zeigt, wie schön Loslassen aussehen kann.",
+        "length": 52
+      },
+      {
+        "id": "K05-006",
+        "text": "Das erste Morgenlicht erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 71
+      },
+      {
+        "id": "K05-007",
+        "text": "Denk daran: das erste Morgenlicht erinnert an den eigenen Rhythmus.",
+        "length": 67
+      },
+      {
+        "id": "K05-008",
+        "text": "Heute gilt: das erste Morgenlicht erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 83
+      },
+      {
+        "id": "K05-009",
+        "text": "Oft ist es das erste Morgenlicht, das erinnert an den eigenen Rhythmus.",
+        "length": 71
+      },
+      {
+        "id": "K05-010",
+        "text": "Vergiss nicht – das erste Morgenlicht erinnert an den eigenen Rhythmus.",
+        "length": 71
+      },
+      {
+        "id": "K05-011",
+        "text": "Manchmal braucht es nur das erste Morgenlicht; das erinnert an den eigenen Rhythmus.",
+        "length": 84
+      },
+      {
+        "id": "K05-012",
+        "text": "Ein Impuls: das erste Morgenlicht erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 83
+      },
+      {
+        "id": "K05-013",
+        "text": "Raus ins Licht. das erste Morgenlicht erinnert an den eigenen Rhythmus.",
+        "length": 71
+      },
+      {
+        "id": "K05-014",
+        "text": "Der Wind über dem Feld erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 72
+      },
+      {
+        "id": "K05-015",
+        "text": "Denk daran: der Wind über dem Feld erinnert an den eigenen Rhythmus.",
+        "length": 68
+      },
+      {
+        "id": "K05-016",
+        "text": "Heute gilt: der Wind über dem Feld erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 84
+      },
+      {
+        "id": "K05-017",
+        "text": "Oft ist es der Wind über dem Feld, das erinnert an den eigenen Rhythmus.",
+        "length": 72
+      },
+      {
+        "id": "K05-018",
+        "text": "Vergiss nicht – der Wind über dem Feld erinnert an den eigenen Rhythmus.",
+        "length": 72
+      },
+      {
+        "id": "K05-019",
+        "text": "Manchmal braucht es nur der Wind über dem Feld; das erinnert an den eigenen Rhythmus.",
+        "length": 85
+      },
+      {
+        "id": "K05-020",
+        "text": "Ein Impuls: der Wind über dem Feld erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 84
+      },
+      {
+        "id": "K05-021",
+        "text": "Raus ins Licht. der Wind über dem Feld erinnert an den eigenen Rhythmus.",
+        "length": 72
+      },
+      {
+        "id": "K05-022",
+        "text": "Die kühle Luft erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 64
+      },
+      {
+        "id": "K05-023",
+        "text": "Denk daran: die kühle Luft erinnert an den eigenen Rhythmus.",
+        "length": 60
+      },
+      {
+        "id": "K05-024",
+        "text": "Heute gilt: die kühle Luft erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 76
+      },
+      {
+        "id": "K05-025",
+        "text": "Oft ist es die kühle Luft, das erinnert an den eigenen Rhythmus.",
+        "length": 64
+      },
+      {
+        "id": "K05-026",
+        "text": "Vergiss nicht – die kühle Luft erinnert an den eigenen Rhythmus.",
+        "length": 64
+      },
+      {
+        "id": "K05-027",
+        "text": "Manchmal braucht es nur die kühle Luft; das erinnert an den eigenen Rhythmus.",
+        "length": 77
+      },
+      {
+        "id": "K05-028",
+        "text": "Ein Impuls: die kühle Luft erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 76
+      },
+      {
+        "id": "K05-029",
+        "text": "Raus ins Licht. die kühle Luft erinnert an den eigenen Rhythmus.",
+        "length": 64
+      },
+      {
+        "id": "K05-030",
+        "text": "Ein warmer Sonnenstrahl erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 73
+      },
+      {
+        "id": "K05-031",
+        "text": "Denk daran: ein warmer Sonnenstrahl erinnert an den eigenen Rhythmus.",
+        "length": 69
+      },
+      {
+        "id": "K05-032",
+        "text": "Heute gilt: ein warmer Sonnenstrahl erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 85
+      },
+      {
+        "id": "K05-033",
+        "text": "Oft ist es ein warmer Sonnenstrahl, das erinnert an den eigenen Rhythmus.",
+        "length": 73
+      },
+      {
+        "id": "K05-034",
+        "text": "Vergiss nicht – ein warmer Sonnenstrahl erinnert an den eigenen Rhythmus.",
+        "length": 73
+      },
+      {
+        "id": "K05-035",
+        "text": "Manchmal braucht es nur ein warmer Sonnenstrahl; das erinnert an den eigenen Rhythmus.",
+        "length": 86
+      },
+      {
+        "id": "K05-036",
+        "text": "Ein Impuls: ein warmer Sonnenstrahl erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 85
+      },
+      {
+        "id": "K05-037",
+        "text": "Raus ins Licht. ein warmer Sonnenstrahl erinnert an den eigenen Rhythmus.",
+        "length": 73
+      },
+      {
+        "id": "K05-038",
+        "text": "Die lange Dämmerung erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 69
+      },
+      {
+        "id": "K05-039",
+        "text": "Denk daran: die lange Dämmerung erinnert an den eigenen Rhythmus.",
+        "length": 65
+      },
+      {
+        "id": "K05-040",
+        "text": "Heute gilt: die lange Dämmerung erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 81
+      },
+      {
+        "id": "K05-041",
+        "text": "Oft ist es die lange Dämmerung, das erinnert an den eigenen Rhythmus.",
+        "length": 69
+      },
+      {
+        "id": "K05-042",
+        "text": "Vergiss nicht – die lange Dämmerung erinnert an den eigenen Rhythmus.",
+        "length": 69
+      },
+      {
+        "id": "K05-043",
+        "text": "Manchmal braucht es nur die lange Dämmerung; das erinnert an den eigenen Rhythmus.",
+        "length": 82
+      },
+      {
+        "id": "K05-044",
+        "text": "Ein Impuls: die lange Dämmerung erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 81
+      },
+      {
+        "id": "K05-045",
+        "text": "Raus ins Licht. die lange Dämmerung erinnert an den eigenen Rhythmus.",
+        "length": 69
+      },
+      {
+        "id": "K05-046",
+        "text": "Der nasse Asphalt erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 67
+      },
+      {
+        "id": "K05-047",
+        "text": "Denk daran: der nasse Asphalt erinnert an den eigenen Rhythmus.",
+        "length": 63
+      },
+      {
+        "id": "K05-048",
+        "text": "Heute gilt: der nasse Asphalt erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 79
+      },
+      {
+        "id": "K05-049",
+        "text": "Oft ist es der nasse Asphalt, das erinnert an den eigenen Rhythmus.",
+        "length": 67
+      },
+      {
+        "id": "K05-050",
+        "text": "Vergiss nicht – der nasse Asphalt erinnert an den eigenen Rhythmus.",
+        "length": 67
+      },
+      {
+        "id": "K05-051",
+        "text": "Manchmal braucht es nur der nasse Asphalt; das erinnert an den eigenen Rhythmus.",
+        "length": 80
+      },
+      {
+        "id": "K05-052",
+        "text": "Ein Impuls: der nasse Asphalt erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 79
+      },
+      {
+        "id": "K05-053",
+        "text": "Raus ins Licht. der nasse Asphalt erinnert an den eigenen Rhythmus.",
+        "length": 67
+      },
+      {
+        "id": "K05-054",
+        "text": "Das raschelnde Laub erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 69
+      },
+      {
+        "id": "K05-055",
+        "text": "Denk daran: das raschelnde Laub erinnert an den eigenen Rhythmus.",
+        "length": 65
+      },
+      {
+        "id": "K05-056",
+        "text": "Heute gilt: das raschelnde Laub erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 81
+      },
+      {
+        "id": "K05-057",
+        "text": "Oft ist es das raschelnde Laub, das erinnert an den eigenen Rhythmus.",
+        "length": 69
+      },
+      {
+        "id": "K05-058",
+        "text": "Vergiss nicht – das raschelnde Laub erinnert an den eigenen Rhythmus.",
+        "length": 69
+      },
+      {
+        "id": "K05-059",
+        "text": "Manchmal braucht es nur das raschelnde Laub; das erinnert an den eigenen Rhythmus.",
+        "length": 82
+      },
+      {
+        "id": "K05-060",
+        "text": "Ein Impuls: das raschelnde Laub erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 81
+      },
+      {
+        "id": "K05-061",
+        "text": "Raus ins Licht. das raschelnde Laub erinnert an den eigenen Rhythmus.",
+        "length": 69
+      },
+      {
+        "id": "K05-062",
+        "text": "Der klare Winterhimmel erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 72
+      },
+      {
+        "id": "K05-063",
+        "text": "Denk daran: der klare Winterhimmel erinnert an den eigenen Rhythmus.",
+        "length": 68
+      },
+      {
+        "id": "K05-064",
+        "text": "Heute gilt: der klare Winterhimmel erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 84
+      },
+      {
+        "id": "K05-065",
+        "text": "Oft ist es der klare Winterhimmel, das erinnert an den eigenen Rhythmus.",
+        "length": 72
+      },
+      {
+        "id": "K05-066",
+        "text": "Vergiss nicht – der klare Winterhimmel erinnert an den eigenen Rhythmus.",
+        "length": 72
+      },
+      {
+        "id": "K05-067",
+        "text": "Manchmal braucht es nur der klare Winterhimmel; das erinnert an den eigenen Rhythmus.",
+        "length": 85
+      },
+      {
+        "id": "K05-068",
+        "text": "Ein Impuls: der klare Winterhimmel erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 84
+      },
+      {
+        "id": "K05-069",
+        "text": "Raus ins Licht. der klare Winterhimmel erinnert an den eigenen Rhythmus.",
+        "length": 72
+      },
+      {
+        "id": "K05-070",
+        "text": "Die Sommerhitze erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 65
+      },
+      {
+        "id": "K05-071",
+        "text": "Denk daran: die Sommerhitze erinnert an den eigenen Rhythmus.",
+        "length": 61
+      },
+      {
+        "id": "K05-072",
+        "text": "Heute gilt: die Sommerhitze erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 77
+      },
+      {
+        "id": "K05-073",
+        "text": "Oft ist es die Sommerhitze, das erinnert an den eigenen Rhythmus.",
+        "length": 65
+      },
+      {
+        "id": "K05-074",
+        "text": "Vergiss nicht – die Sommerhitze erinnert an den eigenen Rhythmus.",
+        "length": 65
+      },
+      {
+        "id": "K05-075",
+        "text": "Manchmal braucht es nur die Sommerhitze; das erinnert an den eigenen Rhythmus.",
+        "length": 78
+      },
+      {
+        "id": "K05-076",
+        "text": "Ein Impuls: die Sommerhitze erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 77
+      },
+      {
+        "id": "K05-077",
+        "text": "Raus ins Licht. die Sommerhitze erinnert an den eigenen Rhythmus.",
+        "length": 65
+      },
+      {
+        "id": "K05-078",
+        "text": "Der Tau am Morgen erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 67
+      },
+      {
+        "id": "K05-079",
+        "text": "Denk daran: der Tau am Morgen erinnert an den eigenen Rhythmus.",
+        "length": 63
+      },
+      {
+        "id": "K05-080",
+        "text": "Heute gilt: der Tau am Morgen erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 79
+      },
+      {
+        "id": "K05-081",
+        "text": "Oft ist es der Tau am Morgen, das erinnert an den eigenen Rhythmus.",
+        "length": 67
+      },
+      {
+        "id": "K05-082",
+        "text": "Vergiss nicht – der Tau am Morgen erinnert an den eigenen Rhythmus.",
+        "length": 67
+      },
+      {
+        "id": "K05-083",
+        "text": "Manchmal braucht es nur der Tau am Morgen; das erinnert an den eigenen Rhythmus.",
+        "length": 80
+      },
+      {
+        "id": "K05-084",
+        "text": "Ein Impuls: der Tau am Morgen erinnert an den eigenen Rhythmus. Raus ins Licht.",
+        "length": 79
+      },
+      {
+        "id": "K05-085",
+        "text": "Raus ins Licht. der Tau am Morgen erinnert an den eigenen Rhythmus.",
+        "length": 67
+      },
+      {
+        "id": "K05-086",
+        "text": "Das erste Morgenlicht folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 79
+      },
+      {
+        "id": "K05-087",
+        "text": "Denk daran: das erste Morgenlicht folgt keinem Zeitplan, sondern der Natur.",
+        "length": 75
+      },
+      {
+        "id": "K05-088",
+        "text": "Heute gilt: das erste Morgenlicht folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 91
+      },
+      {
+        "id": "K05-089",
+        "text": "Oft ist es das erste Morgenlicht, das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 79
+      },
+      {
+        "id": "K05-090",
+        "text": "Vergiss nicht – das erste Morgenlicht folgt keinem Zeitplan, sondern der Natur.",
+        "length": 79
+      },
+      {
+        "id": "K05-091",
+        "text": "Manchmal braucht es nur das erste Morgenlicht; das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 92
+      },
+      {
+        "id": "K05-092",
+        "text": "Ein Impuls: das erste Morgenlicht folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 91
+      },
+      {
+        "id": "K05-093",
+        "text": "Raus ins Licht. das erste Morgenlicht folgt keinem Zeitplan, sondern der Natur.",
+        "length": 79
+      },
+      {
+        "id": "K05-094",
+        "text": "Der Wind über dem Feld folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 80
+      },
+      {
+        "id": "K05-095",
+        "text": "Denk daran: der Wind über dem Feld folgt keinem Zeitplan, sondern der Natur.",
+        "length": 76
+      },
+      {
+        "id": "K05-096",
+        "text": "Heute gilt: der Wind über dem Feld folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 92
+      },
+      {
+        "id": "K05-097",
+        "text": "Oft ist es der Wind über dem Feld, das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 80
+      },
+      {
+        "id": "K05-098",
+        "text": "Vergiss nicht – der Wind über dem Feld folgt keinem Zeitplan, sondern der Natur.",
+        "length": 80
+      },
+      {
+        "id": "K05-099",
+        "text": "Manchmal braucht es nur der Wind über dem Feld; das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 93
+      },
+      {
+        "id": "K05-100",
+        "text": "Ein Impuls: der Wind über dem Feld folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 92
+      },
+      {
+        "id": "K05-101",
+        "text": "Raus ins Licht. der Wind über dem Feld folgt keinem Zeitplan, sondern der Natur.",
+        "length": 80
+      },
+      {
+        "id": "K05-102",
+        "text": "Die kühle Luft folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 72
+      },
+      {
+        "id": "K05-103",
+        "text": "Denk daran: die kühle Luft folgt keinem Zeitplan, sondern der Natur.",
+        "length": 68
+      },
+      {
+        "id": "K05-104",
+        "text": "Heute gilt: die kühle Luft folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 84
+      },
+      {
+        "id": "K05-105",
+        "text": "Oft ist es die kühle Luft, das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 72
+      },
+      {
+        "id": "K05-106",
+        "text": "Vergiss nicht – die kühle Luft folgt keinem Zeitplan, sondern der Natur.",
+        "length": 72
+      },
+      {
+        "id": "K05-107",
+        "text": "Manchmal braucht es nur die kühle Luft; das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 85
+      },
+      {
+        "id": "K05-108",
+        "text": "Ein Impuls: die kühle Luft folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 84
+      },
+      {
+        "id": "K05-109",
+        "text": "Raus ins Licht. die kühle Luft folgt keinem Zeitplan, sondern der Natur.",
+        "length": 72
+      },
+      {
+        "id": "K05-110",
+        "text": "Ein warmer Sonnenstrahl folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 81
+      },
+      {
+        "id": "K05-111",
+        "text": "Denk daran: ein warmer Sonnenstrahl folgt keinem Zeitplan, sondern der Natur.",
+        "length": 77
+      },
+      {
+        "id": "K05-112",
+        "text": "Heute gilt: ein warmer Sonnenstrahl folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 93
+      },
+      {
+        "id": "K05-113",
+        "text": "Oft ist es ein warmer Sonnenstrahl, das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 81
+      },
+      {
+        "id": "K05-114",
+        "text": "Vergiss nicht – ein warmer Sonnenstrahl folgt keinem Zeitplan, sondern der Natur.",
+        "length": 81
+      },
+      {
+        "id": "K05-115",
+        "text": "Manchmal braucht es nur ein warmer Sonnenstrahl; das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 94
+      },
+      {
+        "id": "K05-116",
+        "text": "Ein Impuls: ein warmer Sonnenstrahl folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 93
+      },
+      {
+        "id": "K05-117",
+        "text": "Raus ins Licht. ein warmer Sonnenstrahl folgt keinem Zeitplan, sondern der Natur.",
+        "length": 81
+      },
+      {
+        "id": "K05-118",
+        "text": "Die lange Dämmerung folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 77
+      },
+      {
+        "id": "K05-119",
+        "text": "Denk daran: die lange Dämmerung folgt keinem Zeitplan, sondern der Natur.",
+        "length": 73
+      },
+      {
+        "id": "K05-120",
+        "text": "Heute gilt: die lange Dämmerung folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 89
+      },
+      {
+        "id": "K05-121",
+        "text": "Oft ist es die lange Dämmerung, das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 77
+      },
+      {
+        "id": "K05-122",
+        "text": "Vergiss nicht – die lange Dämmerung folgt keinem Zeitplan, sondern der Natur.",
+        "length": 77
+      },
+      {
+        "id": "K05-123",
+        "text": "Manchmal braucht es nur die lange Dämmerung; das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 90
+      },
+      {
+        "id": "K05-124",
+        "text": "Ein Impuls: die lange Dämmerung folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 89
+      },
+      {
+        "id": "K05-125",
+        "text": "Raus ins Licht. die lange Dämmerung folgt keinem Zeitplan, sondern der Natur.",
+        "length": 77
+      },
+      {
+        "id": "K05-126",
+        "text": "Der nasse Asphalt folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 75
+      },
+      {
+        "id": "K05-127",
+        "text": "Denk daran: der nasse Asphalt folgt keinem Zeitplan, sondern der Natur.",
+        "length": 71
+      },
+      {
+        "id": "K05-128",
+        "text": "Heute gilt: der nasse Asphalt folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 87
+      },
+      {
+        "id": "K05-129",
+        "text": "Oft ist es der nasse Asphalt, das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 75
+      },
+      {
+        "id": "K05-130",
+        "text": "Vergiss nicht – der nasse Asphalt folgt keinem Zeitplan, sondern der Natur.",
+        "length": 75
+      },
+      {
+        "id": "K05-131",
+        "text": "Manchmal braucht es nur der nasse Asphalt; das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 88
+      },
+      {
+        "id": "K05-132",
+        "text": "Ein Impuls: der nasse Asphalt folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 87
+      },
+      {
+        "id": "K05-133",
+        "text": "Raus ins Licht. der nasse Asphalt folgt keinem Zeitplan, sondern der Natur.",
+        "length": 75
+      },
+      {
+        "id": "K05-134",
+        "text": "Das raschelnde Laub folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 77
+      },
+      {
+        "id": "K05-135",
+        "text": "Denk daran: das raschelnde Laub folgt keinem Zeitplan, sondern der Natur.",
+        "length": 73
+      },
+      {
+        "id": "K05-136",
+        "text": "Heute gilt: das raschelnde Laub folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 89
+      },
+      {
+        "id": "K05-137",
+        "text": "Oft ist es das raschelnde Laub, das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 77
+      },
+      {
+        "id": "K05-138",
+        "text": "Vergiss nicht – das raschelnde Laub folgt keinem Zeitplan, sondern der Natur.",
+        "length": 77
+      },
+      {
+        "id": "K05-139",
+        "text": "Manchmal braucht es nur das raschelnde Laub; das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 90
+      },
+      {
+        "id": "K05-140",
+        "text": "Ein Impuls: das raschelnde Laub folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 89
+      },
+      {
+        "id": "K05-141",
+        "text": "Raus ins Licht. das raschelnde Laub folgt keinem Zeitplan, sondern der Natur.",
+        "length": 77
+      },
+      {
+        "id": "K05-142",
+        "text": "Der klare Winterhimmel folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 80
+      },
+      {
+        "id": "K05-143",
+        "text": "Denk daran: der klare Winterhimmel folgt keinem Zeitplan, sondern der Natur.",
+        "length": 76
+      },
+      {
+        "id": "K05-144",
+        "text": "Heute gilt: der klare Winterhimmel folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 92
+      },
+      {
+        "id": "K05-145",
+        "text": "Oft ist es der klare Winterhimmel, das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 80
+      },
+      {
+        "id": "K05-146",
+        "text": "Vergiss nicht – der klare Winterhimmel folgt keinem Zeitplan, sondern der Natur.",
+        "length": 80
+      },
+      {
+        "id": "K05-147",
+        "text": "Manchmal braucht es nur der klare Winterhimmel; das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 93
+      },
+      {
+        "id": "K05-148",
+        "text": "Ein Impuls: der klare Winterhimmel folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 92
+      },
+      {
+        "id": "K05-149",
+        "text": "Raus ins Licht. der klare Winterhimmel folgt keinem Zeitplan, sondern der Natur.",
+        "length": 80
+      },
+      {
+        "id": "K05-150",
+        "text": "Die Sommerhitze folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 73
+      },
+      {
+        "id": "K05-151",
+        "text": "Denk daran: die Sommerhitze folgt keinem Zeitplan, sondern der Natur.",
+        "length": 69
+      },
+      {
+        "id": "K05-152",
+        "text": "Heute gilt: die Sommerhitze folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 85
+      },
+      {
+        "id": "K05-153",
+        "text": "Oft ist es die Sommerhitze, das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 73
+      },
+      {
+        "id": "K05-154",
+        "text": "Vergiss nicht – die Sommerhitze folgt keinem Zeitplan, sondern der Natur.",
+        "length": 73
+      },
+      {
+        "id": "K05-155",
+        "text": "Manchmal braucht es nur die Sommerhitze; das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 86
+      },
+      {
+        "id": "K05-156",
+        "text": "Ein Impuls: die Sommerhitze folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 85
+      },
+      {
+        "id": "K05-157",
+        "text": "Raus ins Licht. die Sommerhitze folgt keinem Zeitplan, sondern der Natur.",
+        "length": 73
+      },
+      {
+        "id": "K05-158",
+        "text": "Der Tau am Morgen folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 75
+      },
+      {
+        "id": "K05-159",
+        "text": "Denk daran: der Tau am Morgen folgt keinem Zeitplan, sondern der Natur.",
+        "length": 71
+      },
+      {
+        "id": "K05-160",
+        "text": "Heute gilt: der Tau am Morgen folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 87
+      },
+      {
+        "id": "K05-161",
+        "text": "Oft ist es der Tau am Morgen, das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 75
+      },
+      {
+        "id": "K05-162",
+        "text": "Vergiss nicht – der Tau am Morgen folgt keinem Zeitplan, sondern der Natur.",
+        "length": 75
+      },
+      {
+        "id": "K05-163",
+        "text": "Manchmal braucht es nur der Tau am Morgen; das folgt keinem Zeitplan, sondern der Natur.",
+        "length": 88
+      },
+      {
+        "id": "K05-164",
+        "text": "Ein Impuls: der Tau am Morgen folgt keinem Zeitplan, sondern der Natur. Raus ins Licht.",
+        "length": 87
+      },
+      {
+        "id": "K05-165",
+        "text": "Raus ins Licht. der Tau am Morgen folgt keinem Zeitplan, sondern der Natur.",
+        "length": 75
+      },
+      {
+        "id": "K05-166",
+        "text": "Das erste Morgenlicht macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 65
+      },
+      {
+        "id": "K05-167",
+        "text": "Denk daran: das erste Morgenlicht macht den Kopf wieder frei.",
+        "length": 61
+      },
+      {
+        "id": "K05-168",
+        "text": "Heute gilt: das erste Morgenlicht macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 77
+      },
+      {
+        "id": "K05-169",
+        "text": "Oft ist es das erste Morgenlicht, das macht den Kopf wieder frei.",
+        "length": 65
+      },
+      {
+        "id": "K05-170",
+        "text": "Vergiss nicht – das erste Morgenlicht macht den Kopf wieder frei.",
+        "length": 65
+      },
+      {
+        "id": "K05-171",
+        "text": "Manchmal braucht es nur das erste Morgenlicht; das macht den Kopf wieder frei.",
+        "length": 78
+      },
+      {
+        "id": "K05-172",
+        "text": "Ein Impuls: das erste Morgenlicht macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 77
+      },
+      {
+        "id": "K05-173",
+        "text": "Raus ins Licht. das erste Morgenlicht macht den Kopf wieder frei.",
+        "length": 65
+      },
+      {
+        "id": "K05-174",
+        "text": "Der Wind über dem Feld macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 66
+      },
+      {
+        "id": "K05-175",
+        "text": "Denk daran: der Wind über dem Feld macht den Kopf wieder frei.",
+        "length": 62
+      },
+      {
+        "id": "K05-176",
+        "text": "Heute gilt: der Wind über dem Feld macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 78
+      },
+      {
+        "id": "K05-177",
+        "text": "Oft ist es der Wind über dem Feld, das macht den Kopf wieder frei.",
+        "length": 66
+      },
+      {
+        "id": "K05-178",
+        "text": "Vergiss nicht – der Wind über dem Feld macht den Kopf wieder frei.",
+        "length": 66
+      },
+      {
+        "id": "K05-179",
+        "text": "Manchmal braucht es nur der Wind über dem Feld; das macht den Kopf wieder frei.",
+        "length": 79
+      },
+      {
+        "id": "K05-180",
+        "text": "Ein Impuls: der Wind über dem Feld macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 78
+      },
+      {
+        "id": "K05-181",
+        "text": "Raus ins Licht. der Wind über dem Feld macht den Kopf wieder frei.",
+        "length": 66
+      },
+      {
+        "id": "K05-182",
+        "text": "Die kühle Luft macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 58
+      },
+      {
+        "id": "K05-183",
+        "text": "Denk daran: die kühle Luft macht den Kopf wieder frei.",
+        "length": 54
+      },
+      {
+        "id": "K05-184",
+        "text": "Heute gilt: die kühle Luft macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 70
+      },
+      {
+        "id": "K05-185",
+        "text": "Oft ist es die kühle Luft, das macht den Kopf wieder frei.",
+        "length": 58
+      },
+      {
+        "id": "K05-186",
+        "text": "Vergiss nicht – die kühle Luft macht den Kopf wieder frei.",
+        "length": 58
+      },
+      {
+        "id": "K05-187",
+        "text": "Manchmal braucht es nur die kühle Luft; das macht den Kopf wieder frei.",
+        "length": 71
+      },
+      {
+        "id": "K05-188",
+        "text": "Ein Impuls: die kühle Luft macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 70
+      },
+      {
+        "id": "K05-189",
+        "text": "Raus ins Licht. die kühle Luft macht den Kopf wieder frei.",
+        "length": 58
+      },
+      {
+        "id": "K05-190",
+        "text": "Ein warmer Sonnenstrahl macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 67
+      },
+      {
+        "id": "K05-191",
+        "text": "Denk daran: ein warmer Sonnenstrahl macht den Kopf wieder frei.",
+        "length": 63
+      },
+      {
+        "id": "K05-192",
+        "text": "Heute gilt: ein warmer Sonnenstrahl macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 79
+      },
+      {
+        "id": "K05-193",
+        "text": "Oft ist es ein warmer Sonnenstrahl, das macht den Kopf wieder frei.",
+        "length": 67
+      },
+      {
+        "id": "K05-194",
+        "text": "Vergiss nicht – ein warmer Sonnenstrahl macht den Kopf wieder frei.",
+        "length": 67
+      },
+      {
+        "id": "K05-195",
+        "text": "Manchmal braucht es nur ein warmer Sonnenstrahl; das macht den Kopf wieder frei.",
+        "length": 80
+      },
+      {
+        "id": "K05-196",
+        "text": "Ein Impuls: ein warmer Sonnenstrahl macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 79
+      },
+      {
+        "id": "K05-197",
+        "text": "Raus ins Licht. ein warmer Sonnenstrahl macht den Kopf wieder frei.",
+        "length": 67
+      },
+      {
+        "id": "K05-198",
+        "text": "Die lange Dämmerung macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 63
+      },
+      {
+        "id": "K05-199",
+        "text": "Denk daran: die lange Dämmerung macht den Kopf wieder frei.",
+        "length": 59
+      },
+      {
+        "id": "K05-200",
+        "text": "Heute gilt: die lange Dämmerung macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 75
+      },
+      {
+        "id": "K05-201",
+        "text": "Oft ist es die lange Dämmerung, das macht den Kopf wieder frei.",
+        "length": 63
+      },
+      {
+        "id": "K05-202",
+        "text": "Vergiss nicht – die lange Dämmerung macht den Kopf wieder frei.",
+        "length": 63
+      },
+      {
+        "id": "K05-203",
+        "text": "Manchmal braucht es nur die lange Dämmerung; das macht den Kopf wieder frei.",
+        "length": 76
+      },
+      {
+        "id": "K05-204",
+        "text": "Ein Impuls: die lange Dämmerung macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 75
+      },
+      {
+        "id": "K05-205",
+        "text": "Raus ins Licht. die lange Dämmerung macht den Kopf wieder frei.",
+        "length": 63
+      },
+      {
+        "id": "K05-206",
+        "text": "Der nasse Asphalt macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 61
+      },
+      {
+        "id": "K05-207",
+        "text": "Denk daran: der nasse Asphalt macht den Kopf wieder frei.",
+        "length": 57
+      },
+      {
+        "id": "K05-208",
+        "text": "Heute gilt: der nasse Asphalt macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 73
+      },
+      {
+        "id": "K05-209",
+        "text": "Oft ist es der nasse Asphalt, das macht den Kopf wieder frei.",
+        "length": 61
+      },
+      {
+        "id": "K05-210",
+        "text": "Vergiss nicht – der nasse Asphalt macht den Kopf wieder frei.",
+        "length": 61
+      },
+      {
+        "id": "K05-211",
+        "text": "Manchmal braucht es nur der nasse Asphalt; das macht den Kopf wieder frei.",
+        "length": 74
+      },
+      {
+        "id": "K05-212",
+        "text": "Ein Impuls: der nasse Asphalt macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 73
+      },
+      {
+        "id": "K05-213",
+        "text": "Raus ins Licht. der nasse Asphalt macht den Kopf wieder frei.",
+        "length": 61
+      },
+      {
+        "id": "K05-214",
+        "text": "Das raschelnde Laub macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 63
+      },
+      {
+        "id": "K05-215",
+        "text": "Denk daran: das raschelnde Laub macht den Kopf wieder frei.",
+        "length": 59
+      },
+      {
+        "id": "K05-216",
+        "text": "Heute gilt: das raschelnde Laub macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 75
+      },
+      {
+        "id": "K05-217",
+        "text": "Oft ist es das raschelnde Laub, das macht den Kopf wieder frei.",
+        "length": 63
+      },
+      {
+        "id": "K05-218",
+        "text": "Vergiss nicht – das raschelnde Laub macht den Kopf wieder frei.",
+        "length": 63
+      },
+      {
+        "id": "K05-219",
+        "text": "Manchmal braucht es nur das raschelnde Laub; das macht den Kopf wieder frei.",
+        "length": 76
+      },
+      {
+        "id": "K05-220",
+        "text": "Ein Impuls: das raschelnde Laub macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 75
+      },
+      {
+        "id": "K05-221",
+        "text": "Raus ins Licht. das raschelnde Laub macht den Kopf wieder frei.",
+        "length": 63
+      },
+      {
+        "id": "K05-222",
+        "text": "Der klare Winterhimmel macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 66
+      },
+      {
+        "id": "K05-223",
+        "text": "Denk daran: der klare Winterhimmel macht den Kopf wieder frei.",
+        "length": 62
+      },
+      {
+        "id": "K05-224",
+        "text": "Heute gilt: der klare Winterhimmel macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 78
+      },
+      {
+        "id": "K05-225",
+        "text": "Oft ist es der klare Winterhimmel, das macht den Kopf wieder frei.",
+        "length": 66
+      },
+      {
+        "id": "K05-226",
+        "text": "Vergiss nicht – der klare Winterhimmel macht den Kopf wieder frei.",
+        "length": 66
+      },
+      {
+        "id": "K05-227",
+        "text": "Manchmal braucht es nur der klare Winterhimmel; das macht den Kopf wieder frei.",
+        "length": 79
+      },
+      {
+        "id": "K05-228",
+        "text": "Ein Impuls: der klare Winterhimmel macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 78
+      },
+      {
+        "id": "K05-229",
+        "text": "Raus ins Licht. der klare Winterhimmel macht den Kopf wieder frei.",
+        "length": 66
+      },
+      {
+        "id": "K05-230",
+        "text": "Die Sommerhitze macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 59
+      },
+      {
+        "id": "K05-231",
+        "text": "Denk daran: die Sommerhitze macht den Kopf wieder frei.",
+        "length": 55
+      },
+      {
+        "id": "K05-232",
+        "text": "Heute gilt: die Sommerhitze macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 71
+      },
+      {
+        "id": "K05-233",
+        "text": "Oft ist es die Sommerhitze, das macht den Kopf wieder frei.",
+        "length": 59
+      },
+      {
+        "id": "K05-234",
+        "text": "Vergiss nicht – die Sommerhitze macht den Kopf wieder frei.",
+        "length": 59
+      },
+      {
+        "id": "K05-235",
+        "text": "Manchmal braucht es nur die Sommerhitze; das macht den Kopf wieder frei.",
+        "length": 72
+      },
+      {
+        "id": "K05-236",
+        "text": "Ein Impuls: die Sommerhitze macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 71
+      },
+      {
+        "id": "K05-237",
+        "text": "Raus ins Licht. die Sommerhitze macht den Kopf wieder frei.",
+        "length": 59
+      },
+      {
+        "id": "K05-238",
+        "text": "Der Tau am Morgen macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 61
+      },
+      {
+        "id": "K05-239",
+        "text": "Denk daran: der Tau am Morgen macht den Kopf wieder frei.",
+        "length": 57
+      },
+      {
+        "id": "K05-240",
+        "text": "Heute gilt: der Tau am Morgen macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 73
+      },
+      {
+        "id": "K05-241",
+        "text": "Oft ist es der Tau am Morgen, das macht den Kopf wieder frei.",
+        "length": 61
+      },
+      {
+        "id": "K05-242",
+        "text": "Vergiss nicht – der Tau am Morgen macht den Kopf wieder frei.",
+        "length": 61
+      },
+      {
+        "id": "K05-243",
+        "text": "Manchmal braucht es nur der Tau am Morgen; das macht den Kopf wieder frei.",
+        "length": 74
+      },
+      {
+        "id": "K05-244",
+        "text": "Ein Impuls: der Tau am Morgen macht den Kopf wieder frei. Raus ins Licht.",
+        "length": 73
+      },
+      {
+        "id": "K05-245",
+        "text": "Raus ins Licht. der Tau am Morgen macht den Kopf wieder frei.",
+        "length": 61
+      },
+      {
+        "id": "K05-246",
+        "text": "Das erste Morgenlicht wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 73
+      },
+      {
+        "id": "K05-247",
+        "text": "Denk daran: das erste Morgenlicht wechselt das Kleid, nicht den Kern.",
+        "length": 69
+      },
+      {
+        "id": "K05-248",
+        "text": "Heute gilt: das erste Morgenlicht wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 85
+      },
+      {
+        "id": "K05-249",
+        "text": "Oft ist es das erste Morgenlicht, das wechselt das Kleid, nicht den Kern.",
+        "length": 73
+      },
+      {
+        "id": "K05-250",
+        "text": "Vergiss nicht – das erste Morgenlicht wechselt das Kleid, nicht den Kern.",
+        "length": 73
+      },
+      {
+        "id": "K05-251",
+        "text": "Manchmal braucht es nur das erste Morgenlicht; das wechselt das Kleid, nicht den Kern.",
+        "length": 86
+      },
+      {
+        "id": "K05-252",
+        "text": "Ein Impuls: das erste Morgenlicht wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 85
+      },
+      {
+        "id": "K05-253",
+        "text": "Raus ins Licht. das erste Morgenlicht wechselt das Kleid, nicht den Kern.",
+        "length": 73
+      },
+      {
+        "id": "K05-254",
+        "text": "Der Wind über dem Feld wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 74
+      },
+      {
+        "id": "K05-255",
+        "text": "Denk daran: der Wind über dem Feld wechselt das Kleid, nicht den Kern.",
+        "length": 70
+      },
+      {
+        "id": "K05-256",
+        "text": "Heute gilt: der Wind über dem Feld wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 86
+      },
+      {
+        "id": "K05-257",
+        "text": "Oft ist es der Wind über dem Feld, das wechselt das Kleid, nicht den Kern.",
+        "length": 74
+      },
+      {
+        "id": "K05-258",
+        "text": "Vergiss nicht – der Wind über dem Feld wechselt das Kleid, nicht den Kern.",
+        "length": 74
+      },
+      {
+        "id": "K05-259",
+        "text": "Manchmal braucht es nur der Wind über dem Feld; das wechselt das Kleid, nicht den Kern.",
+        "length": 87
+      },
+      {
+        "id": "K05-260",
+        "text": "Ein Impuls: der Wind über dem Feld wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 86
+      },
+      {
+        "id": "K05-261",
+        "text": "Raus ins Licht. der Wind über dem Feld wechselt das Kleid, nicht den Kern.",
+        "length": 74
+      },
+      {
+        "id": "K05-262",
+        "text": "Die kühle Luft wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 66
+      },
+      {
+        "id": "K05-263",
+        "text": "Denk daran: die kühle Luft wechselt das Kleid, nicht den Kern.",
+        "length": 62
+      },
+      {
+        "id": "K05-264",
+        "text": "Heute gilt: die kühle Luft wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 78
+      },
+      {
+        "id": "K05-265",
+        "text": "Oft ist es die kühle Luft, das wechselt das Kleid, nicht den Kern.",
+        "length": 66
+      },
+      {
+        "id": "K05-266",
+        "text": "Vergiss nicht – die kühle Luft wechselt das Kleid, nicht den Kern.",
+        "length": 66
+      },
+      {
+        "id": "K05-267",
+        "text": "Manchmal braucht es nur die kühle Luft; das wechselt das Kleid, nicht den Kern.",
+        "length": 79
+      },
+      {
+        "id": "K05-268",
+        "text": "Ein Impuls: die kühle Luft wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 78
+      },
+      {
+        "id": "K05-269",
+        "text": "Raus ins Licht. die kühle Luft wechselt das Kleid, nicht den Kern.",
+        "length": 66
+      },
+      {
+        "id": "K05-270",
+        "text": "Ein warmer Sonnenstrahl wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 75
+      },
+      {
+        "id": "K05-271",
+        "text": "Denk daran: ein warmer Sonnenstrahl wechselt das Kleid, nicht den Kern.",
+        "length": 71
+      },
+      {
+        "id": "K05-272",
+        "text": "Heute gilt: ein warmer Sonnenstrahl wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 87
+      },
+      {
+        "id": "K05-273",
+        "text": "Oft ist es ein warmer Sonnenstrahl, das wechselt das Kleid, nicht den Kern.",
+        "length": 75
+      },
+      {
+        "id": "K05-274",
+        "text": "Vergiss nicht – ein warmer Sonnenstrahl wechselt das Kleid, nicht den Kern.",
+        "length": 75
+      },
+      {
+        "id": "K05-275",
+        "text": "Manchmal braucht es nur ein warmer Sonnenstrahl; das wechselt das Kleid, nicht den Kern.",
+        "length": 88
+      },
+      {
+        "id": "K05-276",
+        "text": "Ein Impuls: ein warmer Sonnenstrahl wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 87
+      },
+      {
+        "id": "K05-277",
+        "text": "Raus ins Licht. ein warmer Sonnenstrahl wechselt das Kleid, nicht den Kern.",
+        "length": 75
+      },
+      {
+        "id": "K05-278",
+        "text": "Die lange Dämmerung wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 71
+      },
+      {
+        "id": "K05-279",
+        "text": "Denk daran: die lange Dämmerung wechselt das Kleid, nicht den Kern.",
+        "length": 67
+      },
+      {
+        "id": "K05-280",
+        "text": "Heute gilt: die lange Dämmerung wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 83
+      },
+      {
+        "id": "K05-281",
+        "text": "Oft ist es die lange Dämmerung, das wechselt das Kleid, nicht den Kern.",
+        "length": 71
+      },
+      {
+        "id": "K05-282",
+        "text": "Vergiss nicht – die lange Dämmerung wechselt das Kleid, nicht den Kern.",
+        "length": 71
+      },
+      {
+        "id": "K05-283",
+        "text": "Manchmal braucht es nur die lange Dämmerung; das wechselt das Kleid, nicht den Kern.",
+        "length": 84
+      },
+      {
+        "id": "K05-284",
+        "text": "Ein Impuls: die lange Dämmerung wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 83
+      },
+      {
+        "id": "K05-285",
+        "text": "Raus ins Licht. die lange Dämmerung wechselt das Kleid, nicht den Kern.",
+        "length": 71
+      },
+      {
+        "id": "K05-286",
+        "text": "Der nasse Asphalt wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 69
+      },
+      {
+        "id": "K05-287",
+        "text": "Denk daran: der nasse Asphalt wechselt das Kleid, nicht den Kern.",
+        "length": 65
+      },
+      {
+        "id": "K05-288",
+        "text": "Heute gilt: der nasse Asphalt wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 81
+      },
+      {
+        "id": "K05-289",
+        "text": "Oft ist es der nasse Asphalt, das wechselt das Kleid, nicht den Kern.",
+        "length": 69
+      },
+      {
+        "id": "K05-290",
+        "text": "Vergiss nicht – der nasse Asphalt wechselt das Kleid, nicht den Kern.",
+        "length": 69
+      },
+      {
+        "id": "K05-291",
+        "text": "Manchmal braucht es nur der nasse Asphalt; das wechselt das Kleid, nicht den Kern.",
+        "length": 82
+      },
+      {
+        "id": "K05-292",
+        "text": "Ein Impuls: der nasse Asphalt wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 81
+      },
+      {
+        "id": "K05-293",
+        "text": "Raus ins Licht. der nasse Asphalt wechselt das Kleid, nicht den Kern.",
+        "length": 69
+      },
+      {
+        "id": "K05-294",
+        "text": "Das raschelnde Laub wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 71
+      },
+      {
+        "id": "K05-295",
+        "text": "Denk daran: das raschelnde Laub wechselt das Kleid, nicht den Kern.",
+        "length": 67
+      },
+      {
+        "id": "K05-296",
+        "text": "Heute gilt: das raschelnde Laub wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 83
+      },
+      {
+        "id": "K05-297",
+        "text": "Oft ist es das raschelnde Laub, das wechselt das Kleid, nicht den Kern.",
+        "length": 71
+      },
+      {
+        "id": "K05-298",
+        "text": "Vergiss nicht – das raschelnde Laub wechselt das Kleid, nicht den Kern.",
+        "length": 71
+      },
+      {
+        "id": "K05-299",
+        "text": "Manchmal braucht es nur das raschelnde Laub; das wechselt das Kleid, nicht den Kern.",
+        "length": 84
+      },
+      {
+        "id": "K05-300",
+        "text": "Ein Impuls: das raschelnde Laub wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 83
+      },
+      {
+        "id": "K05-301",
+        "text": "Raus ins Licht. das raschelnde Laub wechselt das Kleid, nicht den Kern.",
+        "length": 71
+      },
+      {
+        "id": "K05-302",
+        "text": "Der klare Winterhimmel wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 74
+      },
+      {
+        "id": "K05-303",
+        "text": "Denk daran: der klare Winterhimmel wechselt das Kleid, nicht den Kern.",
+        "length": 70
+      },
+      {
+        "id": "K05-304",
+        "text": "Heute gilt: der klare Winterhimmel wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 86
+      },
+      {
+        "id": "K05-305",
+        "text": "Oft ist es der klare Winterhimmel, das wechselt das Kleid, nicht den Kern.",
+        "length": 74
+      },
+      {
+        "id": "K05-306",
+        "text": "Vergiss nicht – der klare Winterhimmel wechselt das Kleid, nicht den Kern.",
+        "length": 74
+      },
+      {
+        "id": "K05-307",
+        "text": "Manchmal braucht es nur der klare Winterhimmel; das wechselt das Kleid, nicht den Kern.",
+        "length": 87
+      },
+      {
+        "id": "K05-308",
+        "text": "Ein Impuls: der klare Winterhimmel wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 86
+      },
+      {
+        "id": "K05-309",
+        "text": "Raus ins Licht. der klare Winterhimmel wechselt das Kleid, nicht den Kern.",
+        "length": 74
+      },
+      {
+        "id": "K05-310",
+        "text": "Die Sommerhitze wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 67
+      },
+      {
+        "id": "K05-311",
+        "text": "Denk daran: die Sommerhitze wechselt das Kleid, nicht den Kern.",
+        "length": 63
+      },
+      {
+        "id": "K05-312",
+        "text": "Heute gilt: die Sommerhitze wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 79
+      },
+      {
+        "id": "K05-313",
+        "text": "Oft ist es die Sommerhitze, das wechselt das Kleid, nicht den Kern.",
+        "length": 67
+      },
+      {
+        "id": "K05-314",
+        "text": "Vergiss nicht – die Sommerhitze wechselt das Kleid, nicht den Kern.",
+        "length": 67
+      },
+      {
+        "id": "K05-315",
+        "text": "Manchmal braucht es nur die Sommerhitze; das wechselt das Kleid, nicht den Kern.",
+        "length": 80
+      },
+      {
+        "id": "K05-316",
+        "text": "Ein Impuls: die Sommerhitze wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 79
+      },
+      {
+        "id": "K05-317",
+        "text": "Raus ins Licht. die Sommerhitze wechselt das Kleid, nicht den Kern.",
+        "length": 67
+      },
+      {
+        "id": "K05-318",
+        "text": "Der Tau am Morgen wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 69
+      },
+      {
+        "id": "K05-319",
+        "text": "Denk daran: der Tau am Morgen wechselt das Kleid, nicht den Kern.",
+        "length": 65
+      },
+      {
+        "id": "K05-320",
+        "text": "Heute gilt: der Tau am Morgen wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 81
+      },
+      {
+        "id": "K05-321",
+        "text": "Oft ist es der Tau am Morgen, das wechselt das Kleid, nicht den Kern.",
+        "length": 69
+      },
+      {
+        "id": "K05-322",
+        "text": "Vergiss nicht – der Tau am Morgen wechselt das Kleid, nicht den Kern.",
+        "length": 69
+      },
+      {
+        "id": "K05-323",
+        "text": "Manchmal braucht es nur der Tau am Morgen; das wechselt das Kleid, nicht den Kern.",
+        "length": 82
+      },
+      {
+        "id": "K05-324",
+        "text": "Ein Impuls: der Tau am Morgen wechselt das Kleid, nicht den Kern. Raus ins Licht.",
+        "length": 81
+      },
+      {
+        "id": "K05-325",
+        "text": "Raus ins Licht. der Tau am Morgen wechselt das Kleid, nicht den Kern.",
+        "length": 69
+      },
+      {
+        "id": "K05-326",
+        "text": "Das erste Morgenlicht bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 61
+      },
+      {
+        "id": "K05-327",
+        "text": "Denk daran: das erste Morgenlicht bringt Ruhe in den Tag.",
+        "length": 57
+      },
+      {
+        "id": "K05-328",
+        "text": "Heute gilt: das erste Morgenlicht bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 73
+      },
+      {
+        "id": "K05-329",
+        "text": "Oft ist es das erste Morgenlicht, das bringt Ruhe in den Tag.",
+        "length": 61
+      },
+      {
+        "id": "K05-330",
+        "text": "Vergiss nicht – das erste Morgenlicht bringt Ruhe in den Tag.",
+        "length": 61
+      },
+      {
+        "id": "K05-331",
+        "text": "Manchmal braucht es nur das erste Morgenlicht; das bringt Ruhe in den Tag.",
+        "length": 74
+      },
+      {
+        "id": "K05-332",
+        "text": "Ein Impuls: das erste Morgenlicht bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 73
+      },
+      {
+        "id": "K05-333",
+        "text": "Raus ins Licht. das erste Morgenlicht bringt Ruhe in den Tag.",
+        "length": 61
+      },
+      {
+        "id": "K05-334",
+        "text": "Der Wind über dem Feld bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 62
+      },
+      {
+        "id": "K05-335",
+        "text": "Denk daran: der Wind über dem Feld bringt Ruhe in den Tag.",
+        "length": 58
+      },
+      {
+        "id": "K05-336",
+        "text": "Heute gilt: der Wind über dem Feld bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 74
+      },
+      {
+        "id": "K05-337",
+        "text": "Oft ist es der Wind über dem Feld, das bringt Ruhe in den Tag.",
+        "length": 62
+      },
+      {
+        "id": "K05-338",
+        "text": "Vergiss nicht – der Wind über dem Feld bringt Ruhe in den Tag.",
+        "length": 62
+      },
+      {
+        "id": "K05-339",
+        "text": "Manchmal braucht es nur der Wind über dem Feld; das bringt Ruhe in den Tag.",
+        "length": 75
+      },
+      {
+        "id": "K05-340",
+        "text": "Ein Impuls: der Wind über dem Feld bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 74
+      },
+      {
+        "id": "K05-341",
+        "text": "Raus ins Licht. der Wind über dem Feld bringt Ruhe in den Tag.",
+        "length": 62
+      },
+      {
+        "id": "K05-342",
+        "text": "Die kühle Luft bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 54
+      },
+      {
+        "id": "K05-343",
+        "text": "Denk daran: die kühle Luft bringt Ruhe in den Tag.",
+        "length": 50
+      },
+      {
+        "id": "K05-344",
+        "text": "Heute gilt: die kühle Luft bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 66
+      },
+      {
+        "id": "K05-345",
+        "text": "Oft ist es die kühle Luft, das bringt Ruhe in den Tag.",
+        "length": 54
+      },
+      {
+        "id": "K05-346",
+        "text": "Vergiss nicht – die kühle Luft bringt Ruhe in den Tag.",
+        "length": 54
+      },
+      {
+        "id": "K05-347",
+        "text": "Manchmal braucht es nur die kühle Luft; das bringt Ruhe in den Tag.",
+        "length": 67
+      },
+      {
+        "id": "K05-348",
+        "text": "Ein Impuls: die kühle Luft bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 66
+      },
+      {
+        "id": "K05-349",
+        "text": "Raus ins Licht. die kühle Luft bringt Ruhe in den Tag.",
+        "length": 54
+      },
+      {
+        "id": "K05-350",
+        "text": "Ein warmer Sonnenstrahl bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 63
+      },
+      {
+        "id": "K05-351",
+        "text": "Denk daran: ein warmer Sonnenstrahl bringt Ruhe in den Tag.",
+        "length": 59
+      },
+      {
+        "id": "K05-352",
+        "text": "Heute gilt: ein warmer Sonnenstrahl bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 75
+      },
+      {
+        "id": "K05-353",
+        "text": "Oft ist es ein warmer Sonnenstrahl, das bringt Ruhe in den Tag.",
+        "length": 63
+      },
+      {
+        "id": "K05-354",
+        "text": "Vergiss nicht – ein warmer Sonnenstrahl bringt Ruhe in den Tag.",
+        "length": 63
+      },
+      {
+        "id": "K05-355",
+        "text": "Manchmal braucht es nur ein warmer Sonnenstrahl; das bringt Ruhe in den Tag.",
+        "length": 76
+      },
+      {
+        "id": "K05-356",
+        "text": "Ein Impuls: ein warmer Sonnenstrahl bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 75
+      },
+      {
+        "id": "K05-357",
+        "text": "Raus ins Licht. ein warmer Sonnenstrahl bringt Ruhe in den Tag.",
+        "length": 63
+      },
+      {
+        "id": "K05-358",
+        "text": "Die lange Dämmerung bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 59
+      },
+      {
+        "id": "K05-359",
+        "text": "Denk daran: die lange Dämmerung bringt Ruhe in den Tag.",
+        "length": 55
+      },
+      {
+        "id": "K05-360",
+        "text": "Heute gilt: die lange Dämmerung bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 71
+      },
+      {
+        "id": "K05-361",
+        "text": "Oft ist es die lange Dämmerung, das bringt Ruhe in den Tag.",
+        "length": 59
+      },
+      {
+        "id": "K05-362",
+        "text": "Vergiss nicht – die lange Dämmerung bringt Ruhe in den Tag.",
+        "length": 59
+      },
+      {
+        "id": "K05-363",
+        "text": "Manchmal braucht es nur die lange Dämmerung; das bringt Ruhe in den Tag.",
+        "length": 72
+      },
+      {
+        "id": "K05-364",
+        "text": "Ein Impuls: die lange Dämmerung bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 71
+      },
+      {
+        "id": "K05-365",
+        "text": "Raus ins Licht. die lange Dämmerung bringt Ruhe in den Tag.",
+        "length": 59
+      },
+      {
+        "id": "K05-366",
+        "text": "Der nasse Asphalt bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 57
+      },
+      {
+        "id": "K05-367",
+        "text": "Denk daran: der nasse Asphalt bringt Ruhe in den Tag.",
+        "length": 53
+      },
+      {
+        "id": "K05-368",
+        "text": "Heute gilt: der nasse Asphalt bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 69
+      },
+      {
+        "id": "K05-369",
+        "text": "Oft ist es der nasse Asphalt, das bringt Ruhe in den Tag.",
+        "length": 57
+      },
+      {
+        "id": "K05-370",
+        "text": "Vergiss nicht – der nasse Asphalt bringt Ruhe in den Tag.",
+        "length": 57
+      },
+      {
+        "id": "K05-371",
+        "text": "Manchmal braucht es nur der nasse Asphalt; das bringt Ruhe in den Tag.",
+        "length": 70
+      },
+      {
+        "id": "K05-372",
+        "text": "Ein Impuls: der nasse Asphalt bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 69
+      },
+      {
+        "id": "K05-373",
+        "text": "Raus ins Licht. der nasse Asphalt bringt Ruhe in den Tag.",
+        "length": 57
+      },
+      {
+        "id": "K05-374",
+        "text": "Das raschelnde Laub bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 59
+      },
+      {
+        "id": "K05-375",
+        "text": "Denk daran: das raschelnde Laub bringt Ruhe in den Tag.",
+        "length": 55
+      },
+      {
+        "id": "K05-376",
+        "text": "Heute gilt: das raschelnde Laub bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 71
+      },
+      {
+        "id": "K05-377",
+        "text": "Oft ist es das raschelnde Laub, das bringt Ruhe in den Tag.",
+        "length": 59
+      },
+      {
+        "id": "K05-378",
+        "text": "Vergiss nicht – das raschelnde Laub bringt Ruhe in den Tag.",
+        "length": 59
+      },
+      {
+        "id": "K05-379",
+        "text": "Manchmal braucht es nur das raschelnde Laub; das bringt Ruhe in den Tag.",
+        "length": 72
+      },
+      {
+        "id": "K05-380",
+        "text": "Ein Impuls: das raschelnde Laub bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 71
+      },
+      {
+        "id": "K05-381",
+        "text": "Raus ins Licht. das raschelnde Laub bringt Ruhe in den Tag.",
+        "length": 59
+      },
+      {
+        "id": "K05-382",
+        "text": "Der klare Winterhimmel bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 62
+      },
+      {
+        "id": "K05-383",
+        "text": "Denk daran: der klare Winterhimmel bringt Ruhe in den Tag.",
+        "length": 58
+      },
+      {
+        "id": "K05-384",
+        "text": "Heute gilt: der klare Winterhimmel bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 74
+      },
+      {
+        "id": "K05-385",
+        "text": "Oft ist es der klare Winterhimmel, das bringt Ruhe in den Tag.",
+        "length": 62
+      },
+      {
+        "id": "K05-386",
+        "text": "Vergiss nicht – der klare Winterhimmel bringt Ruhe in den Tag.",
+        "length": 62
+      },
+      {
+        "id": "K05-387",
+        "text": "Manchmal braucht es nur der klare Winterhimmel; das bringt Ruhe in den Tag.",
+        "length": 75
+      },
+      {
+        "id": "K05-388",
+        "text": "Ein Impuls: der klare Winterhimmel bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 74
+      },
+      {
+        "id": "K05-389",
+        "text": "Raus ins Licht. der klare Winterhimmel bringt Ruhe in den Tag.",
+        "length": 62
+      },
+      {
+        "id": "K05-390",
+        "text": "Die Sommerhitze bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 55
+      },
+      {
+        "id": "K05-391",
+        "text": "Denk daran: die Sommerhitze bringt Ruhe in den Tag.",
+        "length": 51
+      },
+      {
+        "id": "K05-392",
+        "text": "Heute gilt: die Sommerhitze bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 67
+      },
+      {
+        "id": "K05-393",
+        "text": "Oft ist es die Sommerhitze, das bringt Ruhe in den Tag.",
+        "length": 55
+      },
+      {
+        "id": "K05-394",
+        "text": "Vergiss nicht – die Sommerhitze bringt Ruhe in den Tag.",
+        "length": 55
+      },
+      {
+        "id": "K05-395",
+        "text": "Manchmal braucht es nur die Sommerhitze; das bringt Ruhe in den Tag.",
+        "length": 68
+      },
+      {
+        "id": "K05-396",
+        "text": "Ein Impuls: die Sommerhitze bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 67
+      },
+      {
+        "id": "K05-397",
+        "text": "Raus ins Licht. die Sommerhitze bringt Ruhe in den Tag.",
+        "length": 55
+      },
+      {
+        "id": "K05-398",
+        "text": "Der Tau am Morgen bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 57
+      },
+      {
+        "id": "K05-399",
+        "text": "Denk daran: der Tau am Morgen bringt Ruhe in den Tag.",
+        "length": 53
+      },
+      {
+        "id": "K05-400",
+        "text": "Heute gilt: der Tau am Morgen bringt Ruhe in den Tag. Raus ins Licht.",
+        "length": 69
+      }
+    ]
+  }
+}
