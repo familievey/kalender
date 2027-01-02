@@ -605,6 +605,38 @@
     return new Date(y, m, Math.min(a.getDate(), max));
   }
 
+  /* ---------- quote banner ---------- */
+
+  // Deterministic per date: the same date always shows the same quote.
+  // Day numbers cycle through the pool, so consecutive days never repeat
+  // (until the pool cycles) and quotes are stable across reloads/timezones.
+  function quoteForDate(d) {
+    if (!QUOTES.length) return null;
+    const dayNumber = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000);
+    return QUOTES[((dayNumber % QUOTES.length) + QUOTES.length) % QUOTES.length];
+  }
+
+  // Which date the banner quotes: the anchor day (day view), the week's
+  // first day = Monday (week view), or day 1 of the shown month (month view).
+  function bannerDate() {
+    const a = state.anchor;
+    if (state.view === 'week') return startOfWeek(a);
+    if (state.view === 'month') return new Date(a.getFullYear(), a.getMonth(), 1);
+    return a;
+  }
+
+  function updateQuoteBanner() {
+    const section = document.getElementById('quote');
+    const textEl = document.getElementById('quote-text');
+    const quote = quoteForDate(bannerDate());
+    if (!quote) {
+      section.hidden = true;
+      return;
+    }
+    textEl.textContent = quote.text;
+    section.hidden = false;
+  }
+
   /* ---------- rendering ---------- */
 
   function esc(s) {
@@ -623,6 +655,7 @@
     else if (state.view === 'week') renderWeek();
     else renderDay();
 
+    updateQuoteBanner();
     syncURL();
   }
 
@@ -804,15 +837,10 @@
   (async () => {
     const namedaysOk = await loadData();
     if (namedaysOk) {
-      render();
+      render(); // also updates the quote banner
     } else {
       viewEl.innerHTML = '<div class="empty">Kalenderdaten konnten nicht geladen werden.</div>';
-    }
-    // Random quote per page load; fixed while the user navigates.
-    if (QUOTES.length) {
-      const quote = QUOTES[Math.floor(Math.random() * QUOTES.length)];
-      document.getElementById('quote-text').textContent = quote.text;
-      document.getElementById('quote').hidden = false;
+      updateQuoteBanner();
     }
   })();
 })();

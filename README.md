@@ -10,7 +10,7 @@ A one-page calendar webapp for Germany and Hungary that shows name days (Namenst
 - **Bookmarkable state** — view and anchor date live in the URL query string (`?view=day&date=2027-01-01`, URL-encoded via `URLSearchParams`); `localStorage` is only the fallback for bare visits.
 - **Keyboard shortcuts** — `←`/`→` navigate periods, `H` jumps to today (Heute), `T`/`D`, `W`, `M` (or `1`/`2`/`3`) switch views (Tag/Woche/Monat).
 - **Print-friendly** — printing (⌘/Ctrl+P) omits the nav buttons and view selectors, keeps the period label, the quote and the calendar, and marks today with an outline (backgrounds don't print).
-- **Random quote banner** — one quote from the `data/quotes/` pool (Achtsamkeit, Humor, Motivation, Wissenschaft) shown above the calendar; chosen randomly per page load, fixed while navigating.
+- **Daily quote banner** — one quote above the calendar, deterministic per date (the same date always shows the same quote, stable across reloads): day view shows the anchor day's quote, week view the week's first day (Monday), month view day 1 of the shown month. Day numbers cycle through the `data/quotes/` pool (Achtsamkeit, Humor, Motivation, Wissenschaft, Zen and Tao), so the quote changes every day.
 - **Responsive** — the week view stacks on narrow screens; works down to phone width.
 
 ## Running locally
@@ -27,7 +27,7 @@ python3 -m http.server 8000
 The app fetches everything from `data/` at runtime — no embedding, no build step. Edit the data files, push, done.
 
 - `data/namedays.json` — nameday data: an object keyed by `MM-DD`, each value an array of `{ name, country ("DE"|"HU"), url }` entries covering all 366 dates (incl. 02-29). Curation rules live in `references/namedays.md`. The `country` field is kept in the data but deliberately **not rendered** in the UI (see AGENTS.md).
-- `data/quotes/*.md` — quote collections (Achtsamkeit, Humor, Motivation, Wissenschaft, Zen and Tao; 223 quotes), fetched and parsed by the app at runtime. Each file: YAML frontmatter with `category:` (from the filename), then each quote as a standalone snippet separated by `---` thematic breaks. **To add a new collection, add its filename to `QUOTE_FILES` in `index.html`.** Shown as the random quote banner above the calendar.
+- `data/quotes/*.md` — quote collections (Achtsamkeit, Humor, Motivation, Wissenschaft, Zen and Tao; 223 quotes), fetched and parsed by the app at runtime. Each file: YAML frontmatter with `category:` (from the filename), then each quote as a standalone snippet separated by `---` thematic breaks. **To add a new collection, add its filename to `QUOTE_FILES` in `index.html`.** Shown as the daily quote banner above the calendar.
 
 ## Deployment
 
