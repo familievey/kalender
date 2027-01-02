@@ -20,7 +20,7 @@ A one-page calendar webapp with a German interface that shows, for any day: the 
 
 - **One file, no build step, no dependencies**: `index.html` contains markup, all CSS, and all JS (a single IIFE, vanilla, no frameworks, no package manager). Only external resource: the Google Fonts stylesheet.
 - **Data is fetched at runtime** from the published `data/` directory (nothing embedded). Consequence: the app must be served over HTTP — `file://` will not work (fetch is blocked). Local dev: `python3 -m http.server`.
-- **Deployment**: GitHub Pages via `.github/workflows/pages.yml` — on push to `main`: checkout → stage (`cp index.html _site/ && cp -r data _site/data`) → configure-pages → upload-pages-artifact → deploy-pages.
+- **Deployment**: GitHub Pages via `.github/workflows/pages.yml` — on push to `main`: checkout → stage (`cp index.html _site/ && cp -r data _site/data`) → configure-pages → upload-pages-artifact → deploy-pages. **Only `index.html` and `data/` (including its subdirectories) are published.** Staging is an explicit-copy allowlist: repo files outside that list (docs, specs, configs) must never end up in the artifact — keep it that way when adding files.
 
 ### File layout
 
