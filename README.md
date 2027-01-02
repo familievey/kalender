@@ -27,7 +27,7 @@ python3 -m http.server 8000
 The app fetches everything from `data/` at runtime — no embedding, no build step. Edit the data files, push, done.
 
 - `data/namedays.json` — nameday data: an object keyed by `MM-DD`, each value an array of `{ name, country ("DE"|"HU"), url }` entries covering all 366 dates (incl. 02-29). Curation rules live in `references/namedays.md`. The `country` field is kept in the data but deliberately **not rendered** in the UI (see AGENTS.md).
-- `data/quotes/*.md` — quote collections (Achtsamkeit, Humor, Motivation, Wissenschaft, Zen and Tao; 223 quotes), fetched and parsed by the app at runtime. Each file: YAML frontmatter with `category:` (from the filename), then each quote as a standalone snippet separated by `---` thematic breaks. **To add a new collection, add its filename to `QUOTE_FILES` in `index.html`.** Shown as the daily quote banner above the calendar.
+- `data/quotes/*.md` — quote collections (Achtsamkeit, Humor, Motivation, Wissenschaft, Zen and Tao; 223 quotes), fetched and parsed by the app at runtime. Each file: YAML frontmatter with `category:`, then each quote as a standalone snippet separated by `---` thematic breaks. **To add a new collection, add its filename to `QUOTE_FILES` in `index.html`.** Shown as the daily quote banner above the calendar.
 
 ## Deployment
 
@@ -39,6 +39,9 @@ Pushes to `main` deploy via `.github/workflows/pages.yml` (GitHub Pages — stag
 index.html            the whole app (markup, styles, logic; fetches data/ at runtime)
 data/namedays.json    nameday data (MM-DD keyed)
 data/quotes/*.md      quote collections (frontmatter + --- snippets)
-references/namedays.md  data curation rules
+references/app.md       app specification (rebuild the app from scratch)
+references/app-ui.md    UI/visual specification
+references/namedays.md  nameday data curation rules
+references/quotes.md    quotes file format + curation rules
 .github/workflows/pages.yml  GitHub Pages deploy (index.html + data/)
 ```

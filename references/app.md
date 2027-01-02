@@ -1,0 +1,95 @@
+# Kalender — App Specification
+
+Complete specification of the calendar webapp. An agent should be able to rebuild the app from this document plus `references/app-ui.md` (visual design) and `references/namedays.md` / `references/quotes.md` (data formats) — without reading the existing code.
+
+## What it is
+
+A one-page calendar webapp with a German interface that shows, for any day: the **namedays** of that date (linked to Wikipedia) and one **quote** from a curated pool. Three views (day/week/month), bookmarkable URLs, print-friendly.
+
+## Hard constraints (standing decisions — do not revert without the user asking)
+
+- **German UI** (`<html lang="de">`): every user-visible string and every date is German (`de-DE`), day-first with ordinals („1. Januar", „28. Dez. 2026 – 3. Jan. 2027"). Dates go through `Intl.DateTimeFormat('de-DE', …)`, never hand-built word order.
+- **No country UI**: no flags, country labels/codes, or country filter anywhere. The nameday data's `country` field exists but must never be rendered.
+- **No wordmark/brand heading, no footer**: the header carries only the view switcher, nav controls and the period label.
+- **All names of a day shown** as one comma-separated list — no truncation, no „+N more".
+- **State bookmarkable**: view + anchor date live in the URL query string; `localStorage` is only a fallback for bare visits.
+- **Quote is deterministic per date** — not random per page load.
+- **Print omits navigation and controls** (see app-ui.md).
+
+## Architecture
+
+- **One file, no build step, no dependencies**: `index.html` contains markup, all CSS, and all JS (a single IIFE, vanilla, no frameworks, no package manager). Only external resource: the Google Fonts stylesheet.
+- **Data is fetched at runtime** from the published `data/` directory (nothing embedded). Consequence: the app must be served over HTTP — `file://` will not work (fetch is blocked). Local dev: `python3 -m http.server`.
+- **Deployment**: GitHub Pages via `.github/workflows/pages.yml` — on push to `main`: checkout → stage (`cp index.html _site/ && cp -r data _site/data`) → configure-pages → upload-pages-artifact → deploy-pages.
+
+### File layout
+
+```
+index.html                          the whole app
+data/namedays.json                  nameday data (format: references/namedays.md)
+data/quotes/*.md                    quote collections (format: references/quotes.md)
+references/                         specs (this file, app-ui.md, namedays.md, quotes.md)
+.github/workflows/pages.yml         Pages deploy (index.html + data/)
+```
+
+## Data loading (on boot)
+
+1. `fetch('data/namedays.json')` → `DATA` (object keyed `MM-DD`). On failure: the view area shows „Kalenderdaten konnten nicht geladen werden." and no calendar renders; the quote banner still shows.
+2. Quotes: a `QUOTE_FILES` constant in the JS lists the collection filenames (e.g. `['Achtsamkeit.md', 'Humor.md', …]`). Each file is fetched (`data/quotes/<file>`, URL-encoded), then parsed:
+   - frontmatter: `/^---\s*\ncategory:\s*(.+?)\s*\n---\s*\n/` → category;
+   - body: split on `\n---\n`, trim, drop empties → one quote per snippet → `{category, text}`.
+   - Files are loaded with `Promise.allSettled`; a missing/broken file is skipped with a `console.warn` — the rest of the pool still works. To add a collection: create the `.md` file and add its filename to `QUOTE_FILES`.
+3. After loading: render the current view (which also updates the quote banner).
+
+## Views and navigation
+
+- **Three views**: `day` / `week` / `month` (Tag / Woche / Monat), switched by a segmented control (top right) or keyboard.
+- **Weeks start Monday** (ISO convention).
+- **Month view**: 7-column grid; the shown month plus leading/trailing days of adjacent months (rendered dimmed); row count = weeks needed (4–6).
+- **Week view**: 7 day columns for the Monday–Sunday week containing the anchor.
+- **Day view**: one day, shown as a large date hero.
+- **Navigation**: Zurück (‹) / Heute / Weiter (›). Period steps: day ±1 day; week ±7 days; month ±1 month **with the day clamped to the target month's length** (Jan 31 → Feb 28 in non-leap years, never Mar 3; leap-day key `02-29` resolves only in leap years).
+- **Opening a day**: clicking/Enter/Space on a month cell or a week day-number jumps to the day view for that date.
+- **Keyboard** (ignored with modifier keys or in form fields): `←`/`→` prev/next period; `H` today; `T`/`D`/`1` day view; `W`/`2` week view; `M`/`3` month view.
+
+## Nameday rendering
+
+- Lookup: `DATA['MM-DD']` (zero-padded) for the date; missing key → empty list.
+- Day view hero: weekday name (Montag…Sonntag), large date via `Intl` `{day:'numeric', month:'long'}` („1. Januar"), meta line „<year> · <n> Namenstag/en" (singular „Namenstag" for n=1), and a „Heute" badge when the date is today.
+- Month cells: day number + the day's names (comma-separated links, 11.5px). Week columns: names at 13px. Day view: names at 17px under a hairline.
+- Every name is a link to its `url` (language-matched Wikipedia; see references/namedays.md). Names are plain text otherwise — no country information.
+- Empty day: „Für diesen Tag sind keine Namenstage eingetragen."
+
+## Quote banner (daily quote)
+
+- Position: centered above the calendar (below the header), on every view; visible in print.
+- **Deterministic per date**: `dayNumber = Math.floor(Date.UTC(y, m, d) / 86400000)` (from the local y/m/d — timezone-stable); quote = `QUOTES[((dayNumber % len) + len) % len]`. The same date always yields the same quote across reloads, timezones and devices; consecutive days never repeat until the pool cycles.
+- **Which date the banner quotes** depends on the view: day → the anchor day; week → the week's first day (Monday); month → day 1 of the shown month. It updates on every navigation/render.
+- Hidden entirely if the quote pool is empty.
+
+## URL state (bookmarkable)
+
+- Params: `view` (`day`|`week`|`month`; omitted when `month`) and `date` (`YYYY-MM-DD`; omitted when today). Encoded with `URLSearchParams`; only non-default values appear.
+- **On load**: URL wins over `localStorage`; both validated before use (view ∈ set; date matches `/^\d{4}-\d{2}-\d{2}$/` and round-trips through `Date` — invalid values are ignored). `localStorage` key: `nd.view` (wrapped in try/catch for private modes).
+- **On every render**: `history.replaceState` rewrites the query string to match state (no history entries). Unknown params are dropped.
+- Example: `?view=day&date=2027-03-15`.
+
+## Accessibility
+
+- `lang="de"`; German `aria-label`s: controls („Kalenderansicht" group, „Zurück", „Weiter"), the calendar region („Kalender"), month cells („Freitag, 1. Januar 2027, 3 Namenstage" — full German date + name count), week day numbers („2. Januar öffnen").
+- Day cells/numbers are `role="button" tabindex="0"` with Enter/Space activation.
+- `:focus-visible` gets a 2px accent outline; `prefers-reduced-motion` disables transitions.
+
+## Fonts
+
+- Google Fonts: **Fraunces** (`opsz,wght@9..144,500;9..144,600`) for display text, **Instrument Sans** (`wght@400;500;600`) for UI text; `display=swap`, named fallback stacks (see app-ui.md). No other external resources.
+
+## Verification checklist (for rebuilds)
+
+- All three views render; month grid shows adjacent-month days dimmed; today highlighted.
+- Month-end clamping (Jan 31 → Feb 28/29), leap day (2028-02-29) resolves.
+- Deep links restore view + date; URL is rewritten on navigation; invalid params ignored.
+- Quote: same date → same quote after reload; month view shows day-1 quote; week view shows Monday's quote; 8 consecutive days → 8 distinct quotes.
+- Nameday fetch failure shows the error message; a missing quote file is skipped silently.
+- Print output: period label + quote + calendar present; nav/controls absent; today marked with an outline.
+- Narrow viewport (390px): header wraps, week stacks, no horizontal overflow (long words wrap — `overflow-wrap: anywhere` on text containers).
