@@ -4,7 +4,7 @@ Complete specification of the calendar webapp. An agent should be able to rebuil
 
 ## What it is
 
-A one-page calendar webapp with a German interface that shows, for any day: the **namedays** of that date (linked to Wikipedia) and one **quote** from a curated pool. Three views (day/week/month), bookmarkable URLs, print-friendly.
+A one-page calendar webapp with a German interface that shows, for any day: the **namedays** of that date (linked to Wikipedia), one **quote** from a curated pool, and one **picture** (currently birds) with its attribution. Three views (day/week/month), bookmarkable URLs, print-friendly.
 
 ## Hard constraints (standing decisions — do not revert without the user asking)
 
@@ -14,7 +14,8 @@ A one-page calendar webapp with a German interface that shows, for any day: the 
 - **All names of a day shown** as one comma-separated list — no truncation, no „+N more".
 - **State bookmarkable**: view + anchor date live in the URL query string; `localStorage` is only a fallback for bare visits.
 - **Quote is deterministic per date** — not random per page load.
-- **Print omits navigation and controls** (see app-ui.md).
+- **Picture is deterministic per date** (same day-number cycling as the quote) and its **attribution (author + license) is always shown** — the images are under free licenses that require credit.
+- **Print omits navigation, controls and the picture banner** (see app-ui.md).
 
 ## Architecture
 
@@ -28,18 +29,20 @@ A one-page calendar webapp with a German interface that shows, for any day: the 
 index.html                          the whole app
 data/namedays.json                  nameday data (format: references/namedays.md)
 data/quotes/*.md                    quote collections (format: references/quotes.md)
-references/                         specs (this file, app-ui.md, namedays.md, quotes.md)
+data/pictures/*.json                picture collections (format: references/pictures.md)
+references/                         specs (this file, app-ui.md, namedays.md, quotes.md, pictures.md)
 .github/workflows/pages.yml         Pages deploy (index.html + data/)
 ```
 
 ## Data loading (on boot)
 
-1. `fetch('data/namedays.json')` → `DATA` (object keyed `MM-DD`). On failure: the view area shows „Kalenderdaten konnten nicht geladen werden." and no calendar renders; the quote banner still shows.
+1. `fetch('data/namedays.json')` → `DATA` (object keyed `MM-DD`). On failure: the view area shows „Kalenderdaten konnten nicht geladen werden.“ and no calendar renders; the quote and picture banners still show.
 2. Quotes: a `QUOTE_FILES` constant in the JS lists the collection filenames (e.g. `['Achtsamkeit.md', 'Humor.md', …]`). Each file is fetched (`data/quotes/<file>`, URL-encoded), then parsed:
    - frontmatter: `/^---\s*\ncategory:\s*(.+?)\s*\n---\s*\n/` → category;
    - body: split on `\n---\n`, trim, drop empties → one quote per snippet → `{category, text}`.
    - Files are loaded with `Promise.allSettled`; a missing/broken file is skipped with a `console.warn` — the rest of the pool still works. To add a collection: create the `.md` file and add its filename to `QUOTE_FILES`.
-3. After loading: render the current view (which also updates the quote banner).
+3. Pictures: a `PICTURE_FILES` constant lists the collection filenames (e.g. `['birds.json']`). Each file is fetched (`data/pictures/<file>`, URL-encoded) and parsed as JSON `{category, pictures: [...]}`; the `pictures` arrays merge into one pool. Loaded with `Promise.allSettled`; a missing/broken file is skipped with a `console.warn`. To add a collection: create the `.json` file and add its filename to `PICTURE_FILES`.
+4. After loading: render the current view (which also updates the quote and picture banners).
 
 ## Views and navigation
 
@@ -67,6 +70,16 @@ references/                         specs (this file, app-ui.md, namedays.md, qu
 - **Which date the banner quotes** depends on the view: day → the anchor day; week → the week's first day (Monday); month → day 1 of the shown month. It updates on every navigation/render.
 - Hidden entirely if the quote pool is empty.
 
+## Picture banner (daily picture)
+
+- Position: above the quote banner (below the header), centered, on every view; **hidden in print**.
+- **Deterministic per date**: the same day-number cycling as the quote — `dayNumber = Math.floor(Date.UTC(y, m, d) / 86400000)`; picture = `PICTURES[((dayNumber % len) + len) % len]`. The same date always yields the same picture across reloads, timezones and devices.
+- **Which date the banner shows** depends on the view, exactly like the quote: day → the anchor day; week → the week's first day (Monday); month → day 1 of the shown month.
+- The picture links to its Wikipedia article (`references.de`, falling back to `references.hu`); the German description (`descriptions.de` — the bird's name) is the image's `alt` text and is shown as a caption below the picture.
+- **Under the picture**, a caption line: the bird name on the left, and the **attribution** on the right in small type — author (linked to the image's Commons `source` page) + license (linked to `license_url` when set — i.e. for lesser-known licenses; plain text for well-known CC/public-domain licenses). Required: the images are under free licenses that demand credit.
+- Pictures are height-capped (`max-height: 560px; object-fit: cover; object-position: center`) so a portrait image can't dominate the page.
+- Hidden entirely if the picture pool is empty.
+
 ## URL state (bookmarkable)
 
 - Params: `view` (`day`|`week`|`month`; omitted when `month`) and `date` (`YYYY-MM-DD`; omitted when today). Encoded with `URLSearchParams`; only non-default values appear.
@@ -90,6 +103,7 @@ references/                         specs (this file, app-ui.md, namedays.md, qu
 - Month-end clamping (Jan 31 → Feb 28/29), leap day (2028-02-29) resolves.
 - Deep links restore view + date; URL is rewritten on navigation; invalid params ignored.
 - Quote: same date → same quote after reload; month view shows day-1 quote; week view shows Monday's quote; 8 consecutive days → 8 distinct quotes.
-- Nameday fetch failure shows the error message; a missing quote file is skipped silently.
-- Print output: period label + quote + calendar present; nav/controls absent; today marked with an outline.
+- Picture: same date → same picture after reload; month view shows day-1 picture; week view shows Monday's; picture links to Wikipedia; attribution (author + license) shows under the picture, right-aligned to its edge.
+- Nameday fetch failure shows the error message; a missing quote/picture file is skipped silently.
+- Print output: period label + quote + calendar present; nav/controls and the picture banner absent; today marked with an outline.
 - Narrow viewport (390px): header wraps, week stacks, no horizontal overflow (long words wrap — `overflow-wrap: anywhere` on text containers).

@@ -188,6 +188,59 @@
     overflow-wrap: anywhere;
   }
 
+  /* picture banner above the quote */
+  .picture {
+    padding: 22px 0 0;
+  }
+
+  .pic-inner {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  .pic-link {
+    display: block;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+  .picture img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 560px;
+    object-fit: cover;
+    object-position: center;
+  }
+
+  .pic-caption {
+    display: flex;
+    align-items: baseline;
+    gap: 4px 16px;
+    flex-wrap: wrap;
+    margin-top: 5px;
+  }
+
+  .pic-desc {
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+
+  .pic-attrib {
+    margin-left: auto;
+    font-size: 11.5px;
+    line-height: 1.4;
+    color: var(--muted);
+    text-align: right;
+  }
+
+  .pic-attrib a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .pic-attrib a:hover { text-decoration: underline; }
+
   /* month view */
   .month-card {
     background: var(--card);
@@ -437,6 +490,7 @@
     .nav, .top-controls { display: none; }
     .period { font-size: 22px; }
     main { padding-top: 14px; }
+    .picture { display: none; }
     .quote { padding: 12px 0 6px; }
     .quote p { font-size: 15px; }
 
@@ -489,6 +543,17 @@
   </header>
 
   <main>
+    <section class="picture" id="picture" hidden>
+      <div class="pic-inner">
+        <a class="pic-link" id="pic-link" target="_blank" rel="noopener">
+          <img id="picture-img" alt="" />
+        </a>
+        <div class="pic-caption">
+          <span class="pic-desc" id="picture-desc"></span>
+          <span class="pic-attrib" id="picture-attrib"></span>
+        </div>
+      </div>
+    </section>
     <section class="quote" id="quote" hidden>
       <p id="quote-text"></p>
     </section>
@@ -506,8 +571,11 @@
   // (the Pages workflow stages index.html + data/ — no embedding, no build step).
   // Add new data/quotes/*.md files to QUOTE_FILES so they join the quote pool.
   const QUOTE_FILES = ['Achtsamkeit.md', 'Humor.md', 'Motivation.md', 'Wissenschaft.md', 'Zen and Tao.md'];
+  // Add new data/pictures/*.json files here so they join the picture pool.
+  const PICTURE_FILES = ['birds.json'];
   let DATA = {};
   const QUOTES = [];
+  const PICTURES = [];
 
   const DOW = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
   const WEEKDAYS = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag', 'Sonntag'];
@@ -637,6 +705,53 @@
     section.hidden = false;
   }
 
+  /* ---------- picture banner ---------- */
+
+  // Deterministic per date, just like the quote: the day number cycles
+  // through the combined picture pool.
+  function pictureForDate(d) {
+    if (!PICTURES.length) return null;
+    const dayNumber = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000);
+    return PICTURES[((dayNumber % PICTURES.length) + PICTURES.length) % PICTURES.length];
+  }
+
+  function updatePictureBanner() {
+    const section = document.getElementById('picture');
+    const img = document.getElementById('picture-img');
+    const link = document.getElementById('pic-link');
+    const descEl = document.getElementById('picture-desc');
+    const attrib = document.getElementById('picture-attrib');
+    const pic = pictureForDate(bannerDate());
+    if (!pic) {
+      section.hidden = true;
+      return;
+    }
+    img.src = pic.url;
+    const desc = (pic.descriptions && pic.descriptions.de) || '';
+    img.alt = desc;
+    descEl.textContent = desc;
+    // Link the picture to its Wikipedia entry (German first, then Hungarian).
+    const wiki = pic.references ? (pic.references.de || pic.references.hu) : null;
+    if (wiki) link.href = wiki;
+    else link.removeAttribute('href');
+    // Attribution under the picture: author + license, linked where possible.
+    const a = pic.attribution || {};
+    let html = '';
+    if (a.author) {
+      html += a.source
+        ? '<a href="' + esc(a.source) + '" target="_blank" rel="noopener">' + esc(a.author) + '</a>'
+        : esc(a.author);
+    }
+    if (a.license) {
+      const lic = a.license_url
+        ? '<a href="' + esc(a.license_url) + '" target="_blank" rel="noopener">' + esc(a.license) + '</a>'
+        : esc(a.license);
+      html += (html ? ', ' : '') + lic;
+    }
+    attrib.innerHTML = html;
+    section.hidden = false;
+  }
+
   /* ---------- rendering ---------- */
 
   function esc(s) {
@@ -656,6 +771,7 @@
     else renderDay();
 
     updateQuoteBanner();
+    updatePictureBanner();
     syncURL();
   }
 
@@ -829,6 +945,19 @@
       else console.warn('quote load failed:', s.reason);
     });
 
+    // Pictures: one fetch per JSON file; missing/broken files are skipped.
+    const picSettled = await Promise.allSettled(PICTURE_FILES.map(async (file) => {
+      const res = await fetch('data/pictures/' + encodeURIComponent(file));
+      if (!res.ok) throw new Error(file + ': HTTP ' + res.status);
+      const doc = await res.json();
+      if (!doc || !Array.isArray(doc.pictures)) throw new Error(file + ': bad format');
+      return doc.pictures;
+    }));
+    picSettled.forEach((s) => {
+      if (s.status === 'fulfilled') PICTURES.push(...s.value);
+      else console.warn('picture load failed:', s.reason);
+    });
+
     return namedaysOk;
   }
 
@@ -841,6 +970,7 @@
     } else {
       viewEl.innerHTML = '<div class="empty">Kalenderdaten konnten nicht geladen werden.</div>';
       updateQuoteBanner();
+      updatePictureBanner();
     }
   })();
 })();

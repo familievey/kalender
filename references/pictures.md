@@ -1,0 +1,12 @@
+Pictures:
+
+ * Scope: Picture collections for the daily picture banner, organised as one JSON file per category in data/pictures/ (e.g. birds.json). Mirrors the quotes collections (data/quotes/*.md) but in JSON, since entries carry structured per-language data.
+ * File format: UTF-8 JSON object with two keys: `category` (string, the category name, e.g. "birds") and `pictures` (array of picture objects).
+ * Picture object: `url` (required) — a direct, stable image URL; `attribution` (required) — credit for the image; `descriptions` (required) — an object mapping language code to a short description; `references` — an object mapping language code to a reference link (currently Wikipedia articles), `null` where a language has none.
+ * Attribution: `attribution` is an object with `author`, `license` (e.g. "CC BY-SA 4.0"), `source` (link to the image's Commons/file page), and an optional `license_url`. `license_url` is only set for lesser-known licenses (e.g. GFDL); for well-known ones (Creative Commons, public-domain marks) it is `null`, since the license name is self-explanatory. These images are under free licenses that require credit, so the app must display the attribution (author + license, linked) alongside every picture.
+ * Language indexing: `descriptions` and `references` are objects keyed by language code (`de`, `hu`, …). Adding a language means adding a key, not a new field. The `de` description is used as the image's `alt` text.
+ * References are optional: a picture may have `references.de` or `references.hu` as `null` when no article exists; the app links whichever is present (German first, then Hungarian).
+ * Descriptions: very short. For bird pictures this is (mostly) the bird's name — the German common name in `de` (e.g. „Amsel"), the Hungarian in `hu` (e.g. „Fekete rigó"). The `de` description is shown as a caption below the picture (left-aligned) and used as the image's `alt` text.
+ * Images: currently Wikimedia Commons lead-image thumbnails (960px) from each subject's German Wikipedia article — stable, freely licensed, no API key. URLs must be direct and resolve (verify with a request before adding).
+ * Registration: a collection reaches the app once its filename is added to `PICTURE_FILES` in index.html (same pattern as `QUOTE_FILES` for quotes).
+ * Selection: the app shows one picture per date, deterministic — the day number cycles through the pool, so the same date always shows the same picture (see references/app.md).

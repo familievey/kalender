@@ -1,0 +1,158 @@
+{
+  "category": "birds",
+  "pictures": [
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Common_Blackbird.jpg/960px-Common_Blackbird.jpg",
+      "descriptions": {
+        "de": "Amsel",
+        "hu": "Fekete rigó"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Amsel",
+        "hu": "https://hu.wikipedia.org/wiki/Fekete_rig%C3%B3"
+      },
+      "attribution": {
+        "author": "Andreas Trepte",
+        "license": "CC BY-SA 2.5",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Common_Blackbird.jpg"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Song_Thrush_Turdus_philomelos.jpg/960px-Song_Thrush_Turdus_philomelos.jpg",
+      "descriptions": {
+        "de": "Singdrossel",
+        "hu": "Énekes rigó"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Singdrossel",
+        "hu": "https://hu.wikipedia.org/wiki/%C3%89nekes_rig%C3%B3"
+      },
+      "attribution": {
+        "author": "Andreas Trepte",
+        "license": "CC BY-SA 2.5",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Song_Thrush_Turdus_philomelos.jpg"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Robin_%289509442456%29.jpg/960px-Robin_%289509442456%29.jpg",
+      "descriptions": {
+        "de": "Rotkehlchen",
+        "hu": "Vörösbegy"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Rotkehlchen",
+        "hu": "https://hu.wikipedia.org/wiki/V%C3%B6r%C3%B6sbegy"
+      },
+      "attribution": {
+        "author": "Jacob Spinks",
+        "license": "CC BY 2.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Robin_%289509442456%29.jpg"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Luscinia_megarhynchos_vogelartinfo_chris_romeiks_CHR4443.jpg/960px-Luscinia_megarhynchos_vogelartinfo_chris_romeiks_CHR4443.jpg",
+      "descriptions": {
+        "de": "Nachtigall",
+        "hu": "Fülemüle"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Nachtigall",
+        "hu": "https://hu.wikipedia.org/wiki/F%C3%BClem%C3%BCle"
+      },
+      "attribution": {
+        "author": "Vogelartinfo",
+        "license": "GFDL 1.2",
+        "license_url": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+        "source": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_vogelartinfo_chris_romeiks_CHR4443.jpg"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Parus_major_Luc_Viatour.jpg/960px-Parus_major_Luc_Viatour.jpg",
+      "descriptions": {
+        "de": "Kohlmeise",
+        "hu": "Széncinege"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Kohlmeise",
+        "hu": "https://hu.wikipedia.org/wiki/Sz%C3%A9ncinege"
+      },
+      "attribution": {
+        "author": "Luc Viatour",
+        "license": "CC BY-SA 2.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Parus_major_Luc_Viatour.jpg"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Eurasian_blue_tit_Lancashire.jpg/960px-Eurasian_blue_tit_Lancashire.jpg",
+      "descriptions": {
+        "de": "Blaumeise",
+        "hu": "Kék cinege"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Blaumeise",
+        "hu": "https://hu.wikipedia.org/wiki/K%C3%A9k_cinege"
+      },
+      "attribution": {
+        "author": "Francis Franklin",
+        "license": "CC BY-SA 3.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Eurasian_blue_tit_Lancashire.jpg"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Eurasian_wren_%28Troglodytes_troglodytes%29.jpg/960px-Eurasian_wren_%28Troglodytes_troglodytes%29.jpg",
+      "descriptions": {
+        "de": "Zaunkönig",
+        "hu": "Ökörszem"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Zaunk%C3%B6nig",
+        "hu": "https://hu.wikipedia.org/wiki/%C3%96k%C3%B6rszem"
+      },
+      "attribution": {
+        "author": "Alexis Lours",
+        "license": "CC BY 4.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wren_%28Troglodytes_troglodytes%29.jpg"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Fringilla_coelebs_%28chaffinch%29%2C_male.jpg/960px-Fringilla_coelebs_%28chaffinch%29%2C_male.jpg",
+      "descriptions": {
+        "de": "Buchfink",
+        "hu": "Erdei pinty"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Buchfink",
+        "hu": "https://hu.wikipedia.org/wiki/Erdei_pinty"
+      },
+      "attribution": {
+        "author": "MichaelMaggs",
+        "license": "CC BY-SA 2.5",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_%28chaffinch%29%2C_male.jpg"
+      }
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/12_bis_13_Zentimeter_K%C3%B6rperl%C3%A4nge_erreicht_der_Stieglitz_%28Distelfink%29._13.jpg/960px-12_bis_13_Zentimeter_K%C3%B6rperl%C3%A4nge_erreicht_der_Stieglitz_%28Distelfink%29._13.jpg",
+      "descriptions": {
+        "de": "Stieglitz",
+        "hu": "Tengelic"
+      },
+      "references": {
+        "de": "https://de.wikipedia.org/wiki/Stieglitz",
+        "hu": "https://hu.wikipedia.org/wiki/Tengelic_%28mad%C3%A1r%29"
+      },
+      "attribution": {
+        "author": "Holger Uwe Schmitt",
+        "license": "CC BY-SA 4.0",
+        "license_url": null,
+        "source": "https://commons.wikimedia.org/wiki/File:12_bis_13_Zentimeter_K%C3%B6rperl%C3%A4nge_erreicht_der_Stieglitz_%28Distelfink%29._13.jpg"
+      }
+    }
+  ]
+}

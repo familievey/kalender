@@ -50,6 +50,16 @@ Pill track: `--track` background, 1px `--line` border, `border-radius: 999px`, `
 
 32px square (icon buttons) / auto-width with `padding: 0 13px` (Heute text button); `--card` background, 1px `--line` border, `border-radius: 9px`, `--ink-soft` color; hover: border `--faint`, color `--ink`. Chevron icons: inline SVG 16×16, `stroke: currentColor`, width 1.8, round caps.
 
+## Picture banner
+
+- `section.picture`: `padding: 22px 0 0`, centered; sits above the quote banner. **Hidden in print.**
+- `.pic-inner`: `max-width: 640px; margin: 0 auto` — picture and caption share this column, so the caption's edges line up with the picture's.
+- `img`: `width: 100%; height: auto; max-height: 560px; object-fit: cover; object-position: center` (the cap keeps a portrait image from dominating); rounded via the `.pic-link` wrapper (`display: block; border-radius: 12px; overflow: hidden`).
+- `.pic-link` is an `<a target="_blank" rel="noopener">` wrapping the image, linking to the bird's Wikipedia article.
+- `.pic-caption`: `display: flex; align-items: baseline; gap: 4px 16px; flex-wrap: wrap; margin-top: 5px` — the caption line under the picture: description on the left, attribution pushed to the right.
+- `.pic-desc`: 13px, `--ink-soft` — the bird name (German), aligned to the picture's left edge.
+- `.pic-attrib`: `margin-left: auto; text-align: right; font-size: 11.5px; line-height: 1.4; color: --muted` — small credit on the right, aligned to the picture's right edge. Its links (author → Commons source; license → license deed when set) inherit the colour, no underline until hover.
+
 ## Quote banner
 
 - `section.quote`: `padding: 22px 0 20px; text-align: center`.
@@ -88,7 +98,7 @@ Pill track: `--track` background, 1px `--line` border, `border-radius: 999px`, `
 ## Print (`@media print`)
 
 - `@page { margin: 1.4cm; }`; `body` white; header `position: static`; header inner `gap: 0`.
-- **Hidden**: `.nav` and `.top-controls` (all navigation and selectors).
+- **Hidden**: `.nav`, `.top-controls` (all navigation and selectors) and the `.picture` banner.
 - **Kept**: period label (22px), quote (15px), the calendar.
 - Today indicators switch to **border outlines** (background fills don't print): `.cell.today .num` / `.wday.today .w-num` → transparent background, `--ink` text, `1.5px solid --ink` border; `.badge-today` → transparent background, `1px solid --accent-deep` border.
 - `break-inside: avoid` on `.month-card`, `.wday`, `.cell`, `.day`.
