@@ -1,4 +1,4 @@
-# Kalender — Nameday Calendar
+# Kalender
 
 A one-page calendar webapp for Germany and Hungary that shows name days (Namenstage / névnapok) alongside day, week and month views. No build step, no dependencies — `index.html` plus the `data/` directory it fetches at runtime. **The interface is in German** (`de-DE`): labels and dates are German, and dates use the German day-first convention with ordinals (e.g. „1. Januar", „28. Dez. 2026 – 3. Jan. 2027").
 
