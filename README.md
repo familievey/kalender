@@ -28,7 +28,6 @@ The app fetches everything from `data/` at runtime — no embedding, no build st
 
 - `data/namedays.json` — nameday data: an object keyed by `MM-DD`, each value an array of `{ name, country ("DE"|"HU"), url }` entries covering all 366 dates (incl. 02-29). Curation rules live in `references/namedays.md`. The `country` field is kept in the data but deliberately **not rendered** in the UI (see AGENTS.md).
 - `data/quotes/*.md` — quote collections (Achtsamkeit, Humor, Motivation, Wissenschaft; 199 quotes), fetched and parsed by the app at runtime. Each file: YAML frontmatter with `category:` (from the filename), then each quote as a standalone snippet separated by `---` thematic breaks. **To add a new collection, add its filename to `QUOTE_FILES` in `index.html`.** Shown as the random quote banner above the calendar.
-- `data/kalendersprueche_*.json` — German calendar phrases pool ("Kalendersprüche-Pool"), one file per category (10 files, 400 entries each, ids `K<cat>-<n>`). Not wired into the app yet.
 
 ## Deployment
 
@@ -40,7 +39,6 @@ Pushes to `main` deploy via `.github/workflows/pages.yml` (GitHub Pages — stag
 index.html            the whole app (markup, styles, logic; fetches data/ at runtime)
 data/namedays.json    nameday data (MM-DD keyed)
 data/quotes/*.md      quote collections (frontmatter + --- snippets)
-data/kalendersprueche_*.json  calendar phrases pool (10 categories)
 references/namedays.md  data curation rules
 .github/workflows/pages.yml  GitHub Pages deploy (index.html + data/)
 ```
